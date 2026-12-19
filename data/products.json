@@ -1,0 +1,4518 @@
+{
+  "meta": {
+    "brand": "PHIABLE",
+    "company": "Premier Healthcare Industries",
+    "tagline": "Higher Standards of Care. Every Day!",
+    "sales_office": "C-10, Sector-15, Rohini, Delhi-110089",
+    "factory_address": "154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039",
+    "domestic_phone": "+91 88517 42371",
+    "domestic_tel": "+918851742371",
+    "export_phone": "+91 89208 99328",
+    "export_tel": "+918920899328",
+    "factory_phone": "+91 78384 22926",
+    "factory_tel": "+917838422926",
+    "email": "contact@premierhealthcare.co.in",
+    "website": "www.premierhealthcare.co.in",
+    "whatsapp_number": "918851742371",
+    "site_url": "https://www.example.com",
+    "catalogue_pdf": "assets/Phiable_Catalogue_2026-27.pdf"
+  },
+  "brand": {
+    "logo": {
+      "src": "assets/optimized/brand/phiable-logo.webp",
+      "width": 654,
+      "height": 222,
+      "alt": "PHIABLE – Premier Healthcare Industries logo"
+    },
+    "cover": {
+      "src": "assets/optimized/brand/hero-cover-icu-room.webp",
+      "width": 1659,
+      "height": 1451,
+      "alt": "PHIABLE electric ICU bed in a modern hospital room"
+    },
+    "factory": {
+      "src": "assets/optimized/brand/factory-manufacturing.webp",
+      "width": 1703,
+      "height": 973,
+      "alt": "Premier Healthcare Industries manufacturing facility in Bawana, Delhi"
+    },
+    "acp": {
+      "src": "assets/optimized/brand/nurse-control-panel-acp.webp",
+      "width": 342,
+      "height": 238,
+      "alt": "PHIABLE Nurse Control Panel (ACP)"
+    },
+    "castor": {
+      "src": "assets/optimized/brand/central-locking-castors.webp",
+      "width": 277,
+      "height": 233,
+      "alt": "PHIABLE 125mm Central Locking Castors"
+    }
+  },
+  "certificates": [
+    {
+      "id": "iso-9001",
+      "title": "ISO 9001:2015 (QMS)",
+      "image": "assets/optimized/certs/bn24817-premier-qms.webp"
+    },
+    {
+      "id": "iso-13485",
+      "title": "ISO 13485:2016 (MDQMS)",
+      "image": "assets/optimized/certs/bn24817-premier-mdqms.webp"
+    },
+    {
+      "id": "ce",
+      "title": "CE Certification",
+      "image": "assets/optimized/certs/0713-ce-final-premier-healthcare-industries.webp"
+    },
+    {
+      "id": "md5",
+      "title": "CDSCO MD-5 Licence",
+      "image": "assets/optimized/certs/md-5-licence.webp"
+    },
+    {
+      "id": "iso-14001-45001",
+      "title": "WHO-GMP Compliance",
+      "image": "assets/optimized/certs/0716-who-gmp-final-premier-healthcare-industries.webp"
+    },
+    {
+      "id": "fda",
+      "title": "FDA Compliance",
+      "image": "assets/optimized/certs/0714-fda-final-premier-healthcare-industries.webp"
+    },
+    {
+      "id": "bifma",
+      "title": "BIFMA Level-3",
+      "image": "assets/optimized/certs/0717-bifma-level-3--final-premier-healthcare-industries.webp"
+    },
+    {
+      "id": "gg",
+      "title": "Green Guard Certification",
+      "image": "assets/optimized/certs/0715-gg-final-premier-healthcare-industries.webp"
+    },
+    {
+      "id": "trademark",
+      "title": "PHIABLE Trademark Registration",
+      "image": "assets/optimized/certs/phiable-trademark-registration-certificate.webp"
+    },
+    {
+      "id": "startup-india",
+      "title": "Startup India DPIIT Certificate",
+      "image": "assets/optimized/certs/startup-india-dpiit-certificate.webp"
+    },
+    {
+      "id": "iec",
+      "title": "Importer-Exporter Code (IEC)",
+      "image": "assets/optimized/certs/up-to-date-iec.webp"
+    }
+  ],
+  "series": [
+    {
+      "id": "beds",
+      "slug": "hospital-beds",
+      "name": "Bed Series",
+      "tagline": "ICU, Fowler, Semi-Fowler, Plain Ward, Pediatric & Dialysis beds",
+      "intro": "PHIABLE manufactures a complete range of electric and mechanical hospital beds at our ISO 13485 certified facility in Bawana, Delhi. From 5-function ICU beds with integrated weighing scales and embedded side-rail controls to Fowler, Semi-Fowler, Plain Ward, Pediatric, Attendant, and Dialysis beds, each model is built on pre-treated, epoxy powder-coated CRCA frames for clinical durability.",
+      "subgroups": [
+        "Electric ICU Beds",
+        "Mechanical ICU Beds",
+        "Electric Fowler & Semi-Fowler Beds",
+        "Fowler Beds",
+        "Semi-Fowler Beds",
+        "Plain Ward Beds",
+        "Pediatric & Attendant Beds",
+        "Dialysis Bed"
+      ],
+      "products": [
+        {
+          "code": "PHI-101",
+          "name": "Electric ICU Bed with Embedded Controls",
+          "slug": "electric-icu-bed-with-embedded-controls-phi-101",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "4 linear actuators, embedded side-rail controls, ACP & central-locking castors",
+          "description": [
+            "Advance linear actuator system [4 Pcs Linear Actuator, 01 Pc Control box, 01 Pc Handset, 01 Pc. Attendant Control Panel (ACP)]",
+            "4-Section ABS side rails with Embedded Controls and inclination degree indicator",
+            "Heavy ABS Head and Foot Panel with locking",
+            "Four Section CRCA top",
+            "Framework made of CRCA Tubes",
+            "Bed Mounted on 125mm Central Locking ABS Castors, Durable and quiet",
+            "S.S. Telescopic IV Rod with 4 Location",
+            "Holder for Urine Bag",
+            "Sitting position adjustable",
+            "Finish: Pre-treated & Epoxy Powder Coated",
+            "4 Section Mattress",
+            "Manual CPR Lever Available on Both Sides of Bed To Bring The Backrest To A Flat Position Instantly In Case Of Any Emergency"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low (Height adjustment)",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg",
+              "Electric CPR"
+            ],
+            "Positions Obtained by Membrane (Railing)": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg",
+              "Electric CPR for zero positioning of bed",
+              "Fowler position"
+            ],
+            "Positions / Functions on Attendant Control Panel (ACP)": [
+              "Hi-Low with locking function for handset",
+              "Backrest elevation with locking function for handset",
+              "Knee rest elevation with locking function for handset",
+              "Trendelenburg / Reverse Trendelenburg with locking function for handset",
+              "One button Electric CPR Position and manual CPR function for emergency",
+              "One Touch Chair Position"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Bed Extension",
+            "X-ray Translucent Backrest",
+            "Under bed Light",
+            "Fiber base cover",
+            "Linen holder",
+            "Backrest Retraction (Smart raise)"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 2120L x 900W x 550-800H mm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 6,
+          "image": "assets/optimized/products/electric-icu-bed-with-embedded-controls-phi-101.webp",
+          "width": 712,
+          "height": 518,
+          "image_source": "assets/for-catelog"
+        },
+        {
+          "code": "PHI-101WS",
+          "name": "Electric ICU Bed with Integrated Weighing Scale",
+          "slug": "electric-icu-bed-with-integrated-weighing-scale-phi-101ws",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "4 load-cell integrated weighing scale with live LED display, 4 actuators & ACP",
+          "description": [
+            "Advance linear actuator system [4 Pcs Linear Actuator, 01 Pc Control box, 01 Pc Handset, 01 Pc. Attendant Control Panel (ACP)]",
+            "4-Section ABS side rails with Embedded Controls and inclination degree indicator",
+            "Patient weight monitoring enabled by 4pc cantilever-type load cells embedded in the frame of the bed",
+            "Live patient weight display (in kg and lbs) on the Nurse Control Panel LED screen",
+            "Heavy ABS Head and Foot Panel with locking",
+            "Four Section CRCA top",
+            "Framework made of CRCA Tubes",
+            "Bed Mounted on 125mm Central Locking ABS Castors, Durable and quiet",
+            "S.S. Telescopic IV Rod with 4 Location",
+            "Holder for Urine Bag",
+            "Sitting position adjustable",
+            "Finish: Pre-treated & Epoxy Powder Coated",
+            "4 Section Mattress",
+            "Manual CPR Lever Available on Both Sides of Bed To Bring The Backrest To A Flat Position Instantly In Case Of Any Emergency"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low (Height adjustment)",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg",
+              "Electric CPR"
+            ],
+            "Positions Obtained by Membrane (Railing)": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg",
+              "Electric CPR for zero positioning of bed",
+              "Fowler position"
+            ],
+            "Positions / Functions on Attendant Control Panel (ACP)": [
+              "Hi-Low with locking function for handset",
+              "Backrest elevation with locking function for handset",
+              "Knee rest elevation with locking function for handset",
+              "Trendelenburg / Reverse Trendelenburg with locking function for handset",
+              "One button Electric CPR Position for emergency",
+              "One Touch Chair Position"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Bed Extension",
+            "X-Ray Translucent Backrest",
+            "Under bed Light",
+            "Fiber base cover",
+            "Linen holder",
+            "Backrest Retraction (Smart raise)"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 2120L x 900W x 550-800H mm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 6,
+          "image": "assets/optimized/products/electric-icu-bed-with-integrated-weighing-scale-phi-101ws.webp",
+          "width": 1034,
+          "height": 813,
+          "image_source": "assets/for-catelog"
+        },
+        {
+          "code": "PHI-101D",
+          "name": "Electric Dialysis Bed",
+          "slug": "electric-dialysis-bed-phi-101d",
+          "series": "beds",
+          "subgroup": "Dialysis Bed",
+          "summary": "4 motors, 6 functions with cardiac chair position and dual-side manual CPR",
+          "description": [
+            "Back Rest, Egress (Cardiac Chair Position), Trendelenburg, Reverse Trendelenburg and High-Low positions maneuverable by 4 separate linear actuators, controlled through patient handset/remote",
+            "Mattress platform divided into 4 sections, made of CRCA perforated steel sheet",
+            "Detachable high-quality ABS moulded head and foot bows",
+            "Two-section ABS polymer foldable safety side rails with angle indicators and locking mechanism",
+            "Stainless Steel Telescopic IV Stand with provision at all four corners",
+            "125 mm noiseless twin castors with diagonal locking system (2 castors with brakes)",
+            "Durable epoxy powder coated finish",
+            "4 Section Mattress",
+            "Manual CPR Lever Available on Both Sides of Bed To Bring The Backrest To A Flat Position Instantly In Case Of Any Emergency"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low (Height adjustment)",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg",
+              "Electric CPR for zero positioning of bed"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Bed Extension",
+            "X-ray Translucent Backrest",
+            "Under bed Light",
+            "Linen holder",
+            "Backrest Retraction (Smart raise)",
+            "Central Locking Castors"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 95W x 50-80H cm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 6,
+          "image": "assets/optimized/products/electric-dialysis-bed-phi-101d.webp",
+          "width": 754,
+          "height": 864,
+          "image_source": "assets/for-catelog"
+        },
+        {
+          "code": "FC-11002",
+          "name": "Electric ICU Bed 5-Function Super Deluxe",
+          "slug": "electric-icu-bed-5-function-super-deluxe-fc-11002",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "5-function electric ICU bed with 4 actuators and collapsible Aluminium/Nylon rails",
+          "description": [
+            "Back rest, Knee rest, Trendelenburg / Reverse Trendelenburg, High-Low and one touch zero level (CPR) position maneuverable by 4 separate linear actuators controlled by 1 Handset",
+            "Mattress area divided into 4 sections made up of CRCA Sheet",
+            "Detachable high-quality ABS moulded head and foot bows",
+            "Collapsible Aluminium / Nylon side railing with vertical S.S rods",
+            "Provided with heavy duty saline stand with provision for fixing it at all four locations at the corners of the bed",
+            "Noiseless twin casters of 125 mm dia. with diagonal locking (2 wheels with brakes)",
+            "The complete metal components are pre-treated and epoxy powder coated"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Nurse Control Panel",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four-section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 95W x 50-80H cm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 5,
+          "image": "assets/optimized/products/electric-icu-bed-5-function-super-deluxe-fc-11002.webp",
+          "width": 749,
+          "height": 546,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11001",
+          "name": "Electric ICU Bed 5-Function Prime",
+          "slug": "electric-icu-bed-5-function-prime-fc-11001",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "5-function electric ICU bed with 4 actuators and 4-section ABS safety side rails",
+          "description": [
+            "Back rest, Knee rest, Trendelenburg / Reverse Trendelenburg, High-Low and one touch zero level (CPR) position maneuverable by 4 separate linear actuators controlled by 1 Handset",
+            "Mattress area divided into 4 sections made up of CRCA Sheet",
+            "Detachable high-quality ABS moulded head and foot bows",
+            "Four-sectional ABS polymer safety side rails with angle indicators",
+            "Provided with heavy duty saline stand with provision for fixing it at all four locations at the corners of the bed",
+            "Noiseless twin casters of 125 mm dia. with diagonal locking (2 wheels with brakes)",
+            "The complete metal components are pre-treated and epoxy powder coated"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Nurse Control Panel",
+            "Embedded controls in Side Railings",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 95W x 50-80H cm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 5,
+          "image": "assets/optimized/products/electric-icu-bed-5-function-prime-fc-11001.webp",
+          "width": 684,
+          "height": 567,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11003P",
+          "name": "Electric ICU Bed 3-Function Prime",
+          "slug": "electric-icu-bed-3-function-prime-fc-11003p",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "3-function motorized ICU bed with 3 actuators and 4-section ABS side rails",
+          "description": [
+            "The motorized bed comes with 3 actuators with 1 control box & 1 handset",
+            "Mattress area divided into 4 sections made up of CRCA Sheet",
+            "Detachable high-quality ABS moulded head and foot bows",
+            "Four-sectional ABS polymer safety side rails with angle indicators",
+            "Provided with heavy duty saline stand with provision for fixing it at all four locations at the corners of the bed",
+            "Noiseless twin casters of 125 mm dia. with diagonal locking (2 wheels with brakes)",
+            "Epoxy powder coating"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Nurse Control Panel",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four-section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 95W x 50-80H cm",
+          "technical_data": [],
+          "motors": 3,
+          "cranks": null,
+          "functions": 3,
+          "image": "assets/optimized/products/electric-icu-bed-3-function-prime-fc-11003p.webp",
+          "width": 648,
+          "height": 549,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11003",
+          "name": "Electric ICU Bed 3-Function Super Deluxe",
+          "slug": "electric-icu-bed-3-function-super-deluxe-fc-11003",
+          "series": "beds",
+          "subgroup": "Electric ICU Beds",
+          "summary": "3-function motorized ICU bed with 3 actuators and Aluminium collapsible railings",
+          "description": [
+            "The motorized bed comes with 3 actuators with 1 control box & 1 handset",
+            "Hydraulically pressed four section bed boards in 18 SWG CRCA sheet",
+            "Head & Leg Bows set made of Polypropylene (set of 2)",
+            "Aluminium collapsible side railings with locking system (set of 2)",
+            "Provision for IV Pole, fitted with drainage bag holder",
+            "Noiseless twin casters of 125 mm dia. with diagonal locking (2 wheels with brakes)",
+            "Epoxy powder coating"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Nurse Control Panel",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four-section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 95W x 50-80H cm",
+          "technical_data": [],
+          "motors": 3,
+          "cranks": null,
+          "functions": 3,
+          "image": "assets/optimized/products/electric-icu-bed-3-function-super-deluxe-fc-11003.webp",
+          "width": 678,
+          "height": 562,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-4001",
+          "name": "Mechanical ICU Bed 5-Function Prime",
+          "slug": "mechanical-icu-bed-5-function-prime-fc-4001",
+          "series": "beds",
+          "subgroup": "Mechanical ICU Beds",
+          "summary": "5-function mechanical ICU bed with 4 cranks and 4-piece ABS moulded side rails",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four-piece ABS Moulded individual side railing",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "Stainless Steel / Mild Steel Railing",
+            "Stainless Steel Head & Foot Bows",
+            "Four-Section Polypropylene top and X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 50-80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 4,
+          "functions": 5,
+          "image": "assets/optimized/products/mechanical-icu-bed-5-function-prime-fc-4001.webp",
+          "width": 720,
+          "height": 541,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-4002",
+          "name": "Mechanical ICU Bed 5-Function Super Deluxe",
+          "slug": "mechanical-icu-bed-5-function-super-deluxe-fc-4002",
+          "series": "beds",
+          "subgroup": "Mechanical ICU Beds",
+          "summary": "5-function mechanical ICU bed with 4 cranks and collapsible Aluminium/Nylon rails",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Collapsible Aluminium / Nylon side railing with vertical S.S rods",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "S.S. Telescopic I.V. Rod with 4 location",
+            "Stainless Steel / Mild Steel Railing",
+            "Stainless Steel Head & Foot Bows",
+            "Four-Section Polypropylene top and X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 50-80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 4,
+          "functions": 5,
+          "image": "assets/optimized/products/mechanical-icu-bed-5-function-super-deluxe-fc-4002.webp",
+          "width": 809,
+          "height": 387,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-4004P",
+          "name": "Mechanical ICU Bed 3-Function Prime",
+          "slug": "mechanical-icu-bed-3-function-prime-fc-4004p",
+          "series": "beds",
+          "subgroup": "Mechanical ICU Beds",
+          "summary": "3-function mechanical ICU bed with 3 cranks and 4-piece ABS moulded side rails",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four-piece ABS Moulded individual side railing",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "Stainless Steel / Mild Steel Railing",
+            "Stainless Steel Head & Foot Bows",
+            "Four-Section Polypropylene top and X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 50-80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 3,
+          "functions": 3,
+          "image": "assets/optimized/products/mechanical-icu-bed-3-function-prime-fc-4004p.webp",
+          "width": 772,
+          "height": 535,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-4004",
+          "name": "Mechanical ICU Bed 3-Function Super Deluxe",
+          "slug": "mechanical-icu-bed-3-function-super-deluxe-fc-4004",
+          "series": "beds",
+          "subgroup": "Mechanical ICU Beds",
+          "summary": "3-function mechanical ICU bed with 3 cranks and collapsible Aluminium/Nylon rails",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Collapsible Aluminium / Nylon side railing with vertical S.S rods",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "S.S. Telescopic I.V. Rod with 4 location",
+            "Stainless Steel Head & Foot Bows",
+            "Four-Section Polypropylene top and X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 50-80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 3,
+          "functions": 3,
+          "image": "assets/optimized/products/mechanical-icu-bed-3-function-super-deluxe-fc-4004.webp",
+          "width": 771,
+          "height": 428,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11004P",
+          "name": "Fowler Electric Bed Prime",
+          "slug": "fowler-electric-bed-prime-fc-11004p",
+          "series": "beds",
+          "subgroup": "Electric Fowler & Semi-Fowler Beds",
+          "summary": "Motorized Fowler bed with Aluminium collapsible railing and ABS panels",
+          "description": [
+            "Made up of CRCA tube and CRCA Sheet",
+            "Castors of 125 mm dia, two with brakes",
+            "Aluminum Collapsible safety railing",
+            "Detachable ABS Head & Foot board",
+            "Saline stand provision on four locations"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "S.S. Telescopic I.V. Rod with 4 location",
+            "Battery Backup",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four-section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Frame size (Approx.): 2200L x 1020W x 590H mm",
+          "technical_data": [],
+          "motors": 2,
+          "cranks": null,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-electric-bed-prime-fc-11004p.webp",
+          "width": 612,
+          "height": 548,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11004",
+          "name": "Fowler Electric Bed Super Deluxe",
+          "slug": "fowler-electric-bed-super-deluxe-fc-11004",
+          "series": "beds",
+          "subgroup": "Electric Fowler & Semi-Fowler Beds",
+          "summary": "Motorized Fowler bed with 4-piece ABS moulded side rails",
+          "description": [
+            "Made up of CRCA tube and CRCA Sheet",
+            "Castors of 125 mm dia, two with brakes",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four-piece ABS Moulded individual side railing",
+            "Saline stand provision on four locations"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "S.S. Telescopic I.V. Rod with 4 location",
+            "Battery Backup",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four-section Polypropylene top",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Frame size (Approx.): 2200L x 1020W x 590H mm",
+          "technical_data": [],
+          "motors": 2,
+          "cranks": null,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-electric-bed-super-deluxe-fc-11004.webp",
+          "width": 726,
+          "height": 529,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-11005",
+          "name": "Semi-Fowler Electric Bed",
+          "slug": "semi-fowler-electric-bed-fc-11005",
+          "series": "beds",
+          "subgroup": "Electric Fowler & Semi-Fowler Beds",
+          "summary": "Motorized Semi-Fowler bed with backrest elevation by hand remote",
+          "description": [
+            "Made up of CRCA tube and CRCA Sheet",
+            "Castors of 125 mm dia, two with brakes",
+            "Aluminium Collapsible Safety Railings",
+            "Detachable ABS Head & Foot board",
+            "Saline stand provision on four locations"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Backrest elevation"
+            ]
+          },
+          "optional_features": [
+            "2 Section Mattress",
+            "Battery Backup",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Frame size (Approx.): 2200L x 1020W x 590H mm",
+          "technical_data": [],
+          "motors": 1,
+          "cranks": null,
+          "functions": 1,
+          "image": "assets/optimized/products/semi-fowler-electric-bed-fc-11005.webp",
+          "width": 814,
+          "height": 492,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1001",
+          "name": "Fowler Bed Prime",
+          "slug": "fowler-bed-prime-fc-1001",
+          "series": "beds",
+          "subgroup": "Fowler Beds",
+          "summary": "2-crank Fowler bed with 4-piece ABS moulded side rails and 125mm castors",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four-piece ABS moulded individual side railing",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "Telescopic IV rod",
+            "Four-Section Polypropylene top and X-ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 2,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-bed-prime-fc-1001.webp",
+          "width": 636,
+          "height": 553,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1002",
+          "name": "Fowler Bed Super Deluxe",
+          "slug": "fowler-bed-super-deluxe-fc-1002",
+          "series": "beds",
+          "subgroup": "Fowler Beds",
+          "summary": "2-crank Fowler bed with collapsible Aluminium/Nylon side railing",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Collapsible Aluminium / Nylon side railing with vertical S.S rods",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "Stainless Steel Head & Foot Bows",
+            "Four-Section Polypropylene top and X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 2,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-bed-super-deluxe-fc-1002.webp",
+          "width": 736,
+          "height": 478,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1003P",
+          "name": "Fowler Bed with ABS Panel",
+          "slug": "fowler-bed-with-abs-panel-fc-1003p",
+          "series": "beds",
+          "subgroup": "Fowler Beds",
+          "summary": "2-crank Fowler bed with ABS head & foot panels",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four locations on bed frame for telescopic IV pole",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "Drop-type M.S./S.S. side railing",
+            "4 Section Mattress",
+            "Telescopic I.V. rod",
+            "S.S. Head & Foot Panels",
+            "Four-Section Polypropylene top and X-ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 200L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 2,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-bed-with-abs-panel-fc-1003p.webp",
+          "width": 299,
+          "height": 177,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1004",
+          "name": "Fowler Bed Standard",
+          "slug": "fowler-bed-standard-fc-1004",
+          "series": "beds",
+          "subgroup": "Fowler Beds",
+          "summary": "2-crank standard Fowler bed with MS bows and 100mm castors",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Four sectional Uniformly Perforated CRCA Sheet Top",
+            "Unequal size M.S. Head and foot bows",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 100mm dia. noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "Drop-type M.S./S.S. side railing",
+            "Telescopic I.V. rod"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 200L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 2,
+          "functions": 2,
+          "image": "assets/optimized/products/fowler-bed-standard-fc-1004.webp",
+          "width": 384,
+          "height": 276,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1005",
+          "name": "Semi Fowler Bed Prime",
+          "slug": "semi-fowler-bed-prime-fc-1005",
+          "series": "beds",
+          "subgroup": "Semi-Fowler Beds",
+          "summary": "1-crank Semi-Fowler bed with ABS panels, collapsible rails & 125mm castors",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Two-sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Collapsible Aluminium / Nylon side railing with vertical S.S rods",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on 125mm dia. fully-covered noiseless casters (two with brakes)",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation"
+            ]
+          },
+          "optional_features": [
+            "2 Section Mattress",
+            "Telescopic I.V. rod",
+            "X-Ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 1,
+          "functions": 1,
+          "image": "assets/optimized/products/semi-fowler-bed-prime-fc-1005.webp",
+          "width": 650,
+          "height": 545,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1006",
+          "name": "Semi Fowler Bed Super Deluxe",
+          "slug": "semi-fowler-bed-super-deluxe-fc-1006",
+          "series": "beds",
+          "subgroup": "Semi-Fowler Beds",
+          "summary": "1-crank Semi-Fowler bed with ABS panels on protective PVC stumps",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Two-sectional Uniformly Perforated CRCA Sheet Top",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Four locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation"
+            ]
+          },
+          "optional_features": [
+            "Drop-type M.S./S.S. side railing",
+            "2 Section Mattress",
+            "Telescopic I.V. rod"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 1,
+          "functions": 1,
+          "image": "assets/optimized/products/semi-fowler-bed-super-deluxe-fc-1006.webp",
+          "width": 677,
+          "height": 452,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1007",
+          "name": "Semi Fowler Bed Deluxe",
+          "slug": "semi-fowler-bed-deluxe-fc-1007",
+          "series": "beds",
+          "subgroup": "Semi-Fowler Beds",
+          "summary": "1-crank Semi-Fowler bed with SS bows and wooden laminated panels",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Two-sectional Uniformly Perforated CRCA Sheet Top",
+            "S.S. head and foot bows fitted with wooden laminated panels",
+            "Two locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation"
+            ]
+          },
+          "optional_features": [
+            "Drop-type M.S./S.S. side railing",
+            "2 Section Mattress",
+            "Telescopic IV rod"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 1,
+          "functions": 1,
+          "image": "assets/optimized/products/semi-fowler-bed-deluxe-fc-1007.webp",
+          "width": 255,
+          "height": 192,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1008",
+          "name": "Semi Fowler Bed Standard",
+          "slug": "semi-fowler-bed-standard-fc-1008",
+          "series": "beds",
+          "subgroup": "Semi-Fowler Beds",
+          "summary": "1-crank standard Semi-Fowler bed with MS bows on PVC stumps",
+          "description": [
+            "Mechanically operated by smooth crank system",
+            "Epoxy coated rectangular CRCA frame",
+            "Two-sectional Uniformly Perforated CRCA Sheet Top",
+            "Unequal size M.S. head and foot bows",
+            "Two locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation"
+            ]
+          },
+          "optional_features": [
+            "Drop-type M.S./S.S. side railing",
+            "2 Section Mattress",
+            "Telescopic I.V. rod"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 1,
+          "functions": 1,
+          "image": "assets/optimized/products/semi-fowler-bed-standard-fc-1008.webp",
+          "width": 602,
+          "height": 514,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1009",
+          "name": "Plain Ward Bed Prime",
+          "slug": "plain-ward-bed-prime-fc-1009",
+          "series": "beds",
+          "subgroup": "Plain Ward Beds",
+          "summary": "Plain ward bed with ABS head & foot panels and H-type legs",
+          "description": [
+            "Epoxy coated mild steel / CRCA frame",
+            "Uniformly perforated CRCA top",
+            "H-type legs for greater stability of the bed",
+            "Superior-quality ABS plastic head panel and foot panel",
+            "Two locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Plain Mattress",
+            "S.S. Telescopic I.V. Rod",
+            "S.S. Collapsible Railing"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plain-ward-bed-prime-fc-1009.webp",
+          "width": 491,
+          "height": 342,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1010",
+          "name": "Plain Ward Bed Deluxe",
+          "slug": "plain-ward-bed-deluxe-fc-1010",
+          "series": "beds",
+          "subgroup": "Plain Ward Beds",
+          "summary": "Plain ward bed with SS bows and wooden laminated panels",
+          "description": [
+            "Epoxy coated mild steel / CRCA frame",
+            "Uniformly perforated CRCA top",
+            "H-type legs for greater stability of the bed",
+            "S.S Bows on head and foot side fitted with wooden laminated panels",
+            "Two locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Plain Mattress",
+            "S.S. Telescopic I.V. Rod",
+            "S.S. Collapsible Railing"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plain-ward-bed-deluxe-fc-1010.webp",
+          "width": 477,
+          "height": 324,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1011",
+          "name": "Plain Ward Bed Standard",
+          "slug": "plain-ward-bed-standard-fc-1011",
+          "series": "beds",
+          "subgroup": "Plain Ward Beds",
+          "summary": "Standard plain ward bed with MS bows and U-type legs",
+          "description": [
+            "Epoxy coated mild steel / CRCA frame",
+            "Uniformly perforated CRCA top",
+            "U-type legs for greater stability of the bed",
+            "Unequal size M.S. bows on head and foot side with vertical supports",
+            "Two locations on bed frame for telescopic IV pole",
+            "Mounted on protective PVC stumps",
+            "Pre-treated and Epoxy Powder Coated"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Plain Mattress",
+            "S.S. Telescopic I.V. Rod",
+            "S.S. Collapsible Railing"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 90W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plain-ward-bed-standard-fc-1011.webp",
+          "width": 695,
+          "height": 363,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1015P",
+          "name": "Electric ICU Pediatric Bed",
+          "slug": "electric-icu-pediatric-bed-fc-1015p",
+          "series": "beds",
+          "subgroup": "Pediatric & Attendant Beds",
+          "summary": "Motorized pediatric ICU bed with 4 actuators and collapsible safety side rails",
+          "description": [
+            "Back rest, Knee rest, Trendelenburg / Reverse Trendelenburg, High-Low and one touch zero level (CPR) position maneuverable by 4 separate linear actuators controlled by 1 Handset",
+            "Mattress area divided into 4 sections made up of CRCA Sheet",
+            "Detachable high-quality ABS moulded head and foot bows",
+            "Collapsible safety side railings",
+            "Provided with heavy duty saline stand with provision for fixing it at all four locations at the corners of the bed",
+            "Noiseless twin casters of 125 mm dia. with diagonal locking (2 wheels with brakes)",
+            "The complete metal components are pre-treated and epoxy powder coated"
+          ],
+          "positions": {
+            "Positions Obtained by Hand Remote": [
+              "Hi-Low",
+              "Backrest elevation",
+              "Knee rest elevation",
+              "Trendelenburg / Reverse Trendelenburg"
+            ]
+          },
+          "optional_features": [
+            "Battery backup",
+            "Nurse Control Panel",
+            "Manual CPR",
+            "Central Locking Casters",
+            "Fiber Base Cover",
+            "Four section Polypropylene top",
+            "X-ray Translucent Backrest"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 140L x 90W x 55-80H cm",
+          "technical_data": [],
+          "motors": 4,
+          "cranks": null,
+          "functions": 5,
+          "image": "assets/optimized/products/electric-icu-pediatric-bed-fc-1015p.webp",
+          "width": 624,
+          "height": 516,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1015",
+          "name": "Pediatric Fowler Bed",
+          "slug": "pediatric-fowler-bed-fc-1015",
+          "series": "beds",
+          "subgroup": "Pediatric & Attendant Beds",
+          "summary": "2-crank pediatric Fowler bed with ABS panels and collapsible side rails",
+          "description": [
+            "Superior-quality ABS Plastic head panel and foot panel",
+            "Collapsible Aluminum / Nylon side railing with vertical S.S rods",
+            "Four section top made up of oval perforated CRCA M.S. sheet",
+            "Mounted on 125mm dia. fully-covered noiseless castors (two with brakes)",
+            "Four location for IV Rod",
+            "Finish: Pre-treated & Epoxy Powder Coated"
+          ],
+          "positions": {
+            "Positions Obtained by Smooth Crank System with foldable handle": [
+              "Backrest elevation",
+              "Knee rest elevation"
+            ]
+          },
+          "optional_features": [
+            "4 Section Mattress",
+            "S.S. Telescopic IV Rod",
+            "Four pieces individual side rails, ABS moulded",
+            "S.S. Head & Foot Panels"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 2000L x 900W x 600H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": 2,
+          "functions": 2,
+          "image": "assets/optimized/products/pediatric-fowler-bed-fc-1015.webp",
+          "width": 291,
+          "height": 188,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1012",
+          "name": "Pediatric Bed",
+          "slug": "pediatric-bed-fc-1012",
+          "series": "beds",
+          "subgroup": "Pediatric & Attendant Beds",
+          "summary": "Pediatric ward bed with full-length drop side rails on both sides",
+          "description": [
+            "Tubular Head and Foot Bows of unequal height with vertical tube support",
+            "Framework made up of M.S. tubes",
+            "Top made up of oval perforated CRCA M.S. sheet",
+            "Legs fitted with PVC stumps",
+            "Four location for IV Rod",
+            "Full length drop side rails on both sides",
+            "Finish: Pre-treated & Epoxy Powder Coated"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Plain Mattress",
+            "S.S. Telescopic IV Rod"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 1460L x 830W x 600H mm | Bed frame approx. size: 1370L x 760W mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/pediatric-bed-fc-1012.webp",
+          "width": 608,
+          "height": 512,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1013",
+          "name": "Attendant Bed",
+          "slug": "attendant-bed-fc-1013",
+          "series": "beds",
+          "subgroup": "Pediatric & Attendant Beds",
+          "summary": "CRCA tubular attendant bed with 5 cm foam padded rexine top",
+          "description": [
+            "Framework made of rectangular CRCA mild steel tubes",
+            "Mounted on protective PVC stumps",
+            "H-type legs for greater stability of the bed",
+            "Fixed upholstered wooden board top attached to the main frame of bed",
+            "Pre-treated and Epoxy Powder Coated",
+            "5 Cm Foam Padded top covered with rexine"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 60W x 45H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/attendant-bed-fc-1013.webp",
+          "width": 375,
+          "height": 168,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-1014",
+          "name": "Attendant Bed Cum Chair",
+          "slug": "attendant-bed-cum-chair-fc-1014",
+          "series": "beds",
+          "subgroup": "Pediatric & Attendant Beds",
+          "summary": "Pull-out attendant recliner that converts easily into a bed",
+          "description": [
+            "Framework made of CRCA tubular pipes",
+            "Pull-out design to easily transform recliner into bed",
+            "Two armrest pivoted with backrest on each side",
+            "Legs fitted with protective PVC stumps",
+            "Artificial leather fabric upholstery",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 190L x 62W x 58H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/attendant-bed-cum-chair-fc-1014.webp",
+          "width": 462,
+          "height": 336,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "slug": "hospital-bed-accessories",
+      "name": "Bed Accessories",
+      "tagline": "Head/foot panels, side railings, mattresses, castors & IV rods",
+      "intro": "Genuine PHIABLE hospital bed accessories designed for compatibility across ICU, Fowler, Semi-Fowler, and Plain Ward beds. Includes ABS and SS head and foot panels, tuck-away and collapsible side railings, 1/2/4-section mattresses, X-ray translucent backrests, telescopic IV rods, and twin or central-locking castors.",
+      "subgroups": [
+        "Head & Foot Panels",
+        "Side Railings",
+        "Mattresses & Platforms",
+        "Castors & IV Rods"
+      ],
+      "products": [
+        {
+          "code": "",
+          "name": "Heavy ABS Head & Foot Panel with Board",
+          "slug": "heavy-abs-head-foot-panel-with-board",
+          "series": "accessories",
+          "subgroup": "Head & Foot Panels",
+          "summary": "Heavy-duty ABS head & foot panel with board",
+          "description": [
+            "Heavy ABS head and foot panel with laminated board insert for hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/heavy-abs-head-foot-panel-with-board.webp",
+          "width": 622,
+          "height": 341,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "ABS Head & Foot Panel",
+          "slug": "abs-head-foot-panel",
+          "series": "accessories",
+          "subgroup": "Head & Foot Panels",
+          "summary": "Moulded ABS head & foot panel",
+          "description": [
+            "Moulded ABS head and foot panel for hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/abs-head-foot-panel.webp",
+          "width": 437,
+          "height": 351,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "ABS Tuck-Away Railing Made of PP 1 Pcs (Medium)",
+          "slug": "abs-tuck-away-railing-made-of-pp-1-pcs-medium",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "PP/ABS tuck-away side railing (Medium)",
+          "description": [
+            "ABS tuck-away side railing made of PP, 1 piece (Medium)"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/abs-tuck-away-railing-made-of-pp-1-pcs-medium.webp",
+          "width": 472,
+          "height": 336,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "ABS Tuck-Away Railing Made of PP 1 Pcs (Large)",
+          "slug": "abs-tuck-away-railing-made-of-pp-1-pcs-large",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "PP/ABS tuck-away side railing (Large)",
+          "description": [
+            "ABS tuck-away side railing made of PP, 1 piece (Large)"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/abs-tuck-away-railing-made-of-pp-1-pcs-large.webp",
+          "width": 385,
+          "height": 386,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "SS Head & Foot Panel with Laminated Board",
+          "slug": "ss-head-foot-panel-with-laminated-board",
+          "series": "accessories",
+          "subgroup": "Head & Foot Panels",
+          "summary": "Stainless steel head & foot panel with laminated board",
+          "description": [
+            "Stainless steel head and foot panel with laminated board"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ss-head-foot-panel-with-laminated-board.webp",
+          "width": 458,
+          "height": 358,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "SS Side Panel Railings Collapsible Made",
+          "slug": "ss-side-panel-railings-collapsible-made",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "SS collapsible side panel railings",
+          "description": [
+            "Stainless steel collapsible side panel railings"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ss-side-panel-railings-collapsible-made.webp",
+          "width": 448,
+          "height": 336,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "MS Head & Foot Panel",
+          "slug": "ms-head-foot-panel",
+          "series": "accessories",
+          "subgroup": "Head & Foot Panels",
+          "summary": "Mild steel head & foot panel",
+          "description": [
+            "Mild steel tubular head and foot panel"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ms-head-foot-panel.webp",
+          "width": 462,
+          "height": 353,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "ABS Tuck-Away Railing Made of PP 1 Pcs (Small)",
+          "slug": "abs-tuck-away-railing-made-of-pp-1-pcs-small",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "PP/ABS tuck-away side railing (Small)",
+          "description": [
+            "ABS tuck-away side railing made of PP, 1 piece (Small)"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/abs-tuck-away-railing-made-of-pp-1-pcs-small.webp",
+          "width": 386,
+          "height": 374,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Aluminium Side Railings Collapsible",
+          "slug": "aluminium-side-railings-collapsible",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "Collapsible aluminium side railings",
+          "description": [
+            "Collapsible aluminium side railings for hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/aluminium-side-railings-collapsible.webp",
+          "width": 589,
+          "height": 150,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Side Railing Swing Away (SS/MS)",
+          "slug": "side-railing-swing-away-ss-ms",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "Swing-away side railing in SS or MS",
+          "description": [
+            "Swing-away side railing available in Stainless Steel or Mild Steel"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/side-railing-swing-away-ss-ms.webp",
+          "width": 608,
+          "height": 258,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Side Railings Collapsible",
+          "slug": "side-railings-collapsible",
+          "series": "accessories",
+          "subgroup": "Side Railings",
+          "summary": "Collapsible side railings",
+          "description": [
+            "Collapsible side railings for hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/side-railings-collapsible.webp",
+          "width": 571,
+          "height": 156,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Single Mattress for Plain Bed",
+          "slug": "single-mattress-for-plain-bed",
+          "series": "accessories",
+          "subgroup": "Mattresses & Platforms",
+          "summary": "Single-section mattress for plain ward beds",
+          "description": [
+            "Single-section hospital mattress for plain ward beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/single-mattress-for-plain-bed.webp",
+          "width": 573,
+          "height": 252,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "2 Section Mattress for Semi",
+          "slug": "2-section-mattress-for-semi",
+          "series": "accessories",
+          "subgroup": "Mattresses & Platforms",
+          "summary": "2-section mattress for Semi-Fowler beds",
+          "description": [
+            "Two-section mattress for Semi-Fowler hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/2-section-mattress-for-semi.webp",
+          "width": 546,
+          "height": 350,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "4 Section Mattress for ICU Beds",
+          "slug": "4-section-mattress-for-icu-beds",
+          "series": "accessories",
+          "subgroup": "Mattresses & Platforms",
+          "summary": "4-section mattress for ICU & Fowler beds",
+          "description": [
+            "Four-section mattress for ICU and Fowler hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/4-section-mattress-for-icu-beds.webp",
+          "width": 633,
+          "height": 313,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "X-Ray Backrest",
+          "slug": "x-ray-backrest",
+          "series": "accessories",
+          "subgroup": "Mattresses & Platforms",
+          "summary": "X-ray translucent backrest",
+          "description": [
+            "X-ray translucent backrest for ICU and Fowler beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/x-ray-backrest.webp",
+          "width": 547,
+          "height": 324,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Removable ABS Platform",
+          "slug": "removable-abs-platform",
+          "series": "accessories",
+          "subgroup": "Mattresses & Platforms",
+          "summary": "Removable ABS mattress platform",
+          "description": [
+            "Removable four-section ABS mattress platform"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/removable-abs-platform.webp",
+          "width": 560,
+          "height": 282,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "I.V. Rod for Hospital Bed",
+          "slug": "i-v-rod-for-hospital-bed",
+          "series": "accessories",
+          "subgroup": "Castors & IV Rods",
+          "summary": "Telescopic I.V. rod for hospital beds",
+          "description": [
+            "Telescopic stainless steel I.V. rod for hospital beds"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/i-v-rod-for-hospital-bed.webp",
+          "width": 261,
+          "height": 421,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Twin Wheel",
+          "slug": "twin-wheel",
+          "series": "accessories",
+          "subgroup": "Castors & IV Rods",
+          "summary": "Twin-wheel hospital bed castor",
+          "description": [
+            "Noiseless twin-wheel hospital bed castor"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/twin-wheel.webp",
+          "width": 328,
+          "height": 416,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Central Locking Wheel",
+          "slug": "central-locking-wheel",
+          "series": "accessories",
+          "subgroup": "Castors & IV Rods",
+          "summary": "Central-locking hospital bed wheel",
+          "description": [
+            "Central-locking hospital bed castor wheel"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/central-locking-wheel.webp",
+          "width": 139,
+          "height": 254,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Covered PU Wheel",
+          "slug": "covered-pu-wheel",
+          "series": "accessories",
+          "subgroup": "Castors & IV Rods",
+          "summary": "Covered PU hospital bed wheel",
+          "description": [
+            "Covered polyurethane (PU) hospital bed castor wheel"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/covered-pu-wheel.webp",
+          "width": 249,
+          "height": 344,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "slug": "transfer-stretchers-and-trolleys",
+      "name": "Transfer Series",
+      "tagline": "Emergency transfer, hydraulic recovery, stretcher trolleys & ambulance stretchers",
+      "intro": "Engineered for rapid, safe patient movement across emergency departments, ICUs, operation theatres, and ambulances. The PHIABLE Transfer Series covers dual-hydraulic emergency transfer trolleys with radiolucent tops, recovery trolleys, MS/SS stretcher trolleys, folding stretchers, and automatic-loading ambulance stretchers.",
+      "subgroups": [
+        "Emergency & Hydraulic Transfer Trolleys",
+        "Stretcher Trolleys & Ambulance Stretchers"
+      ],
+      "products": [
+        {
+          "code": "PHI-2001P",
+          "name": "Advanced Emergency Transfer Trolley",
+          "slug": "advanced-emergency-transfer-trolley-phi-2001p",
+          "series": "transfer",
+          "subgroup": "Emergency & Hydraulic Transfer Trolleys",
+          "summary": "Dual hydraulic emergency transfer trolley with 200mm central-braking castors",
+          "description": [
+            "Height Adjustable facility with Dual Hydraulic pumps with foot pedals on both side of trolley",
+            "Dual-side hydraulic foot pedals for Trendelenburg, and Reverse Trendelenburg positioning",
+            "Radiolucent Top: Features a removable or sliding 2-section X-ray translucent top with an X-ray cassette holding tray underneath",
+            "Gas spring-assisted backrest adjustments",
+            "200mm anti-microbial, anti-static castors with central braking system",
+            "Smart Anti-Sway Steering for smooth maneuverability",
+            "Collapsible side safety rails",
+            "76 mm (3\") memory foam mattress with anti-bacterial, waterproof, washable cover",
+            "Telescopic IV pole with four-corner mounting provision"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/advanced-emergency-transfer-trolley-phi-2001p.webp",
+          "width": 660,
+          "height": 569,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-2001",
+          "name": "Premium Hydraulic Transfer Trolley",
+          "slug": "premium-hydraulic-transfer-trolley-phi-2001",
+          "series": "transfer",
+          "subgroup": "Emergency & Hydraulic Transfer Trolleys",
+          "summary": "4-section radiolucent hydraulic transfer trolley with anti-sway steering",
+          "description": [
+            "Dual-side hydraulic foot pedals for height adjustment, Trendelenburg, and Reverse Trendelenburg positioning",
+            "Radiolucent Top: Features a removable or sliding 4-section X-ray translucent top with an X-ray cassette holding tray underneath",
+            "Gas spring-assisted backrest and knee-rest adjustments",
+            "200mm anti-microbial, anti-static castors with central braking system",
+            "Smart Anti-Sway Steering for smooth maneuverability",
+            "Collapsible side safety rails",
+            "76 mm (3\") memory foam mattress with anti-bacterial, waterproof, washable cover",
+            "Telescopic IV pole with four-corner mounting provision"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/premium-hydraulic-transfer-trolley-phi-2001.webp",
+          "width": 611,
+          "height": 453,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-201",
+          "name": "Luxurious Emergency Stretcher Trolley",
+          "slug": "luxurious-emergency-stretcher-trolley-phi-201",
+          "series": "transfer",
+          "subgroup": "Emergency & Hydraulic Transfer Trolleys",
+          "summary": "Crank-operated emergency stretcher trolley with 2-section PP radiolucent top",
+          "description": [
+            "Height adjustable by crank mechanism with foldable handle at foot end",
+            "Two-section moulded PP Top (X-ray translucent)",
+            "Backrest adjustable by crank mechanism, operated by handle at foot end",
+            "Trendelenburg / Reverse Trendelenburg positions by crank mechanism",
+            "Four heavy duty swivel casters of 125mm dia. two with brakes",
+            "Pre-treated and epoxy powder coated",
+            "Provided with 2-Section ABS railings, IV rod, Oxygen cylinder cage and storage"
+          ],
+          "positions": {},
+          "optional_features": [
+            "2-section mattress"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 65W x 65-95H cm (Height Adjustable)",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/luxurious-emergency-stretcher-trolley-phi-201.webp",
+          "width": 704,
+          "height": 448,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2001",
+          "name": "Emergency Recovery Trolley",
+          "slug": "emergency-recovery-trolley-fc-2001",
+          "series": "transfer",
+          "subgroup": "Emergency & Hydraulic Transfer Trolleys",
+          "summary": "Foot-hydraulic recovery trolley with X-ray cassette tray & gas-spring tilt",
+          "description": [
+            "Height adjustable by foot-operated hydraulic pump from 65-95cm",
+            "Two-section removable X-ray translucent top",
+            "Backrest raise adjustable on ratchet",
+            "Trendelenburg / Reverse Trendelenburg positions assisted by gas spring",
+            "Four heavy duty swivel casters of 125mm dia. two with brakes",
+            "Pre-treated and epoxy powder coated",
+            "Provided with Safety side railings, IV rod, Oxygen cylinder cage and storage tray for holding x-ray cassettes"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 210L x 65W x 65-95H cm (Height Adjustable)",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/emergency-recovery-trolley-fc-2001.webp",
+          "width": 590,
+          "height": 519,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2003",
+          "name": "Stretcher Trolley Deluxe",
+          "slug": "stretcher-trolley-deluxe-fc-2003",
+          "series": "transfer",
+          "subgroup": "Stretcher Trolleys & Ambulance Stretchers",
+          "summary": "Deluxe stretcher trolley with swing-away safety rails, IV rod & cylinder cage",
+          "description": [
+            "CRCA / mild steel tubing framework of trolley",
+            "Mounted on 150mm dia. Swivel casters with two brakes",
+            "Removable M.S. Stretcher top with S.S. handle",
+            "Swing-away type safety side railing",
+            "Pre-treated and epoxy powder coated",
+            "Also available in all S.S. framework / S.S. Top",
+            "Utility Tray in the frame of trolley",
+            "Provided with S.S. IV rod and Cylinder cage"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 213L x 56W x 81H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/stretcher-trolley-deluxe-fc-2003.webp",
+          "width": 669,
+          "height": 512,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2004",
+          "name": "Stretcher Trolley Standard (MS/SS)",
+          "slug": "stretcher-trolley-standard-ms-ss-fc-2004",
+          "series": "transfer",
+          "subgroup": "Stretcher Trolleys & Ambulance Stretchers",
+          "summary": "Standard MS/SS stretcher trolley on 150mm swivel castors",
+          "description": [
+            "CRCA / mild steel tubing framework of trolley",
+            "Mounted on 150mm dia. Swivel castors with two brakes",
+            "Removable Stretcher top with S.S. handle",
+            "Pre-treated and epoxy powder coated",
+            "Also available in all S.S. framework / S.S. Top"
+          ],
+          "positions": {},
+          "optional_features": [
+            "IV rod",
+            "Cylinder cage",
+            "Mattress"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 213L x 56W x 81H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/stretcher-trolley-standard-ms-ss-fc-2004.webp",
+          "width": 774,
+          "height": 568,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2007",
+          "name": "Folding Stretcher (1, 2, 3 & 4 Fold)",
+          "slug": "folding-stretcher-1-2-3-4-fold-fc-2007",
+          "series": "transfer",
+          "subgroup": "Stretcher Trolleys & Ambulance Stretchers",
+          "summary": "Lightweight aluminium folding stretcher (159 kg capacity) with carry bag",
+          "description": [
+            "Aluminium folding length wise as well as width wise Fold, provided with bag",
+            "Load bearing capacity 159Kgs",
+            "Gross wt. 6Kg, Net wt. 5Kg"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Unfolded size: 221L x 53W x 15H cm | Folded size: 110L x 18W x 11H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/folding-stretcher-1-2-3-4-fold-fc-2007.webp",
+          "width": 453,
+          "height": 182,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2008",
+          "name": "Ambulance Stretcher",
+          "slug": "ambulance-stretcher-fc-2008",
+          "series": "transfer",
+          "subgroup": "Stretcher Trolleys & Ambulance Stretchers",
+          "summary": "Aluminium alloy auto-folding ambulance stretcher (120+ kg load capacity)",
+          "description": [
+            "Light weight, strong structure. Utilizes high precision mechanical transmission",
+            "Can be automatically folded through the left and right hand control handle",
+            "Made of high quality aluminium alloy tubes",
+            "Load weight >= 120Kg. Product Weight - 40Kg",
+            "Diameter of the castors: 125mm",
+            "Used in various hospitals and medical emergency care centers"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ambulance-stretcher-fc-2008.webp",
+          "width": 754,
+          "height": 477,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "examination",
+      "slug": "examination-couches-and-tables",
+      "name": "Examination Series",
+      "tagline": "Electric and manual examination couches and tables",
+      "intro": "Clinical examination couches and tables built for outpatient departments, clinics, and gynaecology rooms. Available in electric variable-height models with handset control, cabinet-integrated couches with gas-spring backrests, and sturdy CRCA/SS examination tables.",
+      "subgroups": [
+        "Electric Examination Couches",
+        "Manual Examination Couches & Tables"
+      ],
+      "products": [
+        {
+          "code": "PHI-2000",
+          "name": "Electric Examination Couch",
+          "slug": "electric-examination-couch-phi-2000",
+          "series": "examination",
+          "subgroup": "Electric Examination Couches",
+          "summary": "Electric variable-height examination couch (450–850 mm) with handset control",
+          "description": [
+            "Electrically controlled variable height couch has been designed to meet the ever growing needs of the busy practice",
+            "Height 450-850 mm (adjustable)",
+            "Backrest electrically adjustable"
+          ],
+          "positions": {
+            "Features": [
+              "Variable height, backrest",
+              "Electric hand-set control",
+              "Good quality castors",
+              "Comfortable Upholster foam surface"
+            ]
+          },
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Length: 1830 mm, Width: 600 mm, Height: 450-850 mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/electric-examination-couch-phi-2000.webp",
+          "width": 787,
+          "height": 494,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-2000P",
+          "name": "Electric Gynae Examination Couch",
+          "slug": "electric-gynae-examination-couch-phi-2000p",
+          "series": "examination",
+          "subgroup": "Electric Examination Couches",
+          "summary": "Electric gynae examination couch with variable height & lithotomy rods",
+          "description": [
+            "Electrically controlled variable height couch has been designed to meet the ever growing needs of the busy practice",
+            "Height 450-850 mm (adjustable)",
+            "Backrest electrically adjustable",
+            "Pair Of Lithotomy Rods"
+          ],
+          "positions": {
+            "Features": [
+              "Variable height, backrest",
+              "Electric hand-set control",
+              "Good quality castors",
+              "Comfortable Upholster foam surface"
+            ]
+          },
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Length: 1830 mm, Width: 600 mm, Height: 450-850 mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/electric-gynae-examination-couch-phi-2000p.webp",
+          "width": 637,
+          "height": 593,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2005",
+          "name": "Examination Couch",
+          "slug": "examination-couch-fc-2005",
+          "series": "examination",
+          "subgroup": "Manual Examination Couches & Tables",
+          "summary": "Examination couch with 3 drawers, 3 cabinets, BP tray & footstep stool",
+          "description": [
+            "Completely made of heavy CRCA / mild steel sheet",
+            "Adjustable backrest by gas spring system",
+            "Two-section foam padded, upholstered top",
+            "Three drawers and three cabinets",
+            "Tray for B.P apparatus",
+            "Pre-treated and epoxy powder coated",
+            "Provided with single footstep stool"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 187L x 51W x 81H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-couch-fc-2005.webp",
+          "width": 859,
+          "height": 478,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-2006",
+          "name": "Gynae Examination Couch",
+          "slug": "gynae-examination-couch-fc-2006",
+          "series": "examination",
+          "subgroup": "Manual Examination Couches & Tables",
+          "summary": "Gynae examination couch with U-cut top, lithotomy rods, 3 drawers & 3 cabinets",
+          "description": [
+            "Completely made of heavy CRCA / mild steel sheet",
+            "Single-section upholstered top with U cut",
+            "Pair of lithotomy rods with adjustable straps",
+            "Three drawers and three cabinets",
+            "Tray for B.P apparatus",
+            "Pre-treated and epoxy powder coated",
+            "Provided with single footstep stool"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 187L x 51W x 81H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/gynae-examination-couch-fc-2006.webp",
+          "width": 841,
+          "height": 517,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5001",
+          "name": "Examination Table – Two Section",
+          "slug": "examination-table-two-section-fc-5001",
+          "series": "examination",
+          "subgroup": "Manual Examination Couches & Tables",
+          "summary": "Two-section examination table with ratchet backrest and 75mm cushioned top",
+          "description": [
+            "Framework of rectangular CRCA / mild steel tubes",
+            "Backrest adjustable on ratchet mechanism",
+            "Mounted on protective PVC stumps",
+            "Two-section cushioned top with 75mm Foam Mattress with rexine cover",
+            "Pre-treated and epoxy powder coated",
+            "Also available in M.S. / S.S. top option"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 60W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-table-two-section-fc-5001.webp",
+          "width": 824,
+          "height": 598,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5002",
+          "name": "Gynae Examination Table",
+          "slug": "gynae-examination-table-fc-5002",
+          "series": "examination",
+          "subgroup": "Manual Examination Couches & Tables",
+          "summary": "Gynae examination table with perineal cut, lithotomy poles & ratchet backrest",
+          "description": [
+            "Framework made of Rectangular CRC tubes",
+            "Backrest adjustable on ratchet mechanism",
+            "Legs fitted with PVC Stumps",
+            "Provided with a pair of lithotomic poles with adjustable straps",
+            "5cm foam cushioned top covered with rexine with perineal cut",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 60W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/gynae-examination-table-fc-5002.webp",
+          "width": 684,
+          "height": 633,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5003",
+          "name": "Examination Table Plain",
+          "slug": "examination-table-plain-fc-5003",
+          "series": "examination",
+          "subgroup": "Manual Examination Couches & Tables",
+          "summary": "Plain CRCA examination table on protective PVC stumps",
+          "description": [
+            "Framework of rectangular CRCA / mild steel tubes",
+            "Mounted on protective PVC stumps",
+            "Powder coated CRCA sheet top",
+            "Pre-treated and epoxy powder coated",
+            "Also available in SS Top"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Cushioned with 75mm Foam Mattress with rexine cover"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 60W x 60H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-table-plain-fc-5003.webp",
+          "width": 209,
+          "height": 127,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "gynae",
+      "slug": "gynae-and-obstetric-beds",
+      "name": "Gynae & Obstetric Series",
+      "tagline": "Electric and hydraulic labour delivery beds and obstetric tables",
+      "intro": "Purpose-built labour delivery room (LDR) beds and telescopic obstetric tables supporting comfortable positioning and clinical access during delivery. Features include electric or hydraulic height adjustment, Trendelenburg tilt, sliding leg sections, lithotomy crutches, and stainless steel waste basins.",
+      "subgroups": [
+        "Labour Delivery Room Beds",
+        "Obstetric & Delivery Tables"
+      ],
+      "products": [
+        {
+          "code": "PHI-901",
+          "name": "Labour Delivery Room Bed – Electric",
+          "slug": "labour-delivery-room-bed-electric-phi-901",
+          "series": "gynae",
+          "subgroup": "Labour Delivery Room Beds",
+          "summary": "Electric LDR bed with sliding leg section, ABS panels & lithotomy supports",
+          "description": [
+            "Tubular Framework mounted on 125mm dia diagonally locking castors (with two brakes)",
+            "Three section top made up of Bakelite Sheet covered with 3 section mattress",
+            "Provided with ABS panel and ABS railing",
+            "Trendelenburg / Reverse Trendelenburg positions, height adjustment, Back section adjustment through electric actuator system",
+            "Leg end section can slide under the main section",
+            "Provided with a pair of Upholstery Lithotomy positions",
+            "S.S. Telescopic IV Rod, Detachable S.S. Tray"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Battery backup",
+            "Central locking wheels"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall size: 1880L x 660W x 600-800H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/labour-delivery-room-bed-electric-phi-901.webp",
+          "width": 604,
+          "height": 421,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-902",
+          "name": "Labour Delivery Room Bed – Hydraulic",
+          "slug": "labour-delivery-room-bed-hydraulic-phi-902",
+          "series": "gynae",
+          "subgroup": "Labour Delivery Room Beds",
+          "summary": "Hydraulic LDR bed with SS 3-section top, sliding leg section & gas-spring tilt",
+          "description": [
+            "Tubular framework mounted on 125 mm dia diagonally locking casters (two with brakes)",
+            "Three section top made up of S.S.",
+            "Trendelenburg / Reverse Trendelenburg positions adjustment through gas spring",
+            "Provided with ABS panel and ABS railing",
+            "Height adjustment through hydraulic pump",
+            "Back section adjustment on ratchet mechanism",
+            "Leg end section can slide under the main section",
+            "Provided with a pair of Upholstery Lithotomy positions",
+            "S.S. Telescopic IV Rod, Detachable S.S. Tray"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Size: 1880L x 660W x 600-800H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/labour-delivery-room-bed-hydraulic-phi-902.webp",
+          "width": 557,
+          "height": 396,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9003",
+          "name": "Telescopic Labour Table",
+          "slug": "telescopic-labour-table-fc-9003",
+          "series": "gynae",
+          "subgroup": "Obstetric & Delivery Tables",
+          "summary": "Telescopic 3-section SS labour table with gas-spring Trendelenburg tilt",
+          "description": [
+            "Tubular CRCA / M.S. powder coated framework mounted on PVC stumps",
+            "Three section heavy S.S. top",
+            "Backrest section adjustable on ratchet",
+            "Leg-end section can slide under the middle section of the table",
+            "Trendelenburg position obtained by gas spring mechanism from back end",
+            "S.S. safety railing provided on 3 sides",
+            "Provided with pair of height adjustable foam padded knee crutches",
+            "Supplied with waste collecting S.S. basin",
+            "Also available in full SS"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 180L x 68W x 75H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/telescopic-labour-table-fc-9003.webp",
+          "width": 587,
+          "height": 477,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9008",
+          "name": "Obstetric Labour Table (Hydraulic)",
+          "slug": "obstetric-labour-table-hydraulic-fc-9008",
+          "series": "gynae",
+          "subgroup": "Obstetric & Delivery Tables",
+          "summary": "Single-action hydraulic obstetric labour table with U-cut middle section",
+          "description": [
+            "Movement Controlled by Single Action hydraulic pump to achieve smooth and efficient operation without any jerks",
+            "Table is mounted on 125mm castor wheels with brake",
+            "Table top in three sections. Backrest adjustable S.S. top on ratchet",
+            "Middle section with U cut & leg section can slide completely under main frame",
+            "The whole top can be tilted to trendelenburg position with the help of Lever Handle",
+            "Pre treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [
+            "Lithotomy rod",
+            "Hand grip",
+            "Railing on head and sides",
+            "Stainless Steel bowl",
+            "Mattress in three part"
+          ],
+          "dimensions": "Overall Size: 1870L x 680W x 760 to 900 mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/obstetric-labour-table-hydraulic-fc-9008.webp",
+          "width": 680,
+          "height": 528,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9009",
+          "name": "Delivery Table (3-Section)",
+          "slug": "delivery-table-3-section-fc-9009",
+          "series": "gynae",
+          "subgroup": "Obstetric & Delivery Tables",
+          "summary": "3-section knockdown delivery table with independent ratchet adjustments",
+          "description": [
+            "Made in 3 sections independently adjustable on ratchet mechanism",
+            "Adjustable back rest and leg section with mechanism to varying positions capable of tilting for obstetric and gynecological use",
+            "Framework made up of powder coated rectangular CRCA tube with upholstered top",
+            "Supplied completely with S.S. bowl and two standard padded leg holders",
+            "Knockdown construction"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Size of assembled table: approx. 1800L x 550W x 800H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/delivery-table-3-section-fc-9009.webp",
+          "width": 563,
+          "height": 462,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "chairs",
+      "slug": "hospital-chairs-and-wheelchairs",
+      "name": "Chair Series",
+      "tagline": "Dialysis chairs, blood donor chairs, KMC chairs, wheelchairs & waiting chairs",
+      "intro": "Ergonomic patient seating and mobility solutions for dialysis units, blood banks, NICU/maternity wards, and hospital waiting areas. Includes electric and hydraulic multi-treatment chairs, blood donor chairs, Kangaroo Mother Care (KMC) chairs, wheelchairs, and 3-seater waiting chairs.",
+      "subgroups": [
+        "Treatment & Care Chairs",
+        "Wheelchairs & Waiting Chairs"
+      ],
+      "products": [
+        {
+          "code": "PHI-301",
+          "name": "Blood Donor / Transfusion Chair",
+          "slug": "blood-donor-transfusion-chair-phi-301",
+          "series": "chairs",
+          "subgroup": "Treatment & Care Chairs",
+          "summary": "Fixed-height blood donor & transfusion chair with ratchet back and leg rest",
+          "description": [
+            "Blood sampling chair with fixed height",
+            "Comfortable upholstery with good density",
+            "Steel quality / epoxy paint",
+            "Adjusting back rest on ratchet mechanism",
+            "Adjusting leg rest via a self-locking ratchet mechanism",
+            "Every position adjustable by serrated blocks system",
+            "Load capacity: 125kg",
+            "Also available in full SS/MS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Height: 670 mm, Width: 600 mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/blood-donor-transfusion-chair-phi-301.webp",
+          "width": 573,
+          "height": 544,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-302",
+          "name": "Electric Dialysis / Multi-Treatment Chair",
+          "slug": "electric-dialysis-multi-treatment-chair-phi-302",
+          "series": "chairs",
+          "subgroup": "Treatment & Care Chairs",
+          "summary": "Electric dialysis & multi-treatment chair (250 kg load) with remote control",
+          "description": [
+            "The back, leg and height sections can be adjusted by electric remote mechanism",
+            "The armrests automatically move with the chair during back adjustment",
+            "The armrests are quickly adjustable in height, tilt and direction and easily locked in place",
+            "Maximum load - 250 kg | Product weight - 80 kg",
+            "Upholstery thickness - 100mm comfort upholstery, IV rod"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Trendelenburg / Reverse Trendelenburg",
+            "Central locking castors",
+            "Battery backup",
+            "Nurse call system",
+            "Adjustable SS tray"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Size: Width 600 mm, Height 500-850 mm with castors, Length 1880 mm (back 800 mm, seat 470 mm, leg 550 mm)",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/electric-dialysis-multi-treatment-chair-phi-302.webp",
+          "width": 573,
+          "height": 550,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-302P",
+          "name": "Hydraulic Dialysis / Multi-Treatment Chair",
+          "slug": "hydraulic-dialysis-multi-treatment-chair-phi-302p",
+          "series": "chairs",
+          "subgroup": "Treatment & Care Chairs",
+          "summary": "Hydraulic foot-pump dialysis chair (250 kg load) with gas-spring backrest",
+          "description": [
+            "Backrest, knee-rest and height can be adjusted for enhanced patient comfort and positioning",
+            "Backrest and Knee-rest elevation is operated by gas spring mechanism",
+            "Armrests are adjustable and can be easily positioned as required",
+            "Height: 500-850 mm, adjustable by hydraulic foot pump",
+            "Maximum load - 250 kg | Product weight - 80 kg",
+            "Upholstery thickness - 100mm comfort upholstery, IV rod"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Central locking castors",
+            "Adjustable Cardiac Table"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Size: 1880L x 600W mm | Height: 500-850 mm (back 800 mm, seat 470 mm, leg 550 mm)",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/hydraulic-dialysis-multi-treatment-chair-phi-302p.webp",
+          "width": 536,
+          "height": 529,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-303C",
+          "name": "Kangaroo Mother Care (KMC) Chair",
+          "slug": "kangaroo-mother-care-kmc-chair-phi-303c",
+          "series": "chairs",
+          "subgroup": "Treatment & Care Chairs",
+          "summary": "Stainless steel KMC chair (175 kg load) convertible to bed position",
+          "description": [
+            "KMC Chair's structure is made from stainless steel round tube",
+            "Three inch first grade foam cushion on back, seat and foot end covered with soft skin friendly foam leather",
+            "Wide laminated armrests removable and interchangeable, anti-skid pads at all four legs",
+            "Padded foot rest and removable cushioned head rest",
+            "Weight capacity of chair 175 kg | Weight capacity of armrest 15 kg",
+            "Can be converted in bed position",
+            "Back and leg section adjustable on ratchet mechanism"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Size: 24\" x 72\", Height 18\"",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/kangaroo-mother-care-kmc-chair-phi-303c.webp",
+          "width": 628,
+          "height": 544,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-304",
+          "name": "Foldable Wheel Chair",
+          "slug": "foldable-wheel-chair-phi-304",
+          "series": "chairs",
+          "subgroup": "Wheelchairs & Waiting Chairs",
+          "summary": "Foldable hospital wheelchair (PHI-304)",
+          "description": [],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/foldable-wheel-chair-phi-304.webp",
+          "width": 502,
+          "height": 799,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-305",
+          "name": "Fixed Wheel Chair",
+          "slug": "fixed-wheel-chair-phi-305",
+          "series": "chairs",
+          "subgroup": "Wheelchairs & Waiting Chairs",
+          "summary": "Fixed hospital wheelchair (PHI-305)",
+          "description": [],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/fixed-wheel-chair-phi-305.webp",
+          "width": 263,
+          "height": 273,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-306",
+          "name": "3-Seater Waiting Chairs",
+          "slug": "3-seater-waiting-chairs-phi-306",
+          "series": "chairs",
+          "subgroup": "Wheelchairs & Waiting Chairs",
+          "summary": "3-seater hospital waiting chair with cushioned seats (PHI-306)",
+          "description": [],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/3-seater-waiting-chairs-phi-306.webp",
+          "width": 749,
+          "height": 368,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-306C",
+          "name": "SS 3-Seater Waiting Chair",
+          "slug": "ss-3-seater-waiting-chair-phi-306c",
+          "series": "chairs",
+          "subgroup": "Wheelchairs & Waiting Chairs",
+          "summary": "Stainless steel 3-seater hospital waiting chair (PHI-306C)",
+          "description": [],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ss-3-seater-waiting-chair-phi-306c.webp",
+          "width": 942,
+          "height": 417,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "ot",
+      "slug": "ot-tables-and-lights",
+      "name": "OT & ICU Series",
+      "tagline": "Hydraulic & electric OT tables, LED OT lights, crash carts, trolleys & scrub sinks",
+      "intro": "Complete operation theatre and critical-care equipment manufactured to rigorous clinical standards. Includes C-arm compatible electric and hydraulic OT tables, LED surgical and examination lights, laparoscopic monitor trolleys, crash carts, medicine trolleys, Mayo's instrument stands, and automatic scrub sinks.",
+      "subgroups": [
+        "OT Tables",
+        "Examination OT Lights",
+        "Surgical OT Lights",
+        "OT & ICU Trolleys & Scrub Sink"
+      ],
+      "products": [
+        {
+          "code": "PHI-401",
+          "name": "Hydraulic Surgical OT Table",
+          "slug": "hydraulic-surgical-ot-table-phi-401",
+          "series": "ot",
+          "subgroup": "OT Tables",
+          "summary": "Centric-pillar hydraulic surgical OT table with SS base and 4-section top",
+          "description": [
+            "Hydraulic surgical operating table have Centric Pillars, Stainless Fitting, Detachable head and leg, four sectional",
+            "Base and cover made of high grade SS",
+            "Mechanism provides smooth, step less articulation of the table top for precise patient positioning",
+            "Press paddle given for height adjustment",
+            "Suitable for surgeries like general, urology, gynaecology",
+            "Floor Locking System: Manual"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Split Leg"
+          ],
+          "standard_accessories": [
+            "Anesthetic Screen",
+            "Shoulder Support with pad",
+            "Arms board with pad",
+            "Lateral support with pad",
+            "Knee crutches",
+            "Water proof rubber mattress"
+          ],
+          "dimensions": "Tabletop: 1910L x 522W mm | Height: 750–1000 mm | Trendelenburg (Rev.): 25° | Lateral Tilt: ±20° | Back: ±60° | Head: ±60° | Leg: 0°–90°",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/hydraulic-surgical-ot-table-phi-401.webp",
+          "width": 441,
+          "height": 475,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-402",
+          "name": "C-Arm Compatible Hydraulic Operating Table",
+          "slug": "c-arm-compatible-hydraulic-operating-table-phi-402",
+          "series": "ot",
+          "subgroup": "OT Tables",
+          "summary": "Eccentric-pillar C-Arm compatible hydraulic OT table with radio-translucent top",
+          "description": [
+            "C-Arm Compatible hydraulic operating table is fully manually operated table having Eccentric Pillars, Stainless Fitting, Detachable head, leg and pelvic section, Four sectional radio-translucent top",
+            "Base and cover made of SS, mechanism provides smooth, step less articulation of the table top for precise patient positioning",
+            "Press paddle given for height adjustment",
+            "Suitable for all kind of surgeries like general, vascular, cardiac, neurology, urology, gynaecology and laparoscopy",
+            "Floor Locking System: Manual"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Split Leg"
+          ],
+          "standard_accessories": [
+            "Anaesthetic Screen",
+            "Shoulder Support with pad",
+            "Arms board with pad",
+            "Lateral support with pad",
+            "Knee crutches",
+            "Water proof rubber mattress"
+          ],
+          "dimensions": "Tabletop: 1910L x 522W mm | Height: 750–1000 mm | Trendelenburg (Rev.): 25° | Lateral Tilt: ±20° | Back: ±60° | Head: ±60° | Leg: 0°–90°",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/c-arm-compatible-hydraulic-operating-table-phi-402.webp",
+          "width": 456,
+          "height": 335,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-403",
+          "name": "Top Slide C-Arm Compatible Full Electric OT Table",
+          "slug": "top-slide-c-arm-compatible-full-electric-ot-table-phi-403",
+          "series": "ot",
+          "subgroup": "OT Tables",
+          "summary": "Full electric C-Arm compatible OT table with longitudinal top slide",
+          "description": [
+            "Top slide C-Arm compatible full electric OT table base and column are made of high quality medical SS",
+            "It has non-reflecting surface, is antibacterial and easy to clean",
+            "Positions obtained by remote control - Top sliding 5 inch back/forward, height adjustment, lateral tilts, Trendelenburg, flex-reflex, chair position and longitudinal sliding top",
+            "Suitable for all kind of surgeries like general, vascular, cardiac, neurology, urology, gynaecology, plastic and laparoscopy",
+            "Floor Locking System: Manual"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [
+            "Anaesthetic Screen",
+            "Shoulder Support with pad",
+            "Arms board with pad",
+            "Lateral support with pad",
+            "Knee crutches",
+            "Water proof rubber mattress"
+          ],
+          "dimensions": "Tabletop: 1910L x 522W mm | Height: 750–1000 mm | Top Slide: 8\" Reverse & 8\" Forward | Trendelenburg (Rev.): 25° | Lateral Tilt: ±20° | Back: ±60° | Head: ±60° | Leg: 0°–90°",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/top-slide-c-arm-compatible-full-electric-ot-table-phi-403.webp",
+          "width": 533,
+          "height": 416,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-404",
+          "name": "Electric Gynae OT Table",
+          "slug": "electric-gynae-ot-table-phi-404",
+          "series": "ot",
+          "subgroup": "OT Tables",
+          "summary": "Electric gynae OT table with SS column cover and remote positioning",
+          "description": [
+            "Suitable for all kinds of gynecological operations",
+            "The cover for base and column is made of high grade SS, is anti-rust and easy to clean",
+            "Positions obtained by remote control - Lateral tilts, Trendelenburg, flex-reflex, chair position and longitudinal position",
+            "Suitable for all kind of surgeries like general, vascular, cardiac, neurology, urology, gynaecology, proctology, laparoscopy and others"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Battery backup"
+          ],
+          "standard_accessories": [
+            "Birth handle 2pcs",
+            "Gynae Tray",
+            "Anaesthetic Screen",
+            "Shoulder Support with pad",
+            "Arms board with pad",
+            "Lateral support with pad",
+            "Knee crutches",
+            "Water proof rubber mattress"
+          ],
+          "dimensions": "Tabletop: 1900L x 520W mm | Height: 750–1000 mm | Trendelenburg (Rev.): 25° | Leg Section: 0°–90°",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/electric-gynae-ot-table-phi-404.webp",
+          "width": 494,
+          "height": 354,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-H4",
+          "name": "Examination OT Light (PHI-H4)",
+          "slug": "examination-ot-light-phi-h4-phi-h4",
+          "series": "ot",
+          "subgroup": "Examination OT Lights",
+          "summary": "12 LED, 60,000 Lux autofocus examination OT light",
+          "description": [
+            "12 LED mobile examination light with autofocus and 60,000 Lux output"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "12"
+            ],
+            [
+              "Diameter of Dome",
+              "200 mm"
+            ],
+            [
+              "LUX of light head",
+              "60,000"
+            ],
+            [
+              "Color Temperature",
+              "4300K – 5000K"
+            ],
+            [
+              "Input Power",
+              "12 Watt"
+            ],
+            [
+              "Spot Dia",
+              "100–250 mm"
+            ],
+            [
+              "LED Life",
+              "More Than 50,000 Hrs"
+            ],
+            [
+              "Focusing Type",
+              "Autofocus"
+            ],
+            [
+              "Depth of Field",
+              "100–220 mm"
+            ],
+            [
+              "Shadow Reduction",
+              "100% Lamp"
+            ],
+            [
+              "Lamp Housing Type",
+              "Corrosion Resistive"
+            ],
+            [
+              "Dome Body",
+              "Aluminium"
+            ],
+            [
+              "Degree & dia. of lens",
+              "3 degree and 35 mm"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-ot-light-phi-h4-phi-h4.webp",
+          "width": 189,
+          "height": 633,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-C18",
+          "name": "Examination OT Light (PHI-C18)",
+          "slug": "examination-ot-light-phi-c18-phi-c18",
+          "series": "ot",
+          "subgroup": "Examination OT Lights",
+          "summary": "18 LED, 80,000 Lux autofocus examination OT light",
+          "description": [
+            "18 LED examination light with autofocus and 80,000 Lux output"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "18"
+            ],
+            [
+              "Diameter of Dome",
+              "200 mm"
+            ],
+            [
+              "LUX of light head",
+              "80,000"
+            ],
+            [
+              "Color Temperature",
+              "4300K – 5000K"
+            ],
+            [
+              "Input Power",
+              "12 Watt"
+            ],
+            [
+              "Spot Dia",
+              "100–250 mm"
+            ],
+            [
+              "LED Life",
+              "More Than 50,000 Hrs"
+            ],
+            [
+              "Focusing Type",
+              "Autofocus"
+            ],
+            [
+              "Depth of Field",
+              "100–220 mm"
+            ],
+            [
+              "Shadow Reduction",
+              "100%"
+            ],
+            [
+              "Lamp Housing Type",
+              "Corrosion Resistive"
+            ],
+            [
+              "Dome Body",
+              "Aluminium"
+            ],
+            [
+              "Degree & dia. of lens",
+              "3 degree and 35 mm"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-ot-light-phi-c18-phi-c18.webp",
+          "width": 365,
+          "height": 590,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-7",
+          "name": "Examination OT Light (PHI-7)",
+          "slug": "examination-ot-light-phi-7-phi-7",
+          "series": "ot",
+          "subgroup": "Examination OT Lights",
+          "summary": "7 LED, 25,000 Lux examination light with digital intensity control",
+          "description": [
+            "7 LED mobile examination light with 25,000 Lux output and 10–100 digital intensity control"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "7"
+            ],
+            [
+              "Intensity",
+              "25,000 Lux"
+            ],
+            [
+              "Spot Dia",
+              "100–150 mm"
+            ],
+            [
+              "Diameter of Light",
+              "200 mm"
+            ],
+            [
+              "Color Temperature",
+              "4350K"
+            ],
+            [
+              "Input Power",
+              "12 Watt"
+            ],
+            [
+              "Depth Illumination",
+              "10–15 cm"
+            ],
+            [
+              "Color Rendering Index",
+              "95 Ra"
+            ],
+            [
+              "Focusing Type",
+              "Fix"
+            ],
+            [
+              "LED Life",
+              "More Than 50,000 Hrs"
+            ],
+            [
+              "Intensity Control",
+              "10–100 Digital"
+            ],
+            [
+              "Power Supply",
+              "220V / 50Hz AC"
+            ],
+            [
+              "Power",
+              "9 Watt"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/examination-ot-light-phi-7-phi-7.webp",
+          "width": 213,
+          "height": 607,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Iris Series OT Lights",
+          "slug": "iris-series-ot-lights",
+          "series": "ot",
+          "subgroup": "Surgical OT Lights",
+          "summary": "18 LED, 160,000 Lux surgical OT light (700 mm dome)",
+          "description": [
+            "Ceiling-mounted surgical LED OT light with 160,000 Lux intensity and 5 memory function remote control"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "18"
+            ],
+            [
+              "Intensity",
+              "160,000 Lux"
+            ],
+            [
+              "Diameter of Light",
+              "700 mm"
+            ],
+            [
+              "Spot Diameter",
+              "100–150 mm"
+            ],
+            [
+              "Depth Lumination",
+              "10–15 cm"
+            ],
+            [
+              "Colour Temp.",
+              "3800–5200K"
+            ],
+            [
+              "Colour Rendering Index",
+              "91 Ra"
+            ],
+            [
+              "Focussing",
+              "Fixed"
+            ],
+            [
+              "LED Average Life",
+              "> 50,000 Hrs."
+            ],
+            [
+              "Intensity Control",
+              "10–100 Digital"
+            ],
+            [
+              "Power Supply",
+              "220V / 50Hz AC"
+            ],
+            [
+              "Power",
+              "36 Watt"
+            ],
+            [
+              "Special Function Control",
+              "5 Memory Function with Remote Control"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/iris-series-ot-lights.webp",
+          "width": 732,
+          "height": 500,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Cygnus Series OT Lights",
+          "slug": "cygnus-series-ot-lights",
+          "series": "ot",
+          "subgroup": "Surgical OT Lights",
+          "summary": "48 LED, 160,000 Lux surgical OT light (95 Ra, adjustable focus)",
+          "description": [
+            "Ceiling-mounted surgical LED OT light with 48 LEDs, 160,000 Lux intensity, and adjustable focusing"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "48"
+            ],
+            [
+              "Intensity",
+              "160,000 Lux"
+            ],
+            [
+              "Diameter of Light",
+              "500 mm"
+            ],
+            [
+              "Spot Diameter",
+              "100–150 mm"
+            ],
+            [
+              "Depth Lumination",
+              "10–15 cm"
+            ],
+            [
+              "Colour Temp.",
+              "3800–5200K"
+            ],
+            [
+              "Colour Rendering Index",
+              "95 Ra"
+            ],
+            [
+              "Focussing",
+              "Adjustable"
+            ],
+            [
+              "LED Average Life",
+              "> 50,000 Hrs."
+            ],
+            [
+              "Intensity Control",
+              "10–100 Digital"
+            ],
+            [
+              "Power Supply",
+              "220V / 50Hz"
+            ],
+            [
+              "Power",
+              "48 Watt"
+            ],
+            [
+              "Special Function Control",
+              "5 Memory Function with Remote Control"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cygnus-series-ot-lights.webp",
+          "width": 781,
+          "height": 573,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Vela Series OT Lights",
+          "slug": "vela-series-ot-lights",
+          "series": "ot",
+          "subgroup": "Surgical OT Lights",
+          "summary": "90 LED, 200,000 Lux surgical OT light (595 mm dome)",
+          "description": [
+            "High-intensity 90 LED surgical OT light delivering 200,000 Lux with 5 memory function remote control"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "90"
+            ],
+            [
+              "Intensity",
+              "200,000 Lux"
+            ],
+            [
+              "Diameter of Light",
+              "595 mm"
+            ],
+            [
+              "Spot Diameter",
+              "100–150 mm"
+            ],
+            [
+              "Depth Lumination",
+              "10–15 cm"
+            ],
+            [
+              "Colour Temp.",
+              "3800–5200K"
+            ],
+            [
+              "Colour Rendering Index",
+              "91 Ra"
+            ],
+            [
+              "Focussing",
+              "Manual"
+            ],
+            [
+              "LED Average Life",
+              "> 50,000 Hrs."
+            ],
+            [
+              "Intensity Control",
+              "10–100 Digital"
+            ],
+            [
+              "Power Supply",
+              "220V / 50Hz AC"
+            ],
+            [
+              "Power",
+              "150 Watt"
+            ],
+            [
+              "Special Function Control",
+              "5 Memory Function with Remote Control"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/vela-series-ot-lights.webp",
+          "width": 754,
+          "height": 374,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "",
+          "name": "Ivy Series OT Lights",
+          "slug": "ivy-series-ot-lights",
+          "series": "ot",
+          "subgroup": "Surgical OT Lights",
+          "summary": "60 LED, 160,000 Lux surgical OT light (630 mm dome)",
+          "description": [
+            "60 LED surgical OT light delivering 160,000 Lux with manual focusing and remote control"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [
+            [
+              "Number of LED",
+              "60"
+            ],
+            [
+              "Intensity",
+              "160,000 Lux"
+            ],
+            [
+              "Diameter of Light",
+              "630 mm"
+            ],
+            [
+              "Spot Diameter",
+              "100–150 mm"
+            ],
+            [
+              "Depth Lumination",
+              "10–15 cm"
+            ],
+            [
+              "Colour Temp.",
+              "3800–5200K"
+            ],
+            [
+              "Colour Rendering Index",
+              "91 Ra"
+            ],
+            [
+              "Focussing",
+              "Manual"
+            ],
+            [
+              "LED Average Life",
+              "> 50,000 Hrs."
+            ],
+            [
+              "Intensity Control",
+              "10–100 Digital"
+            ],
+            [
+              "Power Supply",
+              "220V / 50Hz AC"
+            ],
+            [
+              "Power",
+              "65 Watt"
+            ],
+            [
+              "Special Function Control",
+              "5 Memory Function with Remote Control"
+            ]
+          ],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ivy-series-ot-lights.webp",
+          "width": 794,
+          "height": 483,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9006",
+          "name": "Laparoscopic / Monitor Trolley",
+          "slug": "laparoscopic-monitor-trolley-fc-9006",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "4-shelf laparoscopic & monitor trolley with lockable drawer and power panel",
+          "description": [
+            "Four CRCA / mild steel shelves with stainless steel railing",
+            "One drawer at bottom with lock and key",
+            "Provided with Oxygen Cylinder Cage, IV rod",
+            "Switch & socket panel for medical equipment",
+            "Trolley mounted on 100mm dia. Swivel casters, two with brakes",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in All S.S. framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/laparoscopic-monitor-trolley-fc-9006.webp",
+          "width": 278,
+          "height": 577,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9007",
+          "name": "Crash Cart",
+          "slug": "crash-cart-fc-9007",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "SS emergency crash cart with 6 drawers, 6 eye-level bins & 3 shelves",
+          "description": [
+            "Framework made up of S.S. tubes",
+            "Two light weight polystyrene boxes each with three drawers",
+            "Upper drawer with medicine container of different sizes",
+            "Provision to hold oxygen cylinder made up of M.S.",
+            "Six number color hand out small bins at eye level",
+            "Total three S.S. shelves with railings to carry medical equipment",
+            "Provided with S.S. IV Rod, corner buffers",
+            "The cart mounted on 125mm dia castors 2 with brakes",
+            "Also available in MS/SS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 960L x 500W x 1545H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/crash-cart-fc-9007.webp",
+          "width": 327,
+          "height": 577,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-508",
+          "name": "Emergency Medicine Trolley",
+          "slug": "emergency-medicine-trolley-phi-508",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "5-drawer emergency medicine trolley with oxygen cylinder holder & IV rod",
+          "description": [
+            "Mild steel framework with five drawers for medicine",
+            "Upper drawer with medicine container of different sizes",
+            "Provision to hold oxygen cylinder made up of M.S.",
+            "S.S. shelves with railings to carry medical equipment",
+            "Provided with S.S. IV Rod, corner buffers",
+            "The cart mounted on 125mm diameter castors 2 with brakes",
+            "Also available in Complete S.S."
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 750L x 500W x 810H mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/emergency-medicine-trolley-phi-508.webp",
+          "width": 239,
+          "height": 321,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-509",
+          "name": "ABS Medicine Trolley",
+          "slug": "abs-medicine-trolley-phi-509",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "ABS 5-drawer medicine trolley with SS shelves and 125mm castors",
+          "description": [
+            "ABS framework with five drawers for medicine",
+            "Provision to hold oxygen cylinder made up of M.S.",
+            "S.S. shelves with railings to carry medical equipment",
+            "Provided with S.S. IV Rod, corner buffers",
+            "Mounted on 125mm dia. castors 2 with brakes"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 750 x 520 x 960 mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/abs-medicine-trolley-phi-509.webp",
+          "width": 445,
+          "height": 586,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9004",
+          "name": "O.T. Mayo's Instrument Trolley with S.S. Tray",
+          "slug": "o-t-mayo-s-instrument-trolley-with-s-s-tray-fc-9004",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "Knob-adjustable Mayo's instrument trolley with 600x400 mm SS tray",
+          "description": [
+            "Rectangular CRC tubes mounted on 50 mm dia. Castors",
+            "Height adjustable by Knob",
+            "S.S. tray of approx. size 600mm x 400mm",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in S.S. framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "S.S. tray approx. size: 600mm x 400mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/o-t-mayo-s-instrument-trolley-with-s-s-tray-fc-9004.webp",
+          "width": 593,
+          "height": 646,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-9005",
+          "name": "O.T. Mechanical Mayo's Instrument Trolley",
+          "slug": "o-t-mechanical-mayo-s-instrument-trolley-fc-9005",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "Gear-adjustable full SS Mayo's trolley with 900x500 mm SS tray",
+          "description": [
+            "Full SS tubular framework mounted on 50 mm dia. casters",
+            "Height adjustable by gear handles from both sides",
+            "S.S. tray of approx. size 900mm x 500mm",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in M.S. framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "S.S. tray approx. size: 900mm x 500mm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/o-t-mechanical-mayo-s-instrument-trolley-fc-9005.webp",
+          "width": 578,
+          "height": 611,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "PHI-510",
+          "name": "Automatic Scrub Sink",
+          "slug": "automatic-scrub-sink-phi-510",
+          "series": "ot",
+          "subgroup": "OT & ICU Trolleys & Scrub Sink",
+          "summary": "SS 304 surgical scrub sink with sensor timer, thermostatic mixing valve & foot valve",
+          "description": [
+            "Scrub Sink is constructed in S.S 304 - 18 SWG with Matt finishing of surface with easy to clean surface",
+            "Surgical scrub sinks feature adjustable water temperature, all stainless steel construction & automatic timer control sensor. Comes with foot operated valve",
+            "Adjustable thermostatic controlled pressure regulating mixing valve, one per station (APTCR)",
+            "Check stop strainers for ease of maintenance",
+            "Automatic water timer controller sensor (As per the customer requirement)",
+            "High mount swivel gooseneck spout foot pedal soap dispenser pump (Available only on customer demand)",
+            "Easy Installation",
+            "Available in manual, semi automatic, fully automatic and automatic with hot and cool water arrangement"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/automatic-scrub-sink-phi-510.webp",
+          "width": 666,
+          "height": 659,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "slug": "ward-equipment",
+      "name": "Ward Equipment Series",
+      "tagline": "Bedside lockers, trolleys, cardiac tables, screens, stools & footsteps",
+      "intro": "Essential ward furniture for hospitals and nursing homes, manufactured in pre-treated epoxy powder-coated CRCA and stainless steel. Covers ABS and metal bedside lockers, dressing and instrument trolleys, linen trolleys, overbed cardiac tables, bedside screens, IV stands, stools, and footsteps.",
+      "subgroups": [
+        "Bedside Lockers & Cabinets",
+        "Ward & Linen Trolleys",
+        "Cardiac Tables",
+        "Screens, Stands, Stools & Footsteps"
+      ],
+      "products": [
+        {
+          "code": "FC-3001",
+          "name": "Bedside Locker – Standard",
+          "slug": "bedside-locker-standard-fc-3001",
+          "series": "ward",
+          "subgroup": "Bedside Lockers & Cabinets",
+          "summary": "Standard CRCA bedside locker with SS polished top",
+          "description": [
+            "Machine pressed sheet box with door of heavy gauge",
+            "Assembled to CRC tubular legs of 2.5cms dia.",
+            "Stainless steel polished top",
+            "Mounted on protective PVC Stumps",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 40L x 40W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-locker-standard-fc-3001.webp",
+          "width": 240,
+          "height": 420,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3002",
+          "name": "Bedside Locker – Deluxe",
+          "slug": "bedside-locker-deluxe-fc-3002",
+          "series": "ward",
+          "subgroup": "Bedside Lockers & Cabinets",
+          "summary": "Deluxe CRCA bedside locker with drawer and SS polished top",
+          "description": [
+            "Complete locker box made of machine pressed CRCA sheet",
+            "Closed from three sides and a suitable drawer for extra storage",
+            "Stainless steel polished top",
+            "Mounted on PVC Stumps / on 5 cms dia. casters for easy movement",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 40L x 40W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-locker-deluxe-fc-3002.webp",
+          "width": 247,
+          "height": 423,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3002P",
+          "name": "Bedside Locker – Deluxe ABS",
+          "slug": "bedside-locker-deluxe-abs-fc-3002p",
+          "series": "ward",
+          "subgroup": "Bedside Lockers & Cabinets",
+          "summary": "Moulded ABS bedside locker with cabinet, drawer & 5cm castors",
+          "description": [
+            "Complete locker box made of strong ABS plastic",
+            "Smooth premium-finish ABS Top",
+            "Provided with one storage cabinet and single drawer under the top and space for keeping utilities",
+            "Mounted on 5 cms dia. castors for easy movement",
+            "Smooth edges and ergonomic handles"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 45L x 45W x 75H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-locker-deluxe-abs-fc-3002p.webp",
+          "width": 221,
+          "height": 415,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3003",
+          "name": "Bedside Cabinet – ABS",
+          "slug": "bedside-cabinet-abs-fc-3003",
+          "series": "ward",
+          "subgroup": "Bedside Lockers & Cabinets",
+          "summary": "ABS bedside cabinet with single drawer, cabinet & ergonomic handles",
+          "description": [
+            "Complete locker box made of strong ABS plastic",
+            "Smooth premium-finish ABS Top",
+            "Provided with one storage cabinet and single drawer under the top and space for keeping utilities",
+            "Mounted on 5 cms dia. castors for easy movement",
+            "Smooth edges and ergonomic handles"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 45L x 45W x 75H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-cabinet-abs-fc-3003.webp",
+          "width": 243,
+          "height": 339,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3004",
+          "name": "Dressing Trolley",
+          "slug": "dressing-trolley-fc-3004",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "SS dressing trolley with 2 shelves, basin & bucket provision",
+          "description": [
+            "Stainless Steel tubular pipe framework",
+            "Two stainless steel shelves with railing on all four sides",
+            "Provision for one S.S. basin and one S.S. bucket",
+            "Trolley mounted on 100mm noiseless casters, two with brakes",
+            "Also available in M.S. framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Size options available: 60L x 45W x 80H cm, 75L x 45W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/dressing-trolley-fc-3004.webp",
+          "width": 353,
+          "height": 360,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3005",
+          "name": "Instrument Trolley",
+          "slug": "instrument-trolley-fc-3005",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "SS instrument trolley with two 3-side railed shelves on 100mm castors",
+          "description": [
+            "Stainless Steel tubular pipe framework",
+            "Two Stainless Steel shelves with three side railings on both shelves",
+            "Mounted on 100mm swiveling castors",
+            "Also available in epoxy coated mild steel framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Size options available: 60L x 45W x 80H cm, 75L x 45W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/instrument-trolley-fc-3005.webp",
+          "width": 372,
+          "height": 395,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3006",
+          "name": "Medicine Trolley (4 Drawers)",
+          "slug": "medicine-trolley-4-drawers-fc-3006",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "4-drawer medicine trolley with two SS shelves on 100mm castors",
+          "description": [
+            "Mild Steel / CRCA rectangular tubular pipe framework",
+            "Two stainless steel shelves with three side railing on top shelf",
+            "Two M.S. drawers under each shelf",
+            "Mounted on 100mm swiveling castors",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 75L x 45W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/medicine-trolley-4-drawers-fc-3006.webp",
+          "width": 350,
+          "height": 397,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3013P",
+          "name": "ECG Trolley",
+          "slug": "ecg-trolley-fc-3013p",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "3-shelf ECG trolley with SS top shelf, push handle & IV rod",
+          "description": [
+            "Framework of CRCA / mild steel tubes",
+            "Mounted on 75mm noiseless swiveling casters, two with brakes",
+            "Top stainless steel shelf & 2 MS Shelves",
+            "Provided with SS I.V. rod",
+            "Push SS Handle at one end",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 61L x 46W x 89H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/ecg-trolley-fc-3013p.webp",
+          "width": 242,
+          "height": 425,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3013",
+          "name": "Utility Trolley Two Shelves",
+          "slug": "utility-trolley-two-shelves-fc-3013",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "Two-shelf SS utility trolley with drawer & IV rod provision",
+          "description": [
+            "Framework of CRCA / mild steel tubes",
+            "Mounted on 75mm noiseless swiveling casters, two with brakes",
+            "Two stainless steel shelves with railing on three sides",
+            "One M.S. drawer below the top shelf",
+            "Provision for I.V. rod",
+            "Pre-treated and epoxy powder coated"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 60L x 45W x 80H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/utility-trolley-two-shelves-fc-3013.webp",
+          "width": 156,
+          "height": 286,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3018",
+          "name": "Linen Change Trolley",
+          "slug": "linen-change-trolley-fc-3018",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "3-shelf linen change trolley with canvas bag on 100mm castors",
+          "description": [
+            "CRCA / Mild Steel tubular framework",
+            "Mounted on four 100mm noiseless casters, two with brakes",
+            "Three powder coated M.S. shelves",
+            "Provided with superior-quality Canvas bag",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in full SS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/linen-change-trolley-fc-3018.webp",
+          "width": 374,
+          "height": 330,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3016",
+          "name": "Soiled Linen Trolley (Canvas Bag)",
+          "slug": "soiled-linen-trolley-canvas-bag-fc-3016",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "Mobile soiled linen trolley with removable canvas bag",
+          "description": [
+            "CRCA / Mild Steel tubular framework",
+            "Mounted on four 100mm noiseless casters, two with brakes",
+            "Provided with superior-quality Canvas bag",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in full SS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/soiled-linen-trolley-canvas-bag-fc-3016.webp",
+          "width": 181,
+          "height": 314,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3017",
+          "name": "Soiled Linen Trolley (Plastic Bucket)",
+          "slug": "soiled-linen-trolley-plastic-bucket-fc-3017",
+          "series": "ward",
+          "subgroup": "Ward & Linen Trolleys",
+          "summary": "Mobile soiled linen trolley with lidded plastic bucket",
+          "description": [
+            "CRCA / Mild Steel tubular framework",
+            "Mounted on four 100mm noiseless casters, two with brakes",
+            "Provided with superior-quality Plastic bucket with lid",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in full SS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/soiled-linen-trolley-plastic-bucket-fc-3017.webp",
+          "width": 193,
+          "height": 274,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3011GS",
+          "name": "Cardiac Table (Gas Spring Adjustable)",
+          "slug": "cardiac-table-gas-spring-adjustable-fc-3011gs",
+          "series": "ward",
+          "subgroup": "Cardiac Tables",
+          "summary": "Gas-spring height-adjustable overbed cardiac table with ABS top",
+          "description": [
+            "Framework of rectangular CRC / mild steel tubes",
+            "Mounted on 50mm swiveling noiseless casters",
+            "Fixed with ABS Plastic Top",
+            "Height adjustable by gas spring mechanism",
+            "Pre-treated and epoxy powder coated",
+            "Also available in wooden laminated top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cardiac-table-gas-spring-adjustable-fc-3011gs.webp",
+          "width": 297,
+          "height": 414,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3011",
+          "name": "Cardiac Table (Gear Handle Adjustable)",
+          "slug": "cardiac-table-gear-handle-adjustable-fc-3011",
+          "series": "ward",
+          "subgroup": "Cardiac Tables",
+          "summary": "Gear-handle height-adjustable overbed cardiac table with ABS top",
+          "description": [
+            "Framework of rectangular CRC / mild steel tubes",
+            "Mounted on 50mm swiveling noiseless casters",
+            "Fixed with ABS Plastic Top",
+            "Height adjustable by gear mechanism",
+            "Pre-treated and epoxy powder coated",
+            "Also available in wooden laminated top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cardiac-table-gear-handle-adjustable-fc-3011.webp",
+          "width": 406,
+          "height": 392,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3010",
+          "name": "Cardiac Table (By Knob Adjustable)",
+          "slug": "cardiac-table-by-knob-adjustable-fc-3010",
+          "series": "ward",
+          "subgroup": "Cardiac Tables",
+          "summary": "Bakelite-knob adjustable overbed cardiac table with ABS top",
+          "description": [
+            "Framework of rectangular CRC / mild steel tubes",
+            "Mounted on 50mm noiseless swiveling casters",
+            "Fixed with ABS Plastic top",
+            "Height adjustable by Bakelite knob",
+            "Pre-treated and epoxy powder coated",
+            "Also available with Wooden Laminated top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cardiac-table-by-knob-adjustable-fc-3010.webp",
+          "width": 387,
+          "height": 369,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3012",
+          "name": "Cardiac Table (Fixed)",
+          "slug": "cardiac-table-fixed-fc-3012",
+          "series": "ward",
+          "subgroup": "Cardiac Tables",
+          "summary": "Fixed-height overbed cardiac table with ABS plastic top",
+          "description": [
+            "Framework of rectangular CRC / mild steel tubes",
+            "Mounted on 50mm swiveling noiseless casters",
+            "Fixed with ABS Plastic top",
+            "Pre-treated and epoxy powder coated",
+            "Also available in SS framework",
+            "Also available with Wooden laminated top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cardiac-table-fixed-fc-3012.webp",
+          "width": 369,
+          "height": 423,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3009",
+          "name": "Wash Basin Stand (Single/Double)",
+          "slug": "wash-basin-stand-single-double-fc-3009",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "SS wash basin stand (single or double 35 cm basin) on 5cm castors",
+          "description": [
+            "Stainless steel tubular pipe construction",
+            "Mounted on heavy polypropylene base with 5cm castors",
+            "One / Two S.S. basin of 35 cm dia. each",
+            "Also available in epoxy coated mild steel framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/wash-basin-stand-single-double-fc-3009.webp",
+          "width": 462,
+          "height": 345,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3007",
+          "name": "I.V. Stand – M.S./S.S.",
+          "slug": "i-v-stand-m-s-s-s-fc-3007",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "Adjustable double-hook IV stand with 5-legged castor base",
+          "description": [
+            "M.S. / Stainless Steel tubular pipe",
+            "Double hook S.S. adjustable IV rod with a Bakelite knob",
+            "Five-legged heavy polypropylene base / S.S. base mounted on 5cm castors",
+            "Also available in epoxy coated mild steel framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/i-v-stand-m-s-s-s-fc-3007.webp",
+          "width": 561,
+          "height": 371,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3008",
+          "name": "Cylinder Trolley",
+          "slug": "cylinder-trolley-fc-3008",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "Oxygen cylinder trolley on two 100mm castors",
+          "description": [
+            "CRCA / Mild Steel tubular framework",
+            "Mounted on two 100mm castors",
+            "M.S. Sheet base plate",
+            "Pre-treated and Epoxy Powder Coated",
+            "Also available in full SS framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/cylinder-trolley-fc-3008.webp",
+          "width": 198,
+          "height": 423,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5004",
+          "name": "Bedside Screen (4 Panels)",
+          "slug": "bedside-screen-4-panels-fc-5004",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "4-panel mobile ward bedside screen (244W x 168H cm)",
+          "description": [
+            "Framework made of Epoxy Coated CRC Mild Steel tubular pipes",
+            "Four panels each span 60cm wide",
+            "Mounted on 50mm casters for smooth movement",
+            "Supplied with hooks and spring wire for hanging curtains"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Set of 4 curtains"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 168H x 244W cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-screen-4-panels-fc-5004.webp",
+          "width": 315,
+          "height": 377,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5005",
+          "name": "Bedside Screen (3 Panels)",
+          "slug": "bedside-screen-3-panels-fc-5005",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "3-panel mobile ward bedside screen (244W x 168H cm)",
+          "description": [
+            "Framework made of Epoxy Coated CRC / Mild Steel tubular pipes",
+            "Three panels: Middle panel 120cm wide and side panels 60cm each",
+            "Mounted on 50mm swivel casters",
+            "Supplied with hooks and spring wire for hanging curtains"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Set of 3 curtains"
+          ],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 168H x 244W cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/bedside-screen-3-panels-fc-5005.webp",
+          "width": 300,
+          "height": 440,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5008",
+          "name": "Revolving Stool",
+          "slug": "revolving-stool-fc-5008",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "Screw-adjustable revolving medical stool (18\"–27\") with 30 cm SS top",
+          "description": [
+            "Three / Four Epoxy coated CRCA tubular legs fitted with PVC Stumps",
+            "Mild Steel Foot Ring support",
+            "Stainless Steel top of dia. 30cm",
+            "Adjustable height through screw system from 18\" to 27\"",
+            "Also available in full SS framework"
+          ],
+          "positions": {},
+          "optional_features": [
+            "Cushioned top"
+          ],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/revolving-stool-fc-5008.webp",
+          "width": 437,
+          "height": 453,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5006",
+          "name": "Footstep Double",
+          "slug": "footstep-double-fc-5006",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "Double-step hospital footstool with non-slip rubber mats",
+          "description": [
+            "Tubular CRCA / mild steel framework",
+            "Two equal size footsteps top made of CRC Sheet, duly double press bent",
+            "Steps fixed with rubber mat surrounded by Aluminum angle frame",
+            "Mounted on PVC shoes",
+            "Also available in complete Stainless steel framework and S.S. Top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 50L x 30W x 45H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/footstep-double-fc-5006.webp",
+          "width": 409,
+          "height": 411,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5007",
+          "name": "Footstep Single",
+          "slug": "footstep-single-fc-5007",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "Single-step hospital footstool with non-slip rubber mat",
+          "description": [
+            "Tubular CRCA / mild steel framework",
+            "CRC Sheet top, duly double press bent",
+            "Step fixed with rubber mat surrounded by Aluminum angle frame",
+            "Mounted on PVC shoes",
+            "Also available in complete Stainless steel framework and S.S. Top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 50L x 30W x 22H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/footstep-single-fc-5007.webp",
+          "width": 280,
+          "height": 257,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-5009",
+          "name": "Visitor Stool",
+          "slug": "visitor-stool-fc-5009",
+          "series": "ward",
+          "subgroup": "Screens, Stands, Stools & Footsteps",
+          "summary": "CRCA tubular visitor stool with double-press-bent top",
+          "description": [
+            "CRC / M.S. tubular frame mounted on protective PVC stumps",
+            "CRC sheet duly double press bent",
+            "Pre-treated and epoxy powder coated",
+            "Also available in full SS framework and Stainless Steel top"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 30L x 30W x 50H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/visitor-stool-fc-5009.webp",
+          "width": 334,
+          "height": 409,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "infant",
+      "slug": "infant-care-equipment",
+      "name": "Infant Care Series",
+      "tagline": "Baby cradles and transparent acrylic baby bassinets",
+      "intro": "Safe, easy-to-clean infant care furniture for maternity wards and nurseries, including wire-mesh baby cradles and mobile transparent acrylic baby bassinets with manual Trendelenburg tilt.",
+      "subgroups": [
+        "Infant Care"
+      ],
+      "products": [
+        {
+          "code": "FC-3014",
+          "name": "Baby Cradle",
+          "slug": "baby-cradle-fc-3014",
+          "series": "infant",
+          "subgroup": "Infant Care",
+          "summary": "5mm wire-mesh baby cradle on epoxy powder-coated MS stand",
+          "description": [
+            "Stand framework made up of 25 mm x 1.22 mm M.S. tubular pipe",
+            "Legs fitted with PVC stumps",
+            "Cradle made of 5mm thick wire mesh",
+            "Finish: Pre-treated and Epoxy Powder Coated",
+            "Also available in full Stainless Steel"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 90L x 36W x 96H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/baby-cradle-fc-3014.webp",
+          "width": 413,
+          "height": 407,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "FC-3015",
+          "name": "Baby Bassinet",
+          "slug": "baby-bassinet-fc-3015",
+          "series": "infant",
+          "subgroup": "Infant Care",
+          "summary": "Mobile transparent acrylic baby bassinet with manual Trendelenburg tilt",
+          "description": [
+            "Transparent acrylic crib with mattress",
+            "Framework made of CRCA / mild steel tubes",
+            "Mounted on 75mm noiseless casters, two with brakes",
+            "Manual Trendelenburg / Rev. Trendelenburg",
+            "Pre-treated and epoxy powder coated",
+            "Also available in all S.S. framework"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Overall Approx. Size: 92L x 38W x 98H cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/baby-bassinet-fc-3015.webp",
+          "width": 381,
+          "height": 445,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "bmw",
+      "slug": "biomedical-waste-management",
+      "name": "Biomedical Waste Management",
+      "tagline": "Color-coded paddle dustbins, SS push cans & segregation trolleys",
+      "intro": "Hygienic biomedical waste collection and segregation solutions available in Red, Blue, Black, Yellow, and Green color coding. Includes PP/CP injection-moulded paddle dustbins (10L–60L), stainless steel bins, and multi-compartment foot-operated segregation trolleys.",
+      "subgroups": [
+        "Biomedical Waste Bins & Trolleys"
+      ],
+      "products": [
+        {
+          "code": "BM-110",
+          "name": "Plastic Paddle Dustbin 10L",
+          "slug": "plastic-paddle-dustbin-10l-bm-110",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "10L PP/CP pedal biomedical waste dustbin in 5 color-coded options",
+          "description": [
+            "Size: 10 Liters",
+            "Material: PP / CP Injection Molded",
+            "Available in color coding options of Red, Blue, Black, Yellow & Green"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Dimension: L 26.8 x W 24.2 x H 28.5 cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plastic-paddle-dustbin-10l-bm-110.webp",
+          "width": 505,
+          "height": 211,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-120",
+          "name": "Plastic Paddle Dustbin 20L",
+          "slug": "plastic-paddle-dustbin-20l-bm-120",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "20L PP/CP pedal biomedical waste dustbin in 5 color-coded options",
+          "description": [
+            "Size: 20 Liters",
+            "Material: PP / CP Injection Moulded",
+            "Available in color coding options of Red, Blue, Black, Yellow & Green"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Dimension: L 30.5 x W 30.5 x H 35.6 cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plastic-paddle-dustbin-20l-bm-120.webp",
+          "width": 497,
+          "height": 208,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-132",
+          "name": "Plastic Paddle Dustbin 32L",
+          "slug": "plastic-paddle-dustbin-32l-bm-132",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "32L PP/CP pedal biomedical waste dustbin in 5 color-coded options",
+          "description": [
+            "Size: 32 Liters",
+            "Material: PP / CP Injection Moulded",
+            "Available in color coding options of Red, Blue, Black, Yellow & Green"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Dimension: L 45.5 x W 29.5 x H 49.5 cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plastic-paddle-dustbin-32l-bm-132.webp",
+          "width": 553,
+          "height": 223,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-160",
+          "name": "Plastic Paddle Dustbin 60L",
+          "slug": "plastic-paddle-dustbin-60l-bm-160",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "60L PP/CP pedal biomedical waste dustbin in 5 color-coded options",
+          "description": [
+            "Size: 60 Liters",
+            "Material: PP / CP Injection Moulded",
+            "Available in color coding options of Red, Blue, Black, Yellow & Green"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": "Dimension: L 28.6 x W 30.1 x H 72.4 cm",
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/plastic-paddle-dustbin-60l-bm-160.webp",
+          "width": 533,
+          "height": 223,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-201",
+          "name": "Waste Bin (Paddle Type)",
+          "slug": "waste-bin-paddle-type-bm-201",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "Stainless steel pedal waste bin with inner plastic bucket (5L–35L)",
+          "description": [
+            "Dustbin Pedestal S.S. with Plastic Bucket",
+            "Available in different capacity size: 5ltr, 7.5ltr, 12ltr, 20ltr and 35ltr"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/waste-bin-paddle-type-bm-201.webp",
+          "width": 318,
+          "height": 268,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-202",
+          "name": "Waste Bin (Push Can)",
+          "slug": "waste-bin-push-can-bm-202",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "Stainless steel push-can waste bin in 3 size options",
+          "description": [
+            "Dustbin Push Type S.S.",
+            "Available in different sizes: 20x40 cm, 26x47 cm, 31x57 cm"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/waste-bin-push-can-bm-202.webp",
+          "width": 270,
+          "height": 296,
+          "image_source": "pdf_fallback"
+        },
+        {
+          "code": "BM-301",
+          "name": "Biomedical Waste Segregation Trolley",
+          "slug": "biomedical-waste-segregation-trolley-bm-301",
+          "series": "bmw",
+          "subgroup": "Biomedical Waste Bins & Trolleys",
+          "summary": "Foot-operated 1 to 4 compartment biomedical waste segregation trolley",
+          "description": [
+            "Size/Capacity: 5ltr – 60ltr",
+            "Waste segregation Trolley with One, Two, Three and Four Compartment",
+            "Trolley available in M.S. and S.S.",
+            "Foot operated system for touch less opening of lid",
+            "Bins can be interchanged as and when required",
+            "Color available: Red, Blue, Yellow, Black and Green"
+          ],
+          "positions": {},
+          "optional_features": [],
+          "standard_accessories": [],
+          "dimensions": null,
+          "technical_data": [],
+          "motors": null,
+          "cranks": null,
+          "functions": null,
+          "image": "assets/optimized/products/biomedical-waste-segregation-trolley-bm-301.webp",
+          "width": 999,
+          "height": 646,
+          "image_source": "pdf_fallback"
+        }
+      ]
+    }
+  ]
+}
