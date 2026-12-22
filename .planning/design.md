@@ -48,3 +48,10 @@ The visual theme, typography, colour palette, header, sub-nav, hero, showcase ca
 ## 6. Suggested Section Order (Modular, Subject to Client Confirmation)
 `Hero` → `Trust Badges (Quick Facts)` → `Flagship` → `Series & Catalogue (merged)` → `Why Phiable (open)` → `Services & Support` → `Who We Serve` → `Certificates` → `Dealer` → `Contact & Quote`.
 Keep sections modular in `tools/render_index.py` so they can be reordered cleanly if requested by the client.
+
+
+## 7. Reusable Pattern: Arc-Clipped Card Image (`.bandcard`)
+- **Desktop (`>1180px`):** `grid-template-columns: 45% 55%` (tablet `<=1180px`: `40% 60%`).
+- **Image Panel (`.bandcard .ph`):** Fills the left cell edge-to-edge (`padding: 0; overflow: hidden;`), clipped with `clip-path: ellipse(96% 124% at 0% 50%)` so the arc becomes the photo's own edge. `img` uses `width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%;`.
+- **Colour Blending Overlay (`.bandcard .ph::after`):** Subtle gradient from light `--blue` tint (`rgba(0, 97, 175, .08–.10)`) into `--teal-bg` at the arc edge so cool photos melt cleanly into mint/white cards without affecting faces.
+- **Mobile (`<=680px`):** Stacks vertically (`grid-template-columns: 1fr`), top image `height: 220px` with bottom arc `clip-path: ellipse(118% 100% at 50% 0%)` and vertical fade into `--teal-bg`.

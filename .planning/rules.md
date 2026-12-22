@@ -8,10 +8,10 @@ If any later instruction, skill, or guideline conflicts with this file, follow `
 3. **MUST NOT** introduce new fonts, new colour palettes, new heading styles, dark mode, unrequested gradients, or a "fresh redesign".
 4. **MUST** use UI/UX skills only to improve components within the existing style.
 
-## B. Tech Stack
-5. **MUST** use plain HTML + CSS + vanilla JavaScript only.
-6. **MUST NOT** use React, Angular, Vue, jQuery, Tailwind, or any frontend build step for the public site.
-7. **MUST** store product data in a separate data file (`data/products.json` or `js/products.js`), not hard-coded in HTML.
+## B. Tech Stack (Updated per user instruction 2026-12-22)
+5. **MUST** use **React + Vite** with plain CSS (reusing the exact original stylesheets and tokens) and **Netlify Functions + Netlify Blobs** for server-side admin authentication and persistent catalogue storage.
+6. **MUST NOT** introduce Tailwind, CSS-in-JS redesigns, or third-party UI kits that alter the existing Hamilton-style design tokens, typography, or layout.
+7. **MUST** keep `public/data/products.json` as the initial seed catalogue data; live updates published via `/adminproductaddpage` are stored in **Netlify Blobs** and served to the React app via `/.netlify/functions/catalogue-data` (and `/.netlify/functions/catalogue-image`).
 
 ## C. Images & Assets
 8. **MUST** use original images from `assets/` as the source of truth; **MUST NOT** redraw, regenerate, AI-generate, upscale, recolour, or crop away parts of them.

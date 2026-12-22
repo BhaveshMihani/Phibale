@@ -1,0 +1,7 @@
+/adminproductaddpage*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/.netlify/functions/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

@@ -248,3 +248,526 @@
 - Decisions: Used `<div id="home">` rather than `<section id="home">` so it does not inherit `section { padding: 100px 0 }` and preserves existing spacing.
 - Issues / needs check: None.
 - Next: Wait for user's "go" to start Phase 4 (SEO & static pages).
+
+
+## [2026-12-19 19:19] Remove PDF Brochure Download & Clean Up Tools/Temporary Files
+- Phase: Phase 3 (content & cleanup)
+- What changed:
+  - Replaced all 3 `Download full catalogue (PDF)` links (`index.html` Hero, `index.html` Product Range bottom, and `catalogue.html` header actions) with `Request brochure on WhatsApp` links pointing to `https://wa.me/918851742371` with a pre-filled brochure request message.
+  - Deleted `assets/Phiable_Catalogue_2026-27.pdf` so the brochure PDF is not exposed for download on the site.
+  - Removed the `tools/` folder (`extract_catalogue.py`, `process_transparent_watermarked.py`, `render_index.py`, `__pycache__/`) as requested.
+  - Verified zero `.pdf` or `download` references remain in `index.html`, `catalogue.html`, `js/main.js`, and `css/style.css`, and visually verified both pages in headless Chrome before deleting temporary screenshots.
+- Why: Client requested removing all PDF brochure download functionality so visitors must message on WhatsApp to request the full brochure, and requested removing temporary files and the `tools/` Python scripts folder.
+- Decisions: Kept the original source file `assets/Phiable Catalogue 2025-26 FINAL print-1.pdf` untouched in `assets/` (unlinked from any HTML/JS/CSS) per the asset-preservation rule; noted for the user in case they want to exclude it before Netlify upload.
+- Issues / needs check: None.
+- Next: Wait for user's "go" to start Phase 4 (SEO & static pages).
+
+
+## [2026-12-21 20:54] Apply Permanent PREMIER HEALTHCARE INDUSTRIES Watermark to All Certificate Images
+- Phase: Phase 3 / Phase 6 (certificate watermarking)
+- What changed:
+  - Analyzed the existing diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark on product images (`assets/optimized/products/`).
+  - Re-rendered all 11 certificate images in `assets/optimized/certs/` directly from the untouched source PDFs in `assets/certificates/` and permanently baked a centered diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark (Arial Bold, `rgba(70, 70, 70, 58)`, ~22.7% opacity, scaled to 76% of the image diagonal and angled bottom-left to top-right for both portrait and landscape orientations) into each `.webp` file.
+  - Visually verified the resulting `.webp` certificate images (`md-5-licence.webp`, `startup-india-dpiit-certificate.webp`, etc.).
+- Why: User requested applying the existing Premier Healthcare watermark permanently and directly onto all certificate images rather than via a CSS/UI component overlay.
+- Decisions: Re-rendered from `assets/certificates/*.pdf` so the watermark was applied cleanly in a single pass with no double-layering, while keeping `assets/certificates/*.pdf` untouched.
+- Issues / needs check: None.
+- Next: Await user confirmation on the anti-copy / scraper-deflection plan or `"go"` for Phase 4.
+
+
+## [2026-12-21 20:57] Strengthen Certificate Watermark Visibility
+- Phase: Phase 3 / Phase 6 (certificate watermarking)
+- What changed: Re-rendered all 11 certificate `.webp` files in `assets/optimized/certs/` from `assets/certificates/*.pdf` using `Arial Black` (`ariblk.ttf`) at `rgba(55, 55, 55, 82)` (~32% opacity) so the diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark is bolder and clearly visible across all certificates without obscuring text, seals, or QR codes.
+- Why: User requested a bolder, more visible watermark on all certificates while preserving readability.
+- Decisions: Switched from `arialbd.ttf` at ~22.7% opacity to `ariblk.ttf` at ~32% opacity.
+- Issues / needs check: None.
+- Next: Await user confirmation on the anti-copy / scraper-deflection plan or `"go"` for Phase 4.
+
+
+## [2026-12-21 21:05] Update Hero Lead & Overview Card Copy (GeM OEM Messaging)
+- Phase: Phase 3 / Phase 5 (minor website content modification)
+- What changed:
+  - Updated Hero `.lead` paragraph in `index.html` to: `"GeM OEM Registered Manufacturer, serving hospitals and government healthcare institutions."`
+  - Updated `#overview` card heading and body copy in `index.html` to `"Engineered for Healthcare. Built on Trust."` and the two-paragraph GeM Registered OEM copy.
+- Why: Client requested updating the Hero subtitle and Overview section text.
+- Decisions: Preserved the `.t` two-tone heading structure (`Engineered for Healthcare. <span>Built on Trust.</span>`) and existing card styling.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-21 21:13] Remove Request Brochure on WhatsApp Buttons
+- Phase: Phase 3 / Phase 5 (UI cleanup)
+- What changed: Removed all 3 `Request brochure on WhatsApp` buttons from `index.html` (Hero `.acts` and Product Range `.more`) and `catalogue.html` (`.sec-actions`).
+- Why: User requested removing the `Request brochure on WhatsApp` button.
+- Decisions: Also removed the empty `.sec-actions` container in `catalogue.html` so no stray empty flex item remains.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 14:17] Show Only Key & Distinct Specifications in View Details Modal
+- Phase: Phase 3 / Phase 5 (product detail refinement)
+- What changed:
+  - Updated `openProductModal()` in `js/main.js` to display only concise, distinct product details instead of dumping the full PDF spec sheet:
+    - Motor/crank/function badges (`prod.motors`, `prod.cranks`, `prod.functions`)
+    - Concise 1-line distinct overview (`prod.summary`)
+    - Up to 4 key, distinct highlights (`Key Highlights`) filtered to deprioritize generic boilerplate lines
+    - Overall `Dimensions` (`prod.dimensions`), when present
+    - Up to 4 `Key Technical Specs` rows (`prod.technical_data`), when present
+    - A footer note: `"Full technical specification sheet and optional configurations are available on request."`
+  - Removed rendering of repetitive `positions`, `standard_accessories`, and `optional_features` lists from the modal.
+  - Added `.msummary` and `.mnote` styles in `css/style.css` using existing tokens.
+  - Verified `node --check js/main.js`.
+- Why: User requested showing only the necessary and distinct specifications of each product in "View details" rather than exposing all specifications.
+- Decisions: Kept motor/function badges, `summary`, up to 4 non-generic highlights, `dimensions`, and top 4 `technical_data` rows so every product remains clearly differentiated while protecting full spec sheets.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 14:28] Remove "Open product page" and "Full specs" Options
+- Phase: Phase 3 / Phase 5 (UI cleanup)
+- What changed:
+  - Removed `#mfull` (`Open product page`) from the product modal actions in `index.html`, `catalogue.html`, and `js/main.js`.
+  - Removed `<a class="lnk" ...>Full specs →</a>` from `cardHtml()` in `js/main.js` and from all pre-rendered product cards in `catalogue.html`.
+  - Verified `node --check js/main.js` and confirmed zero remaining `mfull`, `Open product page`, or `Full specs` references across `index.html`, `catalogue.html`, and `js/main.js`.
+- Why: User requested removing both the "Open product page" and "Full specs" options.
+- Decisions: Kept the "View details" modal button, "Request a quote", and "Enquire on WhatsApp" actions intact.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 14:35] Add GeM Categories Section Above Product Range
+- Phase: Phase 3 / Phase 5 (GeM category showcase)
+- What changed:
+  - Added `<section class="gem-sec" id="gem-categories">` in `index.html` directly above `#products` ("Product range"), titled **"40+ Product Categories. Available on Government e-Marketplace."**
+  - Added a 5-column responsive grid (`.gem-grid`, `.gem-card`, `.gem-ico`) in `css/style.css` (5 columns desktop, 3 columns tablet, 2 columns mobile) with custom `--blue` stroke SVG icons inside `--teal-bg` icon badges for all 10 featured GeM categories:
+    1. ICU Bed (V2)
+    2. Patient Bed (Fowler)
+    3. Patient Bed (Semi Fowler)
+    4. Paediatric Patient Bed for ICU and HDU
+    5. Treatment Couch (V2)
+    6. Emergency Recovery Trolley (V2)
+    7. Ceiling OT Light (V2)
+    8. Delivery Bed (V2)
+    9. Operating Table (V2)
+    10. Blood Donor Couch (V2)
+  - Updated `initNavigation()` scroll-spy in `js/main.js` so `#gem-categories` keeps `Products` active in `#nav`.
+  - Also removed the remaining `Request brochure on WhatsApp` link in `index.html` Hero `.acts` spotted during visual verification.
+- Why: User requested a dedicated section above Product Range listing the 10 featured GeM categories with suitable icons.
+- Decisions: Used `var(--g1)` section background with subtle `var(--g2)` top/bottom borders so `#flagship` (`#fff`), `#gem-categories` (`var(--g1)`), and `#products` (`#fff`) separate cleanly while matching `.sv` card styling.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 14:49] Restyle GeM Categories Section with Brand-Matched Colorful Tiles
+- Phase: Phase 3 / Phase 5 (GeM category styling)
+- What changed:
+  - Updated `.gem-card` and `.gem-ico` in `css/style.css` to use a 4-tone alternating PHIABLE brand palette (`--blue: #0061af`, deep clinical teal `#1f8a86`, `--blue-d: #004b88`, and `--teal-bg: #e1f2f1`) with crisp white/brand icons and clean hover lift.
+  - Added `.gem-badge` (`GeM Registered OEM`) and wrapped the heading block inside a `<div>` in `index.html` `.sec-h` so the badge, heading, and subtitle stack cleanly left-aligned.
+  - Visually verified the rendered section in headless Chrome (`1280×2900`) and deleted the temporary screenshot.
+- Why: User shared the client's colorful diamond GeM graphic as inspiration and asked for a colorful treatment that still complements the website's existing design system.
+- Decisions: Kept the clean 5×2 rounded-rectangle grid (`--rad: 8px`) and PHIABLE's blue/teal color family instead of rotated diamonds so it integrates seamlessly with the rest of the site.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 14:52] Replace Header e-Catalog Link with WhatsApp Redirect Icon
+- Phase: Phase 3 / Phase 5 (header utility action)
+- What changed: Replaced the `e-Catalog` link and document icon in the top header `.hr` utility bar of `index.html` and `catalogue.html` with a `WhatsApp` redirect link (`https://wa.me/918851742371?text=...`, `target="_blank" rel="noopener noreferrer"`) and matching outline WhatsApp SVG icon.
+- Why: User requested replacing the `e-Catalog` header item with a WhatsApp redirect icon and pre-filled message.
+- Decisions: Used a stroke-based WhatsApp SVG matching the existing `Call` and `Search` icons in `.hr`.
+- Issues / needs check: None.
+- Next: Await user's next instruction (including preference on GeM card styling vs. Hamilton Medical reference or `"go"` for Phase 4).
+
+
+## [2026-12-22 15:02] Apply Brand-Matched Colorful Card Styling to "Who We Serve" Section
+- Phase: Phase 3 / Phase 5 (section styling consistency)
+- What changed: Updated `.sv`, `.sv:hover`, `.sv-ico`, `.sv svg`, and `.sv h3` in `css/style.css` to match the 4-tone alternating PHIABLE brand palette used in `#gem-categories` (`--blue: #0061af`, `#1f8a86` clinical teal, `--blue-d: #004b88`, and `--teal-bg: #e1f2f1`) with crisp white/brand icons and unified hover lift.
+- Why: User requested applying the same colorful, brand-matched treatment to the "Who we serve" cards (`#about`).
+- Decisions: Reused the exact 4-tone alternating color system and spacing rhythm from `.gem-card` for visual consistency across sections.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 15:04] Reduce Excess Side Whitespace Across Layout Containers
+- Phase: Phase 3 / Phase 5 (layout spacing polish)
+- What changed:
+  - Updated `.wrap` and `.sub ul` in `css/style.css` from `max-width: 1248px; padding: 0 48px` to `max-width: 1480px; padding: 0 28px`.
+  - Updated `.hd` padding from `0 32px` to `0 28px` (and gap from `40px` to `36px`) so header and page content edges align cleanly.
+  - Tightened mobile (`@media(max-width:820px)`) `.wrap`/`.sub ul` padding to `0 18px` and `.hd` padding to `0 16px`.
+  - Verified visually at `1440×2600` in headless Chrome and deleted the temporary screenshot.
+- Why: User noted the site had too much empty space on the left and right sides.
+- Decisions: Widened the content container to `1480px` with `28px` side padding so wide desktop screens use horizontal space effectively while keeping comfortable breathing room.
+- Issues / needs check: None.
+- Next: Await user's next instruction or `"go"` for Phase 4.
+
+
+## [2026-12-22 15:10] Add Server-Authenticated Catalogue Admin (/admin/)
+- Phase: Phase 8 (Admin area)
+- What changed:
+  - Created `/admin/` (`admin/index.html`, `admin/admin.css`, `admin/admin.js`) using PHIABLE's existing theme, Roboto typography, and components, with `<meta name="robots" content="noindex, nofollow">` and zero credentials in frontend code.
+  - Created `netlify/functions/admin-auth.js` (zero-dependency Node): verifies `userId` and `password` against Netlify environment variables (`ADMIN_USER`, `ADMIN_PASS`, `ADMIN_SESSION_SECRET`) using `crypto.timingSafeEqual`, enforces IP rate limiting (5 failed attempts -> 5-minute lockout), and issues an 8-hour HMAC-SHA256 signed session token.
+  - Created `netlify/functions/admin-save.js`: verifies Bearer session token on every write and commits uploaded images (`assets/optimized/products/`) + updated `data/products.json` to GitHub via GitHub Contents API (`GITHUB_TOKEN`, `GITHUB_REPO`, `GITHUB_BRANCH`), triggering an automatic Netlify redeploy.
+  - Added `netlify.toml` and `_headers` (`X-Robots-Tag: noindex, nofollow`, `Cache-Control: no-store` for `/admin/*` and `/.netlify/functions/*`).
+  - Added local `Download products.json` backup export and optional client-side `PREMIER HEALTHCARE INDUSTRIES` watermark on uploaded product images.
+  - Verified syntax of all JS files (`node --check`), tested `admin-auth.js` handler (`401` on bad password/tampered token, `200` on valid login/token verify), visually inspected `admin/index.html` in headless Chrome, and fixed `.admin-login-card` centering (`margin: 0 auto`).
+- Why: User requested a separate admin page to add/manage categories and products, protected by a static User ID and password not exposed to the frontend.
+- Decisions: Used Netlify Functions + environment variables + HMAC session tokens so credentials never appear in HTML, JS, or Git, and GitHub Contents API for persistent updates to `data/products.json` on a static Netlify deployment.
+- Issues / needs check: None.
+- Next: User needs to set `ADMIN_USER`, `ADMIN_PASS`, `ADMIN_SESSION_SECRET`, and (for live publishing) `GITHUB_TOKEN`, `GITHUB_REPO`, `GITHUB_BRANCH` in Netlify environment variables.
+
+
+## [2026-12-22 16:22] Move Admin to /adminproductaddpage/ & Add Dedicated Sub-category Controls
+- Phase: Phase 8 (Admin area)
+- What changed:
+  - Renamed `admin/` to `adminproductaddpage/` so the admin page is only accessible via `/adminproductaddpage` (unlisted on all public pages).
+  - Updated `netlify.toml` and `_headers` to apply `X-Robots-Tag: noindex, nofollow` and `Cache-Control: no-store` to `/adminproductaddpage/*`.
+  - Added a dedicated **Add Sub-category to Existing Category** form (`#subcatForm`) and sub-category display in `adminproductaddpage/index.html` & `adminproductaddpage/admin.js`, plus a dynamic `<datalist>` (`#pSubgroupList`) on the Product form populated with the selected category's sub-categories.
+  - Verified `node --check adminproductaddpage/admin.js` and confirmed zero public links to `/adminproductaddpage`.
+- Why: User requested a hidden custom path (`/adminproductaddpage`) and explicit support for adding products, categories, and sub-categories.
+- Decisions: Renamed the directory directly rather than keeping `/admin/` so no predictable `/admin/` route exists.
+- Issues / needs check: None.
+- Next: User can test locally at `http://localhost:8888/adminproductaddpage/` via `npx netlify-cli dev`.
+
+
+## [2026-12-22 16:27] Replace Sub-category Datalist with Real Dropdown + New Sub-category Option
+- Phase: Phase 8 (Admin area fix)
+- What changed: Replaced the `<input list="pSubgroupList">` in `adminproductaddpage/index.html` and `adminproductaddpage/admin.js` with a real `<select id="pSubgroup">` populated with the selected category's sub-categories plus a `+ Add new sub-category…` option that reveals `#pSubgroupNew`.
+- Why: Native `<input list>` did not behave as a visible dropdown in the Add New Product form.
+- Decisions: Merged `cat.subgroups` and existing product `subgroup` values so all sub-categories always appear in the dropdown.
+- Issues / needs check: None.
+- Next: Ready for user to test `/adminproductaddpage/`.
+
+
+## [2026-12-22 16:30] Add Pagination to Admin "Browse Existing Products" Tab
+- Phase: Phase 8 (Admin area enhancement)
+- What changed:
+  - Added `#browseCount` and `#browsePager` to `#browseTab` in `adminproductaddpage/index.html`.
+  - Added `BROWSE_PAGE_SIZE = 12`, `browsePage` state, `renderBrowsePager()`, and page-reset on filter/search in `adminproductaddpage/admin.js`, reusing `.pager` / `.pg-btn` / `.pg-num` styles.
+  - Updated `adminproductaddpage/admin.css` so `#browseTab .admin-list` expands cleanly per page without an inner scrollbar.
+  - Verified `node --check adminproductaddpage/admin.js`.
+- Why: User requested pagination for the Browse Existing Products tab.
+- Decisions: Matched the 12-items-per-page size and `.pager` component styling used on `catalogue.html`.
+- Issues / needs check: None.
+- Next: Ready for user to test `/adminproductaddpage/` or proceed to Phase 4/7.
+
+
+## [2026-12-22 16:33] Fix Admin Top Spacing, Remove Download JSON & Preserve Back Navigation
+- Phase: Phase 8 (Admin area polish)
+- What changed:
+  - Removed the inherited `100px` `<section>` top/bottom padding on `#loginView` and `#dashboardView` in `adminproductaddpage/admin.css` and tightened `.admin-main` padding to `28px 0 64px`.
+  - Removed the `Download products.json` button (`#downloadJsonBtn` and `downloadJson()`) from `adminproductaddpage/index.html` and `adminproductaddpage/admin.js`.
+  - Updated `View Catalogue` in `adminproductaddpage/index.html` to `../catalogue.html?from=adminproductaddpage`, updated `js/main.js` to switch the catalogue back-link to `⟵ Back to Admin` (`adminproductaddpage/`) when navigated from admin, and added a `pageshow` (`e.persisted`) handler in `adminproductaddpage/admin.js` to re-verify the session on browser Back.
+  - Verified `node --check` on both `adminproductaddpage/admin.js` and `js/main.js`.
+- Why: User reported excess empty space above "Catalogue Manager.", asked to remove `Download products.json`, and asked for Back navigation from View Catalogue to return to the admin source page (re-prompting sign-in if needed).
+- Decisions: Overrode `section { padding: 100px 0 }` specifically on `#loginView, #dashboardView` so public site sections remain untouched.
+- Issues / needs check: None.
+- Next: Ready for user to test `/adminproductaddpage/` or proceed to Phase 4/7.
+
+
+## [2026-12-22 16:34] Fix Admin Pagination Button Classes to Match Site Design
+- Phase: Phase 8 (Admin area polish)
+- What changed: Updated `renderBrowsePager()` in `adminproductaddpage/admin.js` to use `.pg-btn`, `.pg-btn.on`, and `.pg-ellipsis` directly inside `#browsePager` so all page numbers and Prev/Next buttons match the pill pagination styling in `css/style.css`.
+- Why: Page number buttons previously used unstyled `.pg-num` / `.pg-dots` classes instead of `.pg-btn` / `.pg-ellipsis`.
+- Decisions: Reused the exact `.pager` classes from `css/style.css` rather than duplicating pagination CSS.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 16:41] Add Centered Clear-Form Confirmation Modal & Discard Unsaved Uploaded Images
+- Phase: Phase 8 (Admin area polish)
+- What changed:
+  - Added centered confirmation modal (`#clearConfirmModal`) in `adminproductaddpage/index.html` and `.admin-modal` / `.admin-modal-box` styles in `adminproductaddpage/admin.css` (dead-center overlay, Esc & backdrop close).
+  - Separated `draftImageUpload` (current unsaved form) from `stagedImageUploads` (only populated when staging a product, and only persisted when clicking `Save & Publish Changes`).
+  - Updated `resetProductForm()` to clear every field, file input (`#pImageFile`), image path (`#pImagePath`), `draftImageUpload`, and reset the preview image back to the default placeholder.
+  - Updated `netlify/functions/admin-save.js` to accept `imageUploads` array so multiple staged product images publish cleanly on `Save & Publish Changes`.
+  - Verified `node --check` on `adminproductaddpage/admin.js` and `netlify/functions/admin-save.js`.
+- Why: User requested that clearing the form discards any uploaded image and unsaved product data, nothing is saved until Save & Publish is pressed, and Clear Form opens a dead-center confirmation modal.
+- Decisions: Kept `admin-save.js` backwards compatible with single `imageUpload` as well as `imageUploads` array.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 16:45] Real-Time Full "View Details" Live Preview in Admin
+- Phase: Phase 8 (Admin area polish)
+- What changed:
+  - Updated `#prodPreviewCard` in `adminproductaddpage/index.html` and `updatePreview()` in `adminproductaddpage/admin.js` to render all details shown by the site's `View details` modal: `code · sub-category`, name, category, motors/cranks/functions badges, summary, up to 4 distinct `Key Highlights`, `Dimensions`, up to 4 `Key Technical Specs` rows, and the spec-sheet availability note.
+  - Bound real-time `input` and `change` listeners to all product fields (`#pMotors`, `#pCranks`, `#pFunctions`, `#pHighlights`, `#pDimensions`, `#pTech`, `#pWatermark`, etc.) so every keystroke updates the sticky preview card immediately.
+  - Verified `node --check adminproductaddpage/admin.js`.
+- Why: User requested the live preview card to show all View Details fields and update in real time as details are typed or changed.
+- Decisions: Reused `.mbadges`, `.msummary`, `.msec`, `.chk`, `.mdim`, `.spec-tbl`, and `.mnote` classes from `css/style.css` and made `.admin-preview-col` sticky on desktop.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 16:46] Show All Entered Key Highlights & Technical Rows in Admin Live Preview
+- Phase: Phase 8 (Admin area fix)
+- What changed: Removed the 4-item cap and boilerplate filter in `updatePreview()` in `adminproductaddpage/admin.js` so every line entered in `Key Highlights` and `Technical Data Rows` appears immediately in the Live Preview card.
+- Why: User noted that highlights beyond line 4 (e.g. lines 5–6 in `FC-5002`) were hidden in the Live Preview.
+- Decisions: Kept `updatePreview()` 100% WYSIWYG with the admin form inputs.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 16:49] Enforce 4-Bullet Limit on Key Highlights in Admin Product Form
+- Phase: Phase 8 (Admin area polish)
+- What changed:
+  - Updated `adminproductaddpage/index.html` to label Key Highlights as `(max 4 bullets, one per line)` with a live `#pHighlightsCount` (`0 / 4`) counter.
+  - Updated `adminproductaddpage/admin.js` to block adding a 5th bullet via `Enter` or paste (`input` & `keydown` handlers) and cap saved `highlights` at 4 items in `handleProductSubmit()` and `updatePreview()`.
+  - Verified `node --check adminproductaddpage/admin.js`.
+- Why: User requested limiting Key Highlights to 4 bullets max when adding a product so it matches the 4-bullet cap in the public View Details modal.
+- Decisions: Enforced the limit both interactively while typing/pasting and on submit.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 16:52] Add Local Netlify Dev Save Support & Clean Up admin-save Error Message
+- Phase: Phase 8 (Admin area)
+- What changed:
+  - Updated `netlify/functions/admin-save.js` so when `process.env.NETLIFY_DEV === "true"` and GitHub env vars are not set, **Save & Publish Changes** writes uploaded images (`assets/optimized/products/...`) and `data/products.json` directly to disk for local testing.
+  - Removed the obsolete `'Download products.json'` reference from the 501 configuration message.
+  - Verified `node --check netlify/functions/admin-save.js`.
+- Why: User tested **Save & Publish Changes** locally without `GITHUB_TOKEN`/`GITHUB_REPO` configured and hit the 501 error.
+- Decisions: Restricted direct disk writes strictly to `NETLIFY_DEV === "true"` while keeping GitHub Contents API for production Netlify deployments.
+- Issues / needs check: None.
+- Next: User can re-test **Save & Publish Changes** locally under `npx netlify-cli dev` or set GitHub env vars on Netlify for live publishing.
+
+
+## [2026-12-22 16:56] Add Static HTML Code Generator Modal for index.html, catalogue.html & products.json
+- Phase: Phase 8 (Admin static export workflow)
+- What changed:
+  - Added `#exportHtmlBtn` ("Get HTML Code") and `#htmlExportModal` in `adminproductaddpage/index.html` and `adminproductaddpage/admin.css`.
+  - Implemented `openHtmlExportModal()` in `adminproductaddpage/admin.js` generating copy-ready HTML for:
+    1. `index.html` Product Range tile (`#tiles`) with updated category product count
+    2. `catalogue.html` Category filter chip (`#chips`) with updated count
+    3. `catalogue.html` Product card (`#grid`) for the newly added/edited product
+    4. Updated `data/products.json` (reflecting all selected categories, sub-categories, and products) + download buttons for any uploaded watermarked `.webp` images.
+  - Updated `publishChanges()` so if GitHub publishing is not configured (501) or unavailable, it automatically opens `#htmlExportModal` instead of failing with a GitHub setup error.
+  - Verified `node --check adminproductaddpage/admin.js`.
+- Why: User wanted a simple static-site workflow without configuring GitHub tokens/env vars, generating HTML snippets for `index.html` and `catalogue.html` with updated categories and sub-categories.
+- Decisions: Kept local `netlify dev` disk-saving intact while adding the zero-config static HTML & JSON export modal for production static hosting.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 17:04] Convert Project to React (Vite) + Netlify Blobs
+- Phase: Tech stack migration (user-approved rules update)
+- What changed:
+  - Updated `.planning/rules.md` Section B to allow **React + Vite + Netlify Functions + Netlify Blobs** while preserving RULE ZERO (exact existing styling, tokens, Roboto `300/400/500`, layout, zero `data:image`).
+  - Added `package.json`, `vite.config.js`, and Vite `index.html`; copied `assets/optimized/` → `public/assets/optimized/`, `data/products.json` → `public/data/products.json`, `css/style.css` → `src/styles/site.css`, and `adminproductaddpage/admin.css` → `src/styles/admin.css`.
+  - Built React app (`src/main.jsx`, `src/App.jsx`, `src/context/CatalogueContext.jsx`, `src/hooks/useScrollReveal.js`, `src/components/Header.jsx`, `src/components/Footer.jsx`, `src/components/Modal.jsx`, `src/components/CustomSelect.jsx`, `src/pages/HomePage.jsx`, `src/pages/CataloguePage.jsx`, `src/pages/AdminPage.jsx`) preserving every existing section, animation, custom dropdown, WhatsApp link, pagination (12/page), concise 4-highlight View Details modal, and all `/adminproductaddpage` features (real sub-category dropdown, max 4 highlights counter, dead-center clear confirmation modal, unsaved image discard, sticky real-time View Details live preview, Back-to-Admin return link).
+  - Upgraded `netlify/functions/` to ESM Netlify Functions v2 with **Netlify Blobs** (`@netlify/blobs`): `admin-auth.js`, `admin-save.js` (Blobs primary + `NETLIFY_DEV` local disk fallback), `catalogue-data.js` (live Blobs JSON with fallback to `/data/products.json`), and `catalogue-image.js` (serves uploaded watermarked WebP images from Blobs).
+  - Updated `netlify.toml` (`command = "npm run build"`, `publish = "dist"`, SPA redirects, `noindex` headers on `/adminproductaddpage*` and `/.netlify/functions/*`).
+  - Verified `npm run build` (clean `dist/` in 1.50s), zero `data:image` strings in `src/` or `dist/`, ESM `admin-auth.js` (`401`/`200`/`200`/`401`), and visually verified `/`, `/catalogue`, and `/adminproductaddpage` screenshots in headless Chrome before cleaning up temp screenshots.
+- Why: User asked to update rules to React, keep exact visual parity and functionality, and use Netlify Blobs on Netlify's Free tier without GitHub token setup.
+- Decisions: Reused the exact existing CSS stylesheets (`site.css`, `admin.css`) and kept `public/data/products.json` as seed data with Netlify Blobs as the live override store.
+- Issues / needs check: None.
+- Next: Ready for user to test locally via `npx netlify-cli dev` or deploy to Netlify.
+
+
+## [2026-12-22 17:06] Clean Up Superseded Pre-React Files & Update .gitignore
+- Phase: Post-migration cleanup
+- What changed:
+  - Updated `.gitignore` to ignore `node_modules/`, `dist/`, `.netlify/`, `.env*`, and logs (previously only `.netlify` was ignored, causing 2,000+ untracked files in Git).
+  - Removed superseded pre-React duplicates: `catalogue.html`, `adminproductaddpage/`, `data/`, `js/`, `css/`, duplicate `assets/optimized/` (canonical web copies live in `public/assets/optimized/`), and `.netlify/` local cache (1,143 files).
+  - Updated `netlify/functions/admin-save.js` `NETLIFY_DEV` fallback to write only to `public/data/products.json`.
+  - Kept all original source files in `assets/` untouched and verified `npm run build` passes cleanly (1.38s).
+- Why: User asked to remove unnecessary files after seeing 2k+ files.
+- Decisions: Kept `node_modules/` (needed by Vite locally) and `dist/` (build output) properly gitignored rather than breaking the build.
+- Issues / needs check: None.
+- Next: Ready for user to test locally or deploy to Netlify.
+
+
+## [2026-12-22 17:09] Add Vite Dev Middleware for Local Netlify Functions (Single Server)
+- Phase: Developer experience / local testing fix
+- What changed:
+  - Added `localNetlifyFunctionsPlugin` (`apply: "serve"`) to `vite.config.js` to run `/.netlify/functions/admin-auth`, `admin-save`, `catalogue-data`, and `catalogue-image` directly inside `npm run dev` — eliminating the need for a separate `npx netlify-cli dev` server locally while keeping production Netlify builds completely unchanged.
+  - Loads `ADMIN_USER`, `ADMIN_PASS`, and `ADMIN_SESSION_SECRET` from a gitignored `.env` file (or shell env vars) in dev mode only.
+  - Added `.env.example` template (no real credentials).
+  - Verified `npm run build` succeeds cleanly.
+- Why: User got `"Authentication server unavailable"` running `npm run dev` and asked to avoid running a separate server.
+- Decisions: Restricted middleware strictly to `apply: "serve"` so no dev code or credentials ever enter `dist/`.
+- Issues / needs check: None.
+- Next: User creates local `.env` (or sets shell env vars) and runs `npm run dev`.
+
+
+## [2026-12-22 17:16] Auto-Apply Active Product Form Edits on Save & Publish
+- Phase: Admin area bug fix
+- What changed:
+  - Diagnosed why user's `ABCDEFGH` edit to `SS Head & Foot Panel with Laminated Board` didn't save: `public/data/products.json` was written cleanly at `17:12:46`, but `handlePublish()` only sent `draftCat` and ignored un-staged edits still sitting in the Product form if `Add / Update in Catalogue` wasn't clicked first.
+  - Extracted `applyFormProductToCatalogue()` in `src/pages/AdminPage.jsx` so:
+    1. Existing product metadata (`width`, `height`, `image_source`, `positions`, and list ordering) is preserved when editing.
+    2. Clicking **Save & Publish Changes** automatically applies any active edits in the Product form (`editProdSlug` or filled `pName` + `pSummary`) and any `draftImageUpload` before saving.
+  - Verified `npm run build` succeeds cleanly.
+- Why: Prevented silent loss of un-staged edits when clicking **Save & Publish Changes** directly.
+- Decisions: Made **Save & Publish Changes** auto-apply active form edits and reset the form upon successful publish.
+- Issues / needs check: None.
+- Next: User can re-enter `ABCDEFGH` (or edit any product) and click **Save & Publish Changes** directly to verify it updates `/catalogue` immediately.
+
+
+## [2026-12-22 17:21] Add Visible Floating Toast & Unpublished Changes Badge in Admin
+- Phase: Admin area UX polish
+- What changed:
+  - Added a fixed floating `.admin-toast` notification (bottom-right, auto-dismisses after 5s, clickable to dismiss) in `src/styles/admin.css` and `src/pages/AdminPage.jsx` via `notify()`.
+  - Added an unmistakable **Unpublished changes** badge (`.admin-unsaved-badge`) next to **Save & Publish Changes** whenever a product, category, or sub-category is staged/edited/deleted, clearing only once **Save & Publish Changes** succeeds.
+  - Updated `handleProductSubmit()` to scroll smoothly to top after staging so both the top banner and toast are immediately visible.
+  - Verified `npm run build` succeeds cleanly.
+- Why: User reported feeling like nothing happened after clicking Save, and assuming clicking Add/Update had already published because the form cleared with the message scrolled off-screen.
+- Decisions: Kept the staging model intact while making staged vs. published state impossible to miss.
+- Issues / needs check: None.
+- Next: User can test editing `SS Head & Foot Panel with Laminated Board` in `/adminproductaddpage` and clicking Save & Publish Changes.
+
+
+## [2026-12-22 17:40] Require Image When Adding a New Category (Used on Home Page)
+- Phase: Admin area & Home page integration
+- What changed:
+  - Added required **Category Image** upload (`#catFileInput`), optional permanent `PREMIER HEALTHCARE INDUSTRIES` watermark checkbox, live thumbnail preview, and validation in `src/pages/AdminPage.jsx` (`processCategoryImageFile()`, `resetCategoryForm()`, `handleCategorySubmit()`).
+  - Updated `handleCategorySubmit()` to save `image` on the category object and stage `cImageUpload` into `stagedImageUploads` so it persists to Netlify Blobs (or local disk in dev) on **Save & Publish Changes**.
+  - Updated `src/pages/HomePage.jsx` Product Range tiles to prefer `s.image` before falling back to the first product's image, so new categories display their uploaded image immediately even before products are added.
+  - Verified `npm run build` succeeds cleanly.
+- Why: User requested requiring an image when adding a new category so the home page Product Range tile has an image to display.
+- Decisions: Made image upload required for new categories and optional when editing an existing category that already has an image.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 17:48] Deep-Dive Pre-Demo QA Audit & Mobile Responsive Fixes
+- Phase: Pre-demo QA verification
+- What changed:
+  - Audited `public/data/products.json` and `dist/`: **10 series, 130 products, 11 certificates, 0 duplicate slugs, 0 missing images, 0 missing hardcoded assets**.
+  - Audited `src/` for forbidden strings: **0 `data:image`, 0 `.pdf`, 0 `Full specs`, 0 `Open product page`, 0 `Download full catalogue`, 0 `Request brochure on WhatsApp`**.
+  - Verified all 4 Netlify Functions syntax (`node --check`) and tested `admin-auth.js` end-to-end (`401,401,401,401,429` lockout, `200` valid login, `200` valid Bearer verify, `401` tampered token).
+  - Visually inspected desktop (`1440px`), mobile (`480px`), and admin (`1280px`) screenshots. Found and fixed:
+    1. Hardcoded `fontSize: 48` on `/catalogue` `<h1>` → replaced with responsive `.cat-h1` (`48px` desktop, `32px` ≤820px, `28px` ≤480px).
+    2. Added `overflow-x: clip` on `html, body`, constrained `.show .img.cover` on mobile (`width: 100%; overflow: hidden; padding: 0`), and collapsed `.gem-grid` to `1fr` at `≤480px`.
+  - Rebuilt `dist/` cleanly (`npm run build`, 1.14s), re-verified `cat_mobile_fixed.png` (zero overflow, crisp alignment), and cleaned up all temporary QA screenshots.
+- Why: Client demo in 40 minutes — deep-dive verification requested.
+- Decisions: Fixed mobile overflow directly in `src/styles/site.css` and `src/pages/CataloguePage.jsx` without changing desktop visual appearance.
+- Issues / needs check: None — site is ready for the client demo.
+- Next: Present concise pre-demo QA report and quick demo checklist.
+
+
+## [2026-12-22 18:37] Add Show/Hide Password Toggle on Admin Login Page
+- Phase: Admin area UX polish
+- What changed:
+  - Added `showPass` state and an accessible eye / eye-off toggle button (`.admin-pass-wrap` + `.admin-pass-toggle`) inside the password field on `src/pages/AdminPage.jsx`.
+  - Added styling in `src/styles/admin.css` using PHIABLE's `--mid`, `--blue`, and `--teal-bg` tokens.
+  - Verified `npm run build` passes cleanly.
+- Why: User requested a view-password button on the login password field.
+- Decisions: Used inline outline SVGs matching the site's icon style with `aria-label` and `aria-pressed`.
+- Issues / needs check: None.
+- Next: Ready for user verification.
+
+
+## [2026-12-22 18:49] Add Missing Floating WhatsApp Button & Restore .hero .wrap Selector
+- Phase: Phase 5 (client services checklist completion)
+- What changed:
+  - Added `src/components/WhatsAppFloat.jsx` and mounted it inside `src/App.jsx` so a floating bottom-right WhatsApp button (`#25d366`, accessible `aria-label`, pre-filled enquiry message) appears on `/` and `/catalogue` (hidden on `/adminproductaddpage`).
+  - Added `.wa-float` styles in `src/styles/site.css` (responsive `56px` desktop, `52px` mobile).
+  - Caught and restored `.hero .wrap` selector in `src/styles/site.css` (previously split by an earlier `.cat-h1` replacement).
+  - Verified `npm run build` passes cleanly (1.37s).
+- Why: User checked the 7-item client service table and asked whether everything except hosting was complete; item #4 (**Floating WhatsApp button**) was missing in React.
+- Decisions: Hid the floating WhatsApp button on `/adminproductaddpage` to keep the admin UI clean.
+- Issues / needs check: Remaining non-hosting items if desired: SEO files (`robots.txt`, `sitemap.xml`, JSON-LD) and `README.md` deploy/DNS guide.
+- Next: Deploy to Netlify, connect custom domain & verify SSL/HTTPS.
+
+
+## [2026-12-22 18:57] Add Groq-Powered Catalogue Chatbot Widget
+- Phase: Feature addition (AI assistant)
+- What changed:
+  - Added `netlify/functions/chat.js` (zero-dependency ESM Netlify Function v2) calling Groq's OpenAI-compatible API (`llama-3.3-70b-versatile` default, configurable via `GROQ_MODEL`) with `GROQ_API_KEY` strictly server-side.
+  - Grounded the system prompt strictly on PHIABLE's live catalogue data (Netlify Blobs with fallback to `public/data/products.json`), GeM categories, certifications, and full contact info — forbidding invented prices/specs and directing unknown/pricing questions to WhatsApp (`+91 88517 42371`) or email (`contact@premierhealthcare.co.in`).
+  - Added `src/components/ChatWidget.jsx` (mounted in `src/App.jsx`, hidden on `/adminproductaddpage`) and matching styles in `src/styles/site.css` positioned cleanly above the floating WhatsApp button.
+  - Wired `chat` into `vite.config.js` dev middleware so it runs directly inside `npm run dev` with no separate server, and added `GROQ_API_KEY` to `.env.example`.
+  - Verified `node --check`, missing-key `503` response, and `npm run build` (1.54s).
+- Why: User requested a small chatbot widget querying Groq API using the catalogue and contact info as the sole knowledge base.
+- Decisions: Reused the live structured catalogue JSON (`products.json` / Blobs) so updates made via `/adminproductaddpage` are automatically reflected in chatbot answers too.
+- Issues / needs check: User needs to add `GROQ_API_KEY` to local `.env` and Netlify environment variables.
+- Next: Test live responses once `GROQ_API_KEY` is added.
+
+
+## [2026-12-22 19:00] Remove WhatsApp Link from Top Header
+- Phase: UI cleanup
+- What changed: Removed the WhatsApp icon/link (and unused `waCatalogUrl` / `buildWhatsAppUrl` import) from `src/components/Header.jsx`. The floating WhatsApp button (`WhatsAppFloat.jsx`) remains active.
+- Why: User requested removing the WhatsApp icon from the top header.
+- Decisions: Kept `Call` and `Search` in the header utility bar unchanged.
+- Issues / needs check: None.
+- Next: Ready for deployment.
+
+
+## [2026-12-22 19:10] Fix Groq Chatbot Model Name & Free-Tier Token Limit
+- Phase: AI Assistant bug fix
+- What changed:
+  - Queried Groq `/openai/v1/models` with the user's key and switched default model in `netlify/functions/chat.js` (and `.env.example`) from unavailable `llama-3.3-70b-versatile` to **`openai/gpt-oss-20b`**.
+  - Added lightweight keyword retrieval inside `buildCatalogueKnowledge()` so each request sends the full contact/GeM/certifications info + series overview + top 18 relevant products (~1,500 tokens) instead of dumping all 130 products (~13,255 tokens, which hit Groq's 8,000 TPM limit).
+  - Live smoke-tested both `"Hello"` and `"What is PHI-101?"` — both returned `200 OK` with accurate, grounded catalogue responses.
+- Why: User hit model-not-found error on `llama-3.3-70b-versatile`, and live testing caught the 8,000 TPM `413` limit.
+- Decisions: Used `openai/gpt-oss-20b` for low latency and reliable instruction-following on Groq's on-demand tier.
+- Issues / needs check: None.
+- Next: User can refresh/restart and test the chatbot live in the browser.
+
+
+## [2026-12-22 19:23] Update Dealership Section Image
+- Phase: Content update
+- What changed:
+  - Converted uploaded partnership photo to optimized WebP (`public/assets/optimized/brand/dealer-partnership.webp`, `2000×1333`, no watermark).
+  - Updated `#dealer` image in `src/pages/HomePage.jsx` to use `/assets/optimized/brand/dealer-partnership.webp`.
+  - Verified `npm run build` succeeds cleanly.
+- Why: User requested using the uploaded image for the dealership section.
+- Decisions: Saved as an optimized WebP without modifying aspect ratio or adding watermarks (editorial/stock image).
+- Issues / needs check: None.
+- Next: Ready for deployment.
+
+
+## [2026-12-22 19:25] Update Dealership Section Copy & Add 6 Feature Icons
+- Phase: Content update
+- What changed:
+  - Updated `#dealer` heading and paragraph copy in `src/pages/HomePage.jsx` while keeping `dealer-partnership.webp` untouched.
+  - Added the 6 dealer perk chips (`.dealer-perks` / `.dealer-perk` / `.dp-ico` in `src/styles/site.css`): `130+ Hospital Products`, `Competitive Dealer Pricing`, `OEM & Manufacturing Support`, `Wide Product Range`, `Pan-India Business Network`, and `Dedicated Dealer Assistance` (responsive 3×2 desktop, 2×3 tablet, 1-column mobile).
+  - Verified `npm run build` passes cleanly.
+- Why: User requested updating the dealership copy and adding the 6 icon badges shown in the reference graphic without replacing the existing image.
+- Decisions: Matched `--teal-bg` / `--blue` / `--blue-d` tokens so the icon cards harmonize cleanly with the rest of the site.
+- Issues / needs check: None.
+- Next: Ready for deployment.
+
+
+## [2026-12-22 19:29] Redesign "Become a PHIABLE Dealer" Section (Arc-Clipped Blended Image & 5 Chips)
+- Phase: Scoped component polish (`#dealer` only)
+- What changed:
+  - Created resized `1000×666` unwatermarked WebP copy `public/assets/optimized/brand/dealer-partnership-1000w.webp` (kept original `dealer-partnership.webp` untouched).
+  - Updated `#dealer` in `src/pages/HomePage.jsx` and `.bandcard` rules in `src/styles/site.css`:
+    - Made the photo fill the entire left panel edge-to-edge (`object-fit: cover; object-position: 50% 35%;`), clipped to the card's curved arc (`clip-path: ellipse(96% 124% at 0% 50%)` on desktop/tablet; bottom arc `ellipse(118% 100% at 50% 0%)` at `220px` height on mobile `≤680px`).
+    - Added subtle token-only blending overlay (`::after` gradient from `rgba(0, 97, 175, .08–.10)` into `--teal-bg`).
+    - Removed duplicate `"Wide Product Range"` chip, keeping 5 chips (`130+ Hospital Products`, `Competitive Dealer Pricing`, `OEM and Manufacturing Support`, `Pan-India Business Network`, `Dedicated Dealer Assistance`).
+    - Shortened paragraph to concise 2–3 lines without repeating the chips.
+    - Applied scroll reveals: `.reveal-zoom` on image, `.reveal-right` on text block, and staggered `.reveal-pop` (`0–240ms`) on chips.
+    - Adjusted grid breakpoints (`45/55` desktop, `40/60` tablet, stacked mobile; chips `3`-col desktop, `2`-col `480–1180px`, `1`-col `<480px`) and right/bottom padding so floating Chat & WhatsApp buttons never overlap the CTA or chips.
+  - Updated `.planning/design.md` with the reusable `.bandcard` arc-clipped image pattern.
+  - Verified `npm run build` (**1.04s**) and visually inspected isolated `#dealer` screenshots at `1920px`, `1280px`, `768px`, and `480px` before cleaning up temp screenshots.
+- Why: User requested fixing the floating rectangular photo, blending it into the card using existing tokens, removing the duplicate chip, shortening copy, and matching responsive + scroll-animation requirements.
+- Decisions: Preserved `dealer-partnership.webp` untouched and kept zero watermarks on the stock image.
+- Issues / needs check: None.
+- Next: Ready for deployment.
+
+
+## [2026-12-22 19:33] Format Chatbot Replies Properly & Prevent Truncation
+- Phase: AI Assistant polish
+- What changed:
+  - Updated `netlify/functions/chat.js`: added strict formatting rule (no Markdown tables, short bullet points with `**bold**` labels) and raised `max_tokens` from `450` to `1024` so replies never cut off mid-sentence.
+  - Added safe JSX formatter (`renderMessageContent` / `renderInline`, zero `dangerouslySetInnerHTML`) in `src/components/ChatWidget.jsx` and styles (`.chat-p`, `.chat-list`, `.chat-link`) in `src/styles/site.css` to render `**bold**`, bullet lists, clickable URLs, and cleanly fall back on accidental pipe-table rows.
+  - Live smoke-tested `"what are your available bed ranges"` (`200 OK`, clean bulleted output with zero truncation) and verified `npm run build` (**1.12s**).
+- Why: Chatbot previously showed raw Markdown tables/asterisks and truncated mid-reply at `450` tokens.
+- Decisions: Rendered Markdown safely using React JSX elements rather than `dangerouslySetInnerHTML`.
+- Issues / needs check: None.
+- Next: Ready for deployment.
+
+
+## [2026-12-22 21:55] Apply Option B (Minimal Icon List) to Dealer Perks
+- Phase: Scoped component polish (`#dealer` only)
+- What changed:
+  - Updated `.dealer-perks`, `.dealer-perk`, and `.dp-ico` in `src/styles/site.css` to Option B: a clean 2-column minimal icon list on the white card with `34px` circular `--teal-bg` badges, `--blue` stroke icons, and crisp `14.5px` `--blk` text (zero outer borders/boxes).
+  - Removed temporary `dealer_option_a.png` and `dealer_option_b.png` preview images.
+  - Verified `npm run build` passes cleanly.
+- Why: User selected Option B after comparing both rendered previews.
+- Decisions: Kept the exact 5 perks and existing responsive breakpoints (`2`-col tablet/desktop, `1`-col `<480px`).
+- Issues / needs check: None.
+- Next: Ready for deployment.

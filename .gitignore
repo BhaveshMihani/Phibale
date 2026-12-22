@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local Netlify cache
+.netlify/
+
+# Environment variables & logs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
