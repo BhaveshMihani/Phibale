@@ -166,8 +166,15 @@ img {
 }
 
 @keyframes chatPop {
-  from { opacity: 0; transform: translateY(10px) scale(.97) }
-  to { opacity: 1; transform: translateY(0) scale(1) }
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(.97)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1)
+  }
 }
 
 .chat-head {
@@ -372,6 +379,7 @@ img {
     width: 52px;
     height: 52px
   }
+
   .chat-panel {
     right: 12px;
     left: 12px;
@@ -1650,13 +1658,11 @@ section {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 97, 175, .10) 0%,
-    rgba(0, 97, 175, .08) 55%,
-    rgba(225, 242, 241, .50) 86%,
-    var(--teal-bg) 100%
-  )
+  background: linear-gradient(90deg,
+      rgba(0, 97, 175, .10) 0%,
+      rgba(0, 97, 175, .08) 55%,
+      rgba(225, 242, 241, .50) 86%,
+      var(--teal-bg) 100%)
 }
 
 .bandcard .ph img {
@@ -1683,13 +1689,11 @@ section {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px 24px;
   width: 100%;
-  margin: 0 0 28px
 }
 
 .dealer-perk {
   display: flex;
   align-items: center;
-  gap: 12px;
   background: transparent;
   border: 0;
   padding: 2px 0;
@@ -1748,12 +1752,10 @@ section {
   }
 
   .bandcard .ph::after {
-    background: linear-gradient(
-      180deg,
-      rgba(0, 97, 175, .08) 0%,
-      rgba(0, 97, 175, .08) 58%,
-      var(--teal-bg) 100%
-    )
+    background: linear-gradient(180deg,
+        rgba(0, 97, 175, .08) 0%,
+        rgba(0, 97, 175, .08) 58%,
+        var(--teal-bg) 100%)
   }
 
   .bandcard .tx {
