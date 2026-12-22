@@ -771,3 +771,12 @@
 - Decisions: Kept the exact 5 perks and existing responsive breakpoints (`2`-col tablet/desktop, `1`-col `<480px`).
 - Issues / needs check: None.
 - Next: Ready for deployment.
+
+
+## [2026-12-22 22:40] Fix Netlify Secrets Scanner False Positive on .planning Docs
+- Phase: Deployment fix
+- What changed: Added `[build.environment]` with `SECRETS_SCAN_OMIT_PATHS = ".planning/**"` in `netlify.toml`.
+- Why: Netlify's secrets scanner matched the generic 5-character `ADMIN_USER` word inside `.planning/architecture.md` and `.planning/memory.md`, causing a false-positive build failure.
+- Decisions: Omitted only `.planning/**` (not published to `dist/`) so real secret scanning stays fully active across `src/`, `netlify/`, `public/`, and `dist/`, while preserving the append-only `.planning/memory.md` rule.
+- Issues / needs check: None.
+- Next: Push `netlify.toml` to `master` to trigger a clean Netlify deploy.
