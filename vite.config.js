@@ -102,6 +102,7 @@ export default defineConfig(({ mode }) => {
     },
     server: {
       port: 5173,
+      allowedHosts: ["unruffled-overload-stress.ngrok-free.dev", ".ngrok-free.dev", ".ngrok-free.app"],
     },
   };
 });

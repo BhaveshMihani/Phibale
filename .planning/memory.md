@@ -780,3 +780,29 @@
 - Decisions: Omitted only `.planning/**` (not published to `dist/`) so real secret scanning stays fully active across `src/`, `netlify/`, `public/`, and `dist/`, while preserving the append-only `.planning/memory.md` rule.
 - Issues / needs check: None.
 - Next: Push `netlify.toml` to `master` to trigger a clean Netlify deploy.
+
+
+## [2026-12-22 22:48] Omit ADMIN_USER Key from Netlify Secrets Scanner
+- Phase: Deployment fix
+- What changed: Added `SECRETS_SCAN_OMIT_KEYS = "ADMIN_USER"` under `[build.environment]` in `netlify.toml`.
+- Why: Netlify's secrets scanner matched the generic 5-character `ADMIN_USER` substring (`admin`) inside `_headers` (`/adminproductaddpage*`), `netlify.toml`, and `netlify/functions/admin-auth.js`.
+- Decisions: Omitted only the `ADMIN_USER` key (a username, not a secret) so `ADMIN_PASS`, `ADMIN_SESSION_SECRET`, and `GROQ_API_KEY` remain 100% scanned across all files and build output.
+- Issues / needs check: None.
+- Next: Push `netlify.toml` to `master` to complete Netlify deployment.
+
+
+## [2026-12-23 10:25] Full Mobile Layout Optimization (Compact Grids, Carousels, 2×2 Stats & Collapsible Footer)
+- Phase: Mobile-first responsive optimization (desktop unchanged)
+- What changed:
+  - Added strictly mobile-scoped (`@media(max-width:680px)` and `@media(max-width:360px)`) compact styles in `src/styles/site.css` — **desktop (`>820px`) completely untouched**:
+    - **Two-column grids** down to `320px` for `.tiles` (Product Range), `.grid` (`/catalogue`), `.gem-grid` (GeM Categories), `.serve` (Customer Segments; 5th odd card spans cleanly across 2 columns), and `.dealer-perks` (5th odd item spans cleanly across 2 columns).
+    - **2×2 statistics grid** for `.facts` with clean hairline internal dividers.
+    - **Horizontal swipeable carousel** for `.certs` (`scroll-snap-type: x mandatory`, `flex: 0 0 64%` / `74%` at `≤360px`).
+    - **Compact accordions** (`.acc summary`, `.acc .in`), tighter section/hero/card spacing, and preserved image proportions (`object-fit: contain` / `cover`).
+  - Added touch swipe support (`onTouchStart` / `onTouchEnd`, `>40px` threshold) to `#flagship` in `src/pages/HomePage.jsx` so Flagship Equipment works as a swipeable carousel on mobile synced with existing dots/arrows.
+  - Updated `src/components/Footer.jsx` with a `FooterGroup` component using `matchMedia("(max-width: 680px)")`: renders unchanged 4-column desktop footer on `>680px`, and compact collapsible `Products`, `Company`, and `Certifications` accordions on `≤680px` (fixed mobile chevron/text contrast to `--blk` / `--blue` on white footer background).
+  - Verified `npm run build` (**1.14s**) and visually verified side-by-side at **`320px`, `375px`, `390px`, and `430px`** (plus mobile collapsible footer) with zero horizontal overflow, then deleted all temporary screenshots.
+- Why: User requested a compact, scannable mobile layout without excessive vertical scrolling and without changing the desktop layout.
+- Decisions: Kept every mobile rule strictly inside `@media(max-width:680px)` / `@media(max-width:360px)` and used `matchMedia` in `Footer.jsx` so desktop DOM and styles remain 100% untouched.
+- Issues / needs check: None.
+- Next: Push to `master` to deploy to Netlify.

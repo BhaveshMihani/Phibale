@@ -1,22 +1,60 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useCatalogue } from "../context/CatalogueContext.jsx";
+
+function FooterGroup({ title, isMobile, children }) {
+  const [open, setOpen] = useState(false);
+
+  if (!isMobile) {
+    return (
+      <div>
+        <h5>{title}</h5>
+        {children}
+      </div>
+    );
+  }
+
+  return (
+    <div className={`f-group${open ? " open" : ""}`}>
+      <button
+        type="button"
+        className="f-group-btn"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span>{title}</span>
+        <span className="f-group-chev" aria-hidden="true">▾</span>
+      </button>
+      {open && <div className="f-group-body">{children}</div>}
+    </div>
+  );
+}
 
 export default function Footer() {
   const { data } = useCatalogue();
   const seriesList = data?.series || [];
+  const [isMobile, setIsMobile] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(max-width: 680px)").matches
+  );
+
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 680px)");
+    const onChange = (e) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
 
   return (
     <footer>
       <div className="wrap">
         <div className="ftop">
-          <div>
+          <div className="f-brand">
             <h5>Premier Healthcare Industries</h5>
             <p>Manufacturer and exporter of hospital furniture under the brand PHIABLE.</p>
             <p>154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039, India</p>
           </div>
-          <div>
-            <h5>Products</h5>
+          <FooterGroup title="Products" isMobile={isMobile}>
             <div id="fprod">
               {seriesList.map((s) => (
                 <Link key={s.id} to={`/catalogue?series=${encodeURIComponent(s.id)}`}>
@@ -24,21 +62,19 @@ export default function Footer() {
                 </Link>
               ))}
             </div>
-          </div>
-          <div>
-            <h5>Company</h5>
+          </FooterGroup>
+          <FooterGroup title="Company" isMobile={isMobile}>
             <a href="/#about">About us</a>
             <a href="/#highlights">Why Phiable</a>
             <a href="/#quality">Certifications</a>
             <a href="/#dealer">Become a dealer</a>
             <a href="/#contact">Contact</a>
-          </div>
-          <div>
-            <h5>Certifications</h5>
+          </FooterGroup>
+          <FooterGroup title="Certifications" isMobile={isMobile}>
             <p>ISO 9001:2015 · ISO 13485:2016</p>
             <p>ISO 14001:2015 · ISO 45001:2018</p>
             <p>CE · MD-5 Licence (CDSCO)</p>
-          </div>
+          </FooterGroup>
         </div>
         <div className="fmid">
           <div className="lk">
@@ -84,4 +120,3 @@ export default function Footer() {
     </footer>
   );
 }
-

@@ -144,6 +144,7 @@ export default function HomePage() {
   const location = useLocation();
 
   const [flagshipIdx, setFlagshipIdx] = useState(0);
+  const [touchStartX, setTouchStartX] = useState(null);
   const [galleryIdx, setGalleryIdx] = useState(0);
   const [modalProd, setModalProd] = useState(null);
   const [modalCert, setModalCert] = useState(null);
@@ -268,6 +269,14 @@ export default function HomePage() {
           id="flagship"
           aria-label="Flagship products"
           aria-roledescription="carousel"
+          onTouchStart={(e) => setTouchStartX(e.touches[0]?.clientX ?? null)}
+          onTouchEnd={(e) => {
+            if (touchStartX === null) return;
+            const endX = e.changedTouches[0]?.clientX ?? touchStartX;
+            const diff = endX - touchStartX;
+            if (Math.abs(diff) > 40) setFlagshipIdx((i) => (i + 1) % 2);
+            setTouchStartX(null);
+          }}
           onKeyDown={(e) => {
             if (!e.target.closest(".flagship-controls")) return;
             if (e.key === "ArrowLeft") setFlagshipIdx((i) => (i + 1) % 2);
