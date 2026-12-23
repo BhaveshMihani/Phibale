@@ -20,7 +20,7 @@ Items listed here require confirmation from the client before finalizing or publ
 
 ## 4. Certificates & Contact Details
 - **Certificates (`assets/certificates/`):** All 11 certificate PDFs were rendered to WebP in `assets/optimized/certs/`. Confirm whether to display 6 featured certificates or all 11 on the home page.
-- **Contact Details (PDF Page 36 vs. Old HTML):** Matched 100% (`C-10, Sector-15, Rohini, Delhi-110089`; Factory `154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039`; Domestic `+91 88517 42371`; Export `+91 89208 99328`; Factory `+91 78384 22926`; Email `contact@premierhealthcare.co.in`).
+- **Contact Details (PDF Page 36 vs. Old HTML):** Matched (`C-10, Sector-15, Rohini, Delhi-110089`; Factory `154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039`; Domestic `+91 88517 42371`; Export `+91 89208 99328`; Email `contact@premierhealthcare.co.in`). Factory phone removed per client request.
 - **WhatsApp Number:** None was present in the old HTML; currently set to `918851742371` (Domestic Division) in `data/products.json` — please confirm if this is the exact WhatsApp number to use.
 - **FAQ Facts:** Any warranty period, standard delivery lead time, or minimum order quantity (MOQ) details not printed in the PDF should be confirmed by the client before adding specific numbers to the FAQ in Phase 4.
 

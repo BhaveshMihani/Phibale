@@ -70,3 +70,12 @@ Keep sections modular in `tools/render_index.py` so they can be reordered cleanl
 - **Chat Widget (`ChatWidget.jsx` — first-party React component):** Visible on **all** screen sizes. On mobile, the `52×52px` round `.chat-fab` sits at `bottom: calc(56px + env(safe-area-inset-bottom, 0px) + 16px); right: 16px;`.
 - **On-screen Keyboard:** When any form field (`input`, `textarea`, `select`) outside `.chat-panel` is focused, both `.mob-bar` and `.chat-widget` hide automatically.
 - **Mobile Chat Panel:** Opens full-screen (`100dvh`, `border-radius: 0`, clear close button, `Esc` support, body scroll lock).
+
+
+## 10. Admin Area Reusable Components (`src/styles/admin.css` & `src/pages/AdminPage.jsx`)
+No teal or green fills are used inside the admin area; status tints use pale brand blue `#eef4fa` with `--blue-d` (`#004b88`).
+- **Admin Header & Hamburger Menu (`.adm-hd`, `.adm-burger`, `.adm-menu-overlay`, `.adm-menu-panel`):** Sticky `56px` header with only PHIABLE logo (left), compact `Publish` button with pending count + `44×44px` hamburger button (right). Opens as an `85%` (`max-width: 320px`) right slide-in drawer on mobile and a `248px` right-aligned dropdown on desktop (`>=1024px`). Focus trap, `Esc`/overlay close, scroll lock, focus restore. Contains: `Catalogue Admin` (with signed-in user ID), `View Catalogue` (`target="_blank"`), divider, and `Sign out`.
+- **Sticky Segmented Control (`.adm-seg-wrap`, `.adm-seg`, `.adm-seg-btn`):** Full-width 3 equal pill segments (`Products`, `Add / Edit`, `Categories`) synced with URL hash (`#products`, `#edit`, `#categories`), `role="tablist"`, `ArrowLeft`/`ArrowRight` keyboard navigation.
+- **Bottom Sheet / Dialog (`.adm-sheet-backdrop`, `.adm-sheet`, `.adm-sheet-handle`):** Slides up as a rounded bottom sheet on mobile (`<768px`) and renders as a centred modal dialog on desktop (`>=768px`). Used for Live Preview, Review Changes, Publish, Sign out, Clear form, Delete product, and Delete category (requires typing name when category has products).
+- **Chip Input (`.adm-chip-add-row`, `.adm-chips-edit`, `.adm-chip-tag`):** Enter, comma, or `Add` button appends duplicate-free sub-category chips; `×` removes chips. Stored as `string[]` identically to the existing schema.
+- **Sticky Action Bar (`.adm-sticky-bar`):** Fixed bottom bar on mobile/tablet (`<1024px`) containing full-pill `48px` `Save product` (primary) and `Preview` (secondary) above `env(safe-area-inset-bottom)`. Converts inline on desktop (`>=1024px`) while the live preview becomes a sticky right column.

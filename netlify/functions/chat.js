@@ -14,7 +14,6 @@ COMPANY & CONTACT INFORMATION:
 - Sales Office: C-10, Sector-15, Rohini, Delhi-110089, India
 - Domestic Division Phone: +91 88517 42371
 - Export Division Phone: +91 89208 99328
-- Factory Phone: +91 78384 22926
 - Email: contact@premierhealthcare.co.in
 - WhatsApp: https://wa.me/918851742371 (+91 88517 42371)
 - Export markets: Nepal, Bhutan, South Africa (plus pan-India sales network)

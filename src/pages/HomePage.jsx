@@ -318,14 +318,9 @@ export default function HomePage() {
                   Engineered for Healthcare. <span>Built on Trust.</span>
                 </div>
                 <p>
-                  Premier Healthcare Industries is an Indian manufacturer and exporter of high-quality hospital
-                  furniture, OT tables and OT lights. With a commitment to quality, innovation and reliability, we
-                  deliver thoughtfully engineered healthcare solutions designed to enhance patient comfort, support
-                  medical professionals and improve healthcare environments.
-                </p>
-                <p style={{ marginTop: 14 }}>
-                  As a GeM Registered OEM, we serve hospitals, clinics, healthcare institutions and government
-                  organizations with dependable, quality-driven products.
+                  Premier Healthcare Industries is an Indian manufacturer and exporter of quality hospital furniture, OT
+                  tables and OT lights. As a GeM Registered OEM, we serve hospitals, clinics, healthcare institutions
+                  and government organizations with dependable, quality-driven products.
                 </p>
               </div>
             </div>
@@ -905,10 +900,6 @@ export default function HomePage() {
                 <div className="blk">
                   <small>Export division</small>
                   <a className="v" href="tel:+918920899328">+91 89208 99328</a>
-                </div>
-                <div className="blk">
-                  <small>Factory phone</small>
-                  <a className="v" href="tel:+917838422926">+91 78384 22926</a>
                 </div>
                 <div className="blk">
                   <small>Email</small>

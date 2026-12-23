@@ -954,3 +954,88 @@
 ## [2026-12-23 11:18] Tightened "Listed on GeM" Crop Around Laptop Screen
 - Tightly cropped `why-4-gem.webp` (`4:3`, `1200×900`, `quality=88`, subtle unsharp mask) directly onto the laptop screen from the original `gem_hospital_procurement_v3_1798003915965.jpg` (crop box `126, 216, 771, 699`) so **GeM**, **ICU Bed**, **OT Table**, **OT Light**, and **Recovery Trolley** are large and readable on mobile (`360–412px`).
 - Rebuilt `dist/` cleanly with `npm run build`.
+
+
+## [2026-12-23 11:46] Removed Factory Phone + Deep-Dive Mobile E2E Audit & Admin Polish
+- **Removed `+91 78384 22926` (Factory phone) everywhere:**
+  - `src/pages/HomePage.jsx` (Contact section)
+  - `netlify/functions/chat.js` (chatbot knowledge base)
+  - `public/data/products.json` (`factory_phone`, `factory_tel`)
+  - Updated `NEEDS_CHECK.md` contact note. Zero matches remain in `src/`, `netlify/`, `public/data/`, or `dist/`.
+- **Admin mobile polish (`src/styles/admin.css`, `src/pages/AdminPage.jsx`):**
+  - Hid `.admin-hd-title` badge on `<= 640px` to prevent header crowding.
+  - Set `.admin-tabs` to a single horizontally scrollable row (`flex-wrap: nowrap; overflow-x: auto`).
+  - Set admin inputs/selects/textareas to `font-size: 16px; min-height: 46px` on `<= 640px` (stops iOS auto-zoom).
+  - Stacked `.admin-list-row` action buttons below titles and made `.admin-toast` full-width on mobile.
+  - Auto-selected newly created category in `pSeries` and `scParent` dropdowns in `AdminPage.jsx`.
+- **Mobile (`390×844`) E2E verification (mock Netlify Blobs server):**
+  - `npm run build` passed in **1.15s**.
+  - Zero horizontal overflow on Login, Add/Edit Product, Add/Manage Categories, Browse Existing Products, Home, and e-Catalogue.
+  - Verified full flow: created category `"Mobile Audit Series"` (with real uploaded image) → created sub-category `"Audit Sub-Group"` → added product `"Audit Test Bed"` (`AUD-01`) → clicked **Save & Publish Changes** (`savedSeriesCount: 11`, `uploadedImages: 1`).
+  - Verified Home (`#tiles`) shows **11** tiles including `"Mobile Audit Series"` (`has78384: false`, `telCount: 5`).
+  - Verified `/catalogue` shows `"Mobile Audit Series"` chip and `"Audit Test Bed"` (`AUD-01`) product (`overflow: false`).
+  - Note: `/catalogue` displays products in a flat grid per category chip (sub-categories appear in the Product Details modal & admin filter, not as separate section headings on `/catalogue`).
+
+
+## [2026-12-23 12:09] Step 0 Audit — Catalogue Admin Mobile-First Rebuild (`/adminproductaddpage`)
+- Scope: ONLY `src/pages/AdminPage.jsx` and `src/styles/admin.css`. Public pages, Netlify Functions, auth logic, API endpoints, and `products.json` schema remain untouched.
+- Issues found on `390px` mobile (matching user report):
+  1. **Header:** "Catalogue Admin" mint badge (`var(--teal-bg)`), "View Catalogue", and "Sign out" buttons crowd the header and wrap onto 2 lines. Replace with sticky `56px` header containing ONLY: PHIABLE logo (left), compact `Publish` button with pending count + hamburger menu button (right).
+  2. **Tabs & Publish:** Three wrapping pills + separate "Save & Publish Changes" button feel disjointed. Replace tabs with a sticky full-width 3-segment control (`Products`, `Add / Edit`, `Categories`) synced with URL hash (`#products`, `#edit`, `#categories`), arrow-key support, never wraps. Move Publish to header with pending-changes counter + review banner/sheet.
+  3. **Product list rows:** No thumbnails, inline `Edit` + `Delete` take ~50% width so titles wrap/overlap, one-tap `window.confirm` delete. Fix with `56×56px` lazy thumbnails, compact rows, 2-line clamped titles, row tap to edit, `⋮` action menu (Edit / Delete), and confirmation bottom sheet (centred dialog on desktop).
+  4. **Product form:** `Motors`/`Cranks`/`Functions` stacked full-width instead of 1 row of 3; `Dimensions` input cuts off long text (use auto-growing textarea + optional L×W×H helper); `Image Path` editable and exposed (move readonly inside collapsed Advanced section); plain browser `Choose File` input (build styled upload area with preview, filename/size, warnings <800px / >5MB, watermark switch); `Add / Update in Catalogue` button clipped/small (add sticky bottom action bar with full-pill `Save product` + `Preview`); `Technical Data` placeholder hardcodes OT light examples (make category-aware + key/value row editor). Use grouped accordion cards (`Basic information`, `Specifications`, `Key highlights`, `Image`, `Technical data`) + `sessionStorage` unsaved draft persistence + `beforeunload` warning.
+  5. **Live preview:** Sits at very bottom on mobile with bold heading. On mobile/tablet portrait, open via `Preview` button as a full-height bottom sheet (`Card` and `Details` segmented views reusing public site card/modal styles, 150ms debounce); on desktop (`>=1024px`), sticky right column. Fix heading style to match site light-weight heading style.
+  6. **Categories tab:** `.admin-list` had `max-height: 540px; overflow-y: auto` causing nested scrollbar on mobile — remove inner scroll. Long comma-separated sub-categories make cards huge — replace with chip input (Enter/comma/Add, duplicate blocking) and collapsed category cards (expand on tap to see sub-category chips, `⋮` menu for Edit/Delete). Safe delete sheet requires typing the category name when it has products.
+  7. **Stray horizontal lines:** Confirmed lines crossing screenshots (e.g. near `FC-11002` and above submit button) are scrolling-screenshot stitch artifacts from the sticky `header` bottom border (`1px solid var(--g2)`). No stray `<hr>` or pseudo-elements exist in `AdminPage.jsx` / `admin.css`. Still ensuring clean overflow/border hygiene in rebuild.
+  8. **Feedback & confirmations:** Replace `window.confirm` with accessible bottom-sheet confirmation dialogs (focus trap, Esc close, focus restore). Add non-blocking toasts under header (`aria-live="polite"`), loading spinners on server calls, and pending-change tracking (`added`/`edited`/`deleted` item list).
+
+
+## [2026-12-23 12:14] Complete Mobile-First Rebuild of Catalogue Admin (`/adminproductaddpage`)
+- Scope: ONLY `src/pages/AdminPage.jsx` and `src/styles/admin.css`. Public pages, Netlify Functions, auth logic, API endpoints, and `products.json` schema untouched (`noindex, nofollow` preserved).
+- Key changes:
+  - **Header & hamburger menu:** Sticky `56px` header with only PHIABLE logo, compact `Publish` button (with pending count), and `44×44px` hamburger menu (`Catalogue Admin` + signed-in ID, `View Catalogue` new tab, divider, `Sign out` with unpublished-changes confirmation). Slide-in drawer on mobile, `248px` dropdown on desktop, focus trap, `Esc`/overlay close, scroll lock, focus restore.
+  - **Title, stat chips & segmented control:** Light-weight heading (`26px` mobile / `32px` desktop), pale-blue `#eef4fa` stat chips, pending-changes banner with `Review` sheet, `beforeunload` warning, and sticky 3-segment control (`Products` / `Add / Edit` / `Categories`) synced with `#products` / `#edit` / `#categories` URL hashes.
+  - **Products tab:** Sticky search (with clear `×`) + category filter, `56×56px` lazy thumbnails, `--blue` codes, 2-line clamped titles, row tap to edit, `⋮` kebab menu (`Edit` / `Delete`), safe delete confirmation bottom sheet, compact pagination with jump-to-page select, empty state with `Clear filters`.
+  - **Add / Edit product tab:** Grouped accordion cards (`Basic information`, `Specifications`, `Key highlights`, `Image`, `Technical data`), 1-row `Motors`/`Cranks`/`Functions` numeric inputs, auto-growing `Dimensions` textarea + L×W×H helper, up to 4 highlight rows with `Add`/`×`, styled image uploader (`Take photo or choose image`, preview, size/width warnings, watermark CSS toggle switch, readonly `Image path` under collapsed `Advanced`), category-aware key/value technical data row editor, sticky bottom `Save product` + `Preview` bar, `sessionStorage` unsaved draft persistence.
+  - **Live preview:** Full-height bottom sheet (`Card` / `Details` views, `150ms` debounce, `URL.createObjectURL` cleanup) on mobile/tablet; sticky right column on desktop (`>=1024px`).
+  - **Categories tab:** Chip input for sub-categories (Enter/comma/Add, duplicate blocking), slug lock/edit toggle with rename warning, `4:3` tile image uploader with watermark switch, collapsed category cards (no nested scrollbar) expanding to show sub-category chips + quick add, `⋮` menu, safe delete sheet requiring category name input when products exist.
+  - **Rule Zero:** Roboto, `--blue` `#0061af`, `--blue-d` `#004b88`, light greys, `8px` radius, pill buttons. **Zero teal or green fills** anywhere in admin.
+- Verification:
+  - `npm run build` passed in **1.34s**.
+  - Zero horizontal overflow at **all 6 viewports**: `320×640`, `360×640`, `390×844`, `412×915`, `768×1024`, `1024×768`.
+  - Captured and visually inspected all 6 AFTER screenshots (`after_admin_products.png`, `after_admin_edit.png`, `after_admin_categories.png`, `after_admin_menu.png`, `after_admin_preview.png`, `after_admin_confirm.png`) alongside BEFORE captures.
+- Remaining manual check: Run mobile Lighthouse on deployed `/adminproductaddpage` URL to confirm Accessibility 95+ / Best Practices 95+.
+
+
+## [2026-12-23 12:38] Final Mobile Deep-Dive E2E Test & Pre-Push Cleanup
+- Ran full mobile (`390×844`) end-to-end test against `dist/` with isolated mock Netlify Functions (real data untouched):
+  - **Console errors:** `0`.
+  - **Admin Login:** `overflow: false`, `pwFs: 16px`.
+  - **Required Image Enforcement:** Submitting without an image was blocked (`blockedNoImage: true`), preview showed neutral placeholder (`previewHasNoDefault: true`).
+  - **Dummy Products Add → Draft Badges → Publish → Delete → Re-publish:** Added `TEST-DELETE-ME-1` & `TEST-DELETE-ME-2` with real canvas PNG uploads, verified `(+2 draft)` / `2 unpublished` stat chips and `2` `New draft` badges, published, deleted both via `⋮` kebab menu + confirmation sheet, re-published, verified `remainingTestRows: 0` and exact original count restored.
+  - **Home Page (`/`):** `overflow: false`, `has78384: false`, `allWhyVisible: true`, `.gem-card` & `.sv` strictly `["rgb(0, 97, 175)", "rgb(0, 75, 136)"]`, `chatVisible: true`, `fabSize: 52`, `waHidden: true`.
+  - **e-Catalogue (`/catalogue`):** `overflow: false`, `chipCount: 11` (`All` + 10 categories).
+- Deleted all temporary verification scripts and scratch folders under `scratch/`. Workspace is clean and ready to push.
+
+
+## [2026-12-23 12:39] Restyled Mobile Section Nav as Plain-Text Underline Tabs
+- Scope: ONLY mobile (`<= 768px`) visual style of `.sub-chips-wrap` / `.sub-chips` / `.sub-chip` in `src/styles/site.css` and `aria-current` / `data-label` in `src/components/Header.jsx`. Desktop styles and scroll/scroll-spy logic untouched.
+- Changes:
+  - Removed all pill/chip backgrounds, borders, shadows, and rounding in both active and inactive states.
+  - Inactive: Roboto `400`, `15px`, `#666` (5.74:1 contrast on `#fff`, WCAG AA pass).
+  - Active: `#1a1a1a`, weight `500`, `3px` `--blue` (`#0061af`) bottom border spanning exact text width (`padding: 12px 0`, `gap: 24px`, `min-height: 44px`).
+  - Reserved bold (`500`) width with `::after { content: attr(data-label); font-weight: 500; height: 0; visibility: hidden; }` and reserved `3px` transparent bottom border so height and width never jump.
+  - Transitions: `color 180ms ease-out, border-bottom-color 180ms ease-out` (no `transition: all`).
+  - Bar: `#fff`, `1px solid #e3e3e3` bottom border, `padding: 0 16px`, hidden scrollbar, white→transparent fade edges, existing `bar.scrollTo` auto-centring preserved.
+  - Accessibility: changed wrapper to `<nav aria-label="Page sections">`, added `aria-current="true"` on active tab, and added `2px solid var(--blue)` `:focus-visible` outline (`2px` offset).
+- Verification: `npm run build` passed in **1.15s** with zero warnings.
+
+
+## [2026-12-23 12:43] Restyled Footer to Match Site Brand-Blue Ambience
+- Updated `footer` styles in `src/styles/site.css` strictly within Rule Zero tokens (`--blue: #0061af`, `--blue-d: #004b88`, Roboto):
+  - Rich `var(--blue-d)` (`#004b88`) background with a `4px` `var(--blue)` (`#0061af`) top accent bar.
+  - Crisp white headings (`#fff`), soft ice-white body/address text (`rgba(255,255,255,.84)`), high-contrast links (`rgba(255,255,255,.90)` → `#fff` on hover), subtle hairline dividers (`rgba(255,255,255,.16)`).
+  - Circular social icons (`.soc .circ`) in white with translucent border, inverting cleanly to white fill + `--blue-d` icon on hover.
+  - Added `76px` right clearance on desktop `.fmid`/`.fbot` so floating chat/WhatsApp buttons don't crowd footer links/icons.
+  - Updated mobile collapsible footer accordions (`.f-group-btn`, `.f-group-chev`, dividers) to crisp white on `--blue-d`.
+- Verification: `npm run build` passed in **1.24s** with zero warnings.

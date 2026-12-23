@@ -239,22 +239,24 @@ export default function Header() {
           </button>
         </div>
 
-        {/* Mobile sticky horizontally scrollable section chip bar */}
+        {/* Mobile sticky horizontally scrollable section nav tabs */}
         {isHome && (
-          <div className="sub-chips-wrap" aria-label="Page sections">
+          <nav className="sub-chips-wrap" aria-label="Page sections">
             <div className="sub-chips" ref={subBarRef}>
               {SUBNAV_ITEMS.map((item) => (
                 <button
                   key={item.id}
                   type="button"
+                  data-label={item.label}
                   className={`sub-chip${activeSub === item.id ? " on" : ""}`}
+                  aria-current={activeSub === item.id ? "true" : undefined}
                   onClick={() => handleSubClick(item.id)}
                 >
                   {item.label}
                 </button>
               ))}
             </div>
-          </div>
+          </nav>
         )}
       </header>
 
