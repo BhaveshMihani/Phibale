@@ -15,21 +15,56 @@ const ENQUIRY_TYPES = [
   "OEM / custom project",
 ];
 
-const GALLERY_VIEWS = [
+const WHY_ITEMS = [
   {
-    src: "/assets/optimized/products/electric-icu-bed-with-embedded-controls-phi-101.webp",
-    alt: "Electric ICU Bed with Embedded Controls",
-    label: "View ICU bed",
+    id: "why-factory",
+    title: "Own factory, direct pricing",
+    body: "Every PHIABLE product is made at our 20,000+ sq ft production unit in Bawana, Delhi, and shipped directly to you, with no middlemen in between.",
+    src: "/assets/optimized/brand/why-1-factory.webp",
+    alt: "PHIABLE hospital furniture manufacturing floor with rows of electric bed frames",
+    fit: "cover",
+    w: 1200,
+    h: 900,
   },
   {
-    src: "/assets/optimized/brand/nurse-control-panel-acp.webp",
-    alt: "PHIABLE Nurse Control Panel (ACP)",
-    label: "View Nurse Control Panel",
+    id: "why-oem",
+    title: "OEM and custom projects",
+    body: "Our in-house R&D team develops custom designs, finishes and specifications for hospitals, tenders and OEM partners.",
+    src: "/assets/optimized/brand/why-2-oem.webp",
+    alt: "Engineers reviewing custom hospital bed CAD design and component prototypes",
+    fit: "cover",
+    w: 1200,
+    h: 900,
   },
   {
-    src: "/assets/optimized/brand/central-locking-castors.webp",
-    alt: "PHIABLE 125mm Central Locking Castors",
-    label: "View Central Locking Castors",
+    id: "why-turnkey",
+    title: "Turnkey hospital furnishing",
+    body: "From ICU and wards to operation theatres, emergency and waiting areas, we can furnish an entire facility from a single range of more than 25 product categories.",
+    src: "/assets/optimized/brand/why-3-turnkey.webp",
+    alt: "Fully furnished modern ICU suite with electric bed, bedside locker, IV stand and table",
+    fit: "cover",
+    w: 1200,
+    h: 900,
+  },
+  {
+    id: "why-gem",
+    title: "Listed on GeM",
+    body: "A wide selection of PHIABLE beds, tables, trolleys and OT lights is available to government buyers through the Government e-Marketplace.",
+    src: "/assets/optimized/brand/why-4-gem.webp",
+    alt: "Hospital procurement conference room overlooking a modern ward corridor",
+    fit: "cover",
+    w: 1200,
+    h: 900,
+  },
+  {
+    id: "why-export",
+    title: "Export ready",
+    body: "Beyond our pan-India sales network, PHIABLE products are supplied through dealers and export partners in Nepal, Bhutan and South Africa.",
+    src: "/assets/optimized/brand/why-5-export.webp",
+    alt: "Export-ready hospital beds shrink-wrapped and crated on pallets for global dispatch",
+    fit: "cover",
+    w: 1200,
+    h: 900,
   },
 ];
 
@@ -145,7 +180,10 @@ export default function HomePage() {
 
   const [flagshipIdx, setFlagshipIdx] = useState(0);
   const [touchStartX, setTouchStartX] = useState(null);
-  const [galleryIdx, setGalleryIdx] = useState(0);
+  const [whyIdx, setWhyIdx] = useState(0);
+  const galTrackRef = React.useRef(null);
+  const accBtnRefs = React.useRef([]);
+  const whyScrollLockRef = React.useRef(false);
   const [modalProd, setModalProd] = useState(null);
   const [modalCert, setModalCert] = useState(null);
 
@@ -204,7 +242,45 @@ export default function HomePage() {
 
   const seriesList = data?.series || [];
   const certsList = (data?.certificates || []).slice(0, 6);
-  const currentGal = GALLERY_VIEWS[galleryIdx] || GALLERY_VIEWS[0];
+  function selectWhy(idx) {
+    setWhyIdx(idx);
+    const track = galTrackRef.current;
+    if (!track) return;
+    const w = track.clientWidth;
+    if (w > 0) {
+      whyScrollLockRef.current = true;
+      track.scrollTo({ left: idx * w, behavior: "smooth" });
+      window.setTimeout(() => {
+        whyScrollLockRef.current = false;
+      }, 360);
+    }
+  }
+
+  function handleGalScroll() {
+    if (whyScrollLockRef.current) return;
+    const track = galTrackRef.current;
+    if (!track || !track.clientWidth) return;
+    const next = Math.round(track.scrollLeft / track.clientWidth);
+    if (next >= 0 && next < WHY_ITEMS.length && next !== whyIdx) {
+      setWhyIdx(next);
+    }
+  }
+
+  function handleAccKeyDown(e, idx) {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      accBtnRefs.current[(idx + 1) % WHY_ITEMS.length]?.focus();
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      accBtnRefs.current[(idx - 1 + WHY_ITEMS.length) % WHY_ITEMS.length]?.focus();
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      accBtnRefs.current[0]?.focus();
+    } else if (e.key === "End") {
+      e.preventDefault();
+      accBtnRefs.current[WHY_ITEMS.length - 1]?.focus();
+    }
+  }
 
   return (
     <>
@@ -345,7 +421,7 @@ export default function HomePage() {
                   alt="Electric ICU Bed with Embedded Controls (PHI-101)"
                   width="712"
                   height="518"
-                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="flagship-info">
@@ -504,60 +580,82 @@ export default function HomePage() {
               </h2>
             </div>
             <div className="hl">
-              <div className="gal reveal-left">
-                <div className="main">
-                  <img id="gmain" src={currentGal.src} alt={currentGal.alt} width="712" height="518" loading="lazy" />
-                </div>
-                <div className="thumbs" id="thumbs">
-                  {GALLERY_VIEWS.map((v, idx) => (
-                    <button
-                      key={v.src}
-                      type="button"
-                      className={idx === galleryIdx ? "on" : ""}
-                      aria-label={v.label}
-                      onClick={() => setGalleryIdx(idx)}
+              <div className="gal reveal-zoom">
+                <div
+                  className="gal-track"
+                  ref={galTrackRef}
+                  onScroll={handleGalScroll}
+                  role="region"
+                  aria-label="Why Phiable highlights gallery"
+                >
+                  {WHY_ITEMS.map((item, idx) => (
+                    <div
+                      key={item.id}
+                      className={`gal-slide${item.fit === "cover" ? " is-cover" : ""}${idx === whyIdx ? " is-active" : ""}`}
                     >
-                      <img src={v.src} alt="" loading="lazy" />
+                      <img
+                        src={item.src}
+                        alt={item.alt}
+                        width={item.w}
+                        height={item.h}
+                        loading={idx === 0 ? "eager" : "lazy"}
+                        decoding="async"
+                      />
+                    </div>
+                  ))}
+                </div>
+                <div className="gal-dots" role="tablist" aria-label="Select highlight image">
+                  {WHY_ITEMS.map((item, idx) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      className={`gal-dot${idx === whyIdx ? " on" : ""}`}
+                      role="tab"
+                      aria-selected={idx === whyIdx}
+                      aria-label={`Show ${item.title}`}
+                      onClick={() => selectWhy(idx)}
+                    >
+                      <span aria-hidden="true" />
                     </button>
                   ))}
                 </div>
               </div>
               <div className="acc reveal-right">
-                <details open>
-                  <summary>Own factory, direct pricing</summary>
-                  <div className="in">
-                    Every PHIABLE product is made at our 20,000+ sq ft production unit in Bawana, Delhi, and shipped
-                    directly to you, with no middlemen in between.
-                  </div>
-                </details>
-                <details>
-                  <summary>OEM and custom projects</summary>
-                  <div className="in">
-                    Our in-house R&amp;D team develops custom designs, finishes and specifications for hospitals,
-                    tenders and OEM partners.
-                  </div>
-                </details>
-                <details>
-                  <summary>Turnkey hospital furnishing</summary>
-                  <div className="in">
-                    From ICU and wards to operation theatres, emergency and waiting areas, we can furnish an entire
-                    facility from a single range of more than 25 product categories.
-                  </div>
-                </details>
-                <details>
-                  <summary>Listed on GeM</summary>
-                  <div className="in">
-                    A wide selection of PHIABLE beds, tables, trolleys and OT lights is available to government buyers
-                    through the Government e-Marketplace.
-                  </div>
-                </details>
-                <details>
-                  <summary>Export ready</summary>
-                  <div className="in">
-                    Beyond our pan-India sales network, PHIABLE products are supplied through dealers and export
-                    partners in Nepal, Bhutan and South Africa.
-                  </div>
-                </details>
+                {WHY_ITEMS.map((item, idx) => {
+                  const isOpen = idx === whyIdx;
+                  return (
+                    <div
+                      key={item.id}
+                      className={`acc-item${isOpen ? " open" : ""}`}
+                    >
+                      <button
+                        ref={(el) => {
+                          accBtnRefs.current[idx] = el;
+                        }}
+                        type="button"
+                        id={`acc-btn-${item.id}`}
+                        className="acc-btn"
+                        aria-expanded={isOpen}
+                        aria-controls={`acc-panel-${item.id}`}
+                        onClick={() => selectWhy(idx)}
+                        onKeyDown={(e) => handleAccKeyDown(e, idx)}
+                      >
+                        <span>{item.title}</span>
+                        <span className="acc-chev" aria-hidden="true" />
+                      </button>
+                      <div
+                        id={`acc-panel-${item.id}`}
+                        className="acc-panel"
+                        role="region"
+                        aria-labelledby={`acc-btn-${item.id}`}
+                      >
+                        <div className="acc-panel-inner">
+                          <div className="acc-in">{item.body}</div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           </div>
@@ -703,7 +801,7 @@ export default function HomePage() {
         </section>
 
         {/* WHO WE SERVE */}
-        <section id="about" style={{ background: "var(--g1)" }}>
+        <section id="about" style={{ background: "#fff" }}>
           <div className="wrap">
             <div className="sec-h reveal-up">
               <h2>
@@ -780,11 +878,25 @@ export default function HomePage() {
               <div className="addr reveal-left">
                 <div className="blk">
                   <small>Sales office</small>
-                  <div className="v">C-10, Sector-15, Rohini, Delhi-110089</div>
+                  <a
+                    className="v"
+                    href="https://maps.google.com/?q=C-10+Sector-15+Rohini+Delhi+110089"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    C-10, Sector-15, Rohini, Delhi-110089
+                  </a>
                 </div>
                 <div className="blk">
                   <small>Factory</small>
-                  <div className="v">154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039</div>
+                  <a
+                    className="v"
+                    href="https://maps.google.com/?q=154/592+Firni+Road+Pooth+Khurd+Industrial+Area+Bawana+Delhi+110039"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039
+                  </a>
                 </div>
                 <div className="blk">
                   <small>Domestic division</small>
@@ -809,19 +921,19 @@ export default function HomePage() {
                 <div className="t">Request a quote</div>
                 <label>
                   Name
-                  <input name="name" required />
+                  <input name="name" type="text" autoComplete="name" required />
                 </label>
                 <label>
                   Hospital / organisation
-                  <input name="org" />
+                  <input name="org" type="text" autoComplete="organization" />
                 </label>
                 <label>
                   Phone
-                  <input name="phone" type="tel" required />
+                  <input name="phone" type="tel" inputMode="tel" autoComplete="tel" required />
                 </label>
                 <label>
                   Email
-                  <input name="email" type="email" />
+                  <input name="email" type="email" inputMode="email" autoComplete="email" />
                 </label>
                 <label>
                   Enquiry type

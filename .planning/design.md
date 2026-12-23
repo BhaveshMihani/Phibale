@@ -55,3 +55,18 @@ Keep sections modular in `tools/render_index.py` so they can be reordered cleanl
 - **Image Panel (`.bandcard .ph`):** Fills the left cell edge-to-edge (`padding: 0; overflow: hidden;`), clipped with `clip-path: ellipse(96% 124% at 0% 50%)` so the arc becomes the photo's own edge. `img` uses `width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%;`.
 - **Colour Blending Overlay (`.bandcard .ph::after`):** Subtle gradient from light `--blue` tint (`rgba(0, 97, 175, .08–.10)`) into `--teal-bg` at the arc edge so cool photos melt cleanly into mint/white cards without affecting faces.
 - **Mobile (`<=680px`):** Stacks vertically (`grid-template-columns: 1fr`), top image `height: 220px` with bottom arc `clip-path: ellipse(118% 100% at 50% 0%)` and vertical fade into `--teal-bg`.
+
+
+## 8. "Why Phiable" Linked Gallery + Accordion (`#highlights`)
+- **Layout:** Desktop stays two-column (`.hl`); mobile stacks heading → image carousel → accordion (`40px` section padding, `12px` between accordion items).
+- **Gallery (`.gal-track` / `.gal-slide`):** `4:3` aspect ratio, `8px` radius, `scroll-snap-type: x mandatory`, 5 slides (one per accordion item). Lifestyle/factory photos use `object-fit: cover` (no padding); product-style fallbacks use `object-fit: contain`.
+- **Dots (`.gal-dots` / `.gal-dot`):** Replace tiny thumbnails with 5 dots (`44×44px` hit area, active pill `24px` wide in `--blue`).
+- **Accordion (`.acc-item` / `.acc-btn`):** First item open by default; single-open; smooth `grid-template-rows` `250ms` transition; real `<button>` with `aria-expanded` / `aria-controls` and `ArrowUp` / `ArrowDown` / `Home` / `End` keyboard navigation; `min-height: 56px`, Roboto `500`, `16px` `#1a1a1a` label, rotating `--blue` chevron, body `15px` `line-height: 1.6` `#555`, active `3px` `--blue` left border and `rgba(0,97,175,0.04)` tint. No teal/green fills.
+- **Sync:** Clicking an accordion item or dot scrolls `.gal-track` to the matching slide; swiping `.gal-track` opens the matching accordion item.
+
+## 9. Mobile Floating Buttons & Chat Widget Rules (`<= 768px`)
+- **Sticky Bottom Action Bar (`.mob-bar`):** Visible after scrolling past `#top` hero (`Call`, `WhatsApp`, `Get quote`, `56px` + `env(safe-area-inset-bottom)`).
+- **Round WhatsApp Button (`.wa-float`):** Hidden on mobile (`<= 768px`) because WhatsApp is in `.mob-bar`. Visible on desktop.
+- **Chat Widget (`ChatWidget.jsx` — first-party React component):** Visible on **all** screen sizes. On mobile, the `52×52px` round `.chat-fab` sits at `bottom: calc(56px + env(safe-area-inset-bottom, 0px) + 16px); right: 16px;`.
+- **On-screen Keyboard:** When any form field (`input`, `textarea`, `select`) outside `.chat-panel` is focused, both `.mob-bar` and `.chat-widget` hide automatically.
+- **Mobile Chat Panel:** Opens full-screen (`100dvh`, `border-radius: 0`, clear close button, `Esc` support, body scroll lock).

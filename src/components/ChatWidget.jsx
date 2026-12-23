@@ -85,6 +85,7 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState([INITIAL_MSG]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [kbdOpen, setKbdOpen] = useState(false);
   const listRef = useRef(null);
   const inputRef = useRef(null);
 
@@ -96,7 +97,38 @@ export default function ChatWidget() {
 
   useEffect(() => {
     if (open) setTimeout(() => inputRef.current?.focus(), 60);
+    if (!open) return;
+    const isMobile = window.matchMedia("(max-width: 768px)").matches;
+    const prevOverflow = document.body.style.overflow;
+    if (isMobile) document.body.style.overflow = "hidden";
+    const onKey = (e) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      if (isMobile) document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKey);
+    };
   }, [open]);
+
+  useEffect(() => {
+    const isFormEl = (el) =>
+      el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) && !el.closest(".chat-panel");
+    const onFocusIn = (e) => {
+      if (isFormEl(e.target)) setKbdOpen(true);
+    };
+    const onFocusOut = () => {
+      window.setTimeout(() => {
+        if (!isFormEl(document.activeElement)) setKbdOpen(false);
+      }, 120);
+    };
+    document.addEventListener("focusin", onFocusIn);
+    document.addEventListener("focusout", onFocusOut);
+    return () => {
+      document.removeEventListener("focusin", onFocusIn);
+      document.removeEventListener("focusout", onFocusOut);
+    };
+  }, []);
 
   if (pathname.startsWith("/adminproductaddpage")) return null;
 
@@ -155,7 +187,7 @@ export default function ChatWidget() {
   const waHref = buildWhatsAppUrl("Hello PHIABLE team, I have a question about your hospital furniture catalogue.");
 
   return (
-    <div className="chat-widget">
+    <div className={`chat-widget${kbdOpen && !open ? " kbd-hidden" : ""}`}>
       {open && (
         <div className="chat-panel" role="dialog" aria-label="PHIABLE Catalogue Assistant">
           <div className="chat-head">

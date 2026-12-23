@@ -23,3 +23,13 @@ Items listed here require confirmation from the client before finalizing or publ
 - **Contact Details (PDF Page 36 vs. Old HTML):** Matched 100% (`C-10, Sector-15, Rohini, Delhi-110089`; Factory `154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039`; Domestic `+91 88517 42371`; Export `+91 89208 99328`; Factory `+91 78384 22926`; Email `contact@premierhealthcare.co.in`).
 - **WhatsApp Number:** None was present in the old HTML; currently set to `918851742371` (Domestic Division) in `data/products.json` — please confirm if this is the exact WhatsApp number to use.
 - **FAQ Facts:** Any warranty period, standard delivery lead time, or minimum order quantity (MOQ) details not printed in the PDF should be confirmed by the client before adding specific numbers to the FAQ in Phase 4.
+
+
+## 5. "Why Phiable" Section Images (`#highlights`) — Resolved
+Replaced all 5 placeholders with cohesive custom-generated `4:3` (`1200×900`) WebP editorial images stored in `public/assets/optimized/brand/` (`object-fit: cover`, no text, no watermarks):
+- `why-1-factory.webp` (130 KB) — Own factory, direct pricing
+- `why-2-oem.webp` (78 KB) — OEM and custom projects
+- `why-3-turnkey.webp` (61 KB) — Turnkey hospital furnishing
+- `why-4-gem.webp` (49 KB) — Listed on GeM
+- `why-5-export.webp` (104 KB) — Export ready
+*(If the client prefers real photos of the Bawana factory floor later, these can be swapped 1-for-1 using the same filenames.)*

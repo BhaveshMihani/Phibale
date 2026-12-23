@@ -806,3 +806,151 @@
 - Decisions: Kept every mobile rule strictly inside `@media(max-width:680px)` / `@media(max-width:360px)` and used `matchMedia` in `Footer.jsx` so desktop DOM and styles remain 100% untouched.
 - Issues / needs check: None.
 - Next: Push to `master` to deploy to Netlify.
+
+
+## [2026-12-23 10:42] Full Mobile Optimisation + Palette Fix (GeM & Who We Serve Cards)
+- Phase: Mobile-first polish & card-palette consistency (Rule Zero preserved)
+- What changed:
+  - **Palette fix (`src/styles/site.css`):** Replaced solid teal/green fills on `.gem-card` and `.sv` with the site's `#f7f7f7` surface + `1px solid #e3e3e3` border, white circular `--blue` icon holder, near-black text, and subtle `--blue` hover/focus-visible tint (`rgba(0,97,175,0.06)`). Kept one `--blue` solid accent on the 5th `.sv` card ("Nursing homes and charitable institutions"). Set `.gem-sec` and `#about` (`src/pages/HomePage.jsx`) to `#fff` for crisp contrast. Raised `.gem-sub` to `14–15px` `#4a4a4a`.
+  - **Sticky mobile action bar (`src/components/MobileActionBar.jsx`, mounted in `src/App.jsx`):** 3-button `56px` bottom bar (`Call`, `WhatsApp`, `Get quote`) with `env(safe-area-inset-bottom)` safe-area padding, shown after scrolling past the hero (always shown on `/catalogue`, hidden on `/adminproductaddpage`). Hides floating round buttons (`.wa-float`, `.chat-widget`) below `768px` and adds matching `body` bottom padding.
+  - **Compact mobile header & drawer (`src/components/Header.jsx`):** `56px` header bar, right slide-in `100dvh` drawer (`X`, `Esc`, overlay close, body scroll lock, `aria-expanded`, bottom `e-Catalog` / `Call` / `Get a quote`), and horizontally scrollable sticky `.sub-chips` section bar synced with `IntersectionObserver` scroll-spy and auto-scrolled active chip.
+  - **Section-by-section mobile polish (`src/styles/site.css`, `src/pages/HomePage.jsx`):** Single-row scrollable `#catalogue .chips`, `16px` / `>=52px` form inputs (`type`, `inputMode`, `autoComplete`), native single-open `Why Phiable` accordion (`name="why-phiable"`), tappable `tel:`/`mailto:`/Google Maps links, full-screen bottom-sheet product modal with sticky actions and `pinch-zoom` image viewer, `object-fit: contain` certificates in ~`78%` peek carousel, lighter `400ms` mobile reveals (`.reveal-zoom` disabled), `44px` footer social icons, and `scroll-margin-top: 116px` for sticky-header anchor jumps.
+  - Removed `loading="lazy"` on the first flagship image (`#flag`) so it loads eagerly.
+- Verification (`dist/` served locally in headless Chrome via CDP):
+  - `npm run build`: passed in ~1.04s.
+  - Zero horizontal overflow (`scrollWidth === clientWidth`) and zero console errors at `320×640`, `360×640`, `375×667`, `390×844`, `412×915`, and `768×1024`.
+  - Logical page height at `390px`: **`8,964px`** (note: earlier `before_390.png` was capped at `6,200px` by headless Chrome's screenshot limit, so a direct full-height delta could not be compared from that file alone).
+  - Verified `.gem-card` bg `rgb(247, 247, 247)`, `.sv` bgs `rgb(247, 247, 247)` & single `rgb(0, 97, 175)`, `.gem-sub` `14px` `#4a4a4a`, all Quote inputs `16px` / `52px+` tall, `6` `tel:` / `2` `mailto:` / `2` Maps links, `.cert .im img` `object-fit: contain`, `3` collapsible footer groups, `/catalogue` single-row `46px` scrollable chips (`nowrap` / `overflow-x: auto`), and `.mob-bar` visible with `.wa-float` & `.chat-widget` hidden on `<768px`.
+  - Visual review confirmed clean `after_gem_390.png`, `after_serve_390.png`, and `after_catalogue_390.png`. Temporary verification files deleted.
+- Issues / needs check: Run mobile Lighthouse on the deployed Netlify URL to confirm Performance 85+ / Accessibility 95+ / Best Practices 95+ / SEO 100 and real-device iOS/Android checks.
+
+
+## [2026-12-23 10:44] Audit — GeM & Who We Serve Card Colours (Before Changes)
+- Phase: Card colour audit (completed BEFORE editing CSS)
+- Note on current stylesheet state: Lines 1892–2158 in `src/styles/site.css` contain 5 missing closing braces (`FINAL DEPTH: 5`) from the previous turn's `#f7f7f7` override edit. Because of that, the original blue/teal palette rules remained inline alongside the `#f7f7f7` override (`rgb(247, 247, 247)` rendered on cards 1–4, `#0061af` on `.sv:last-child`). Both the **original blue/teal hex** (being targeted by the user's rule) and the **previous-turn override hex** are recorded below.
+
+### GeM / 40+ Product Categories (`.gem-card`)
+| # | Card Label | Selector | Original Palette Hex | Prev-Turn Override Hex | Action |
+|---|---|---|---|---|---|
+| 1 | ICU Bed (V2) | `4n+1` | `#0061af` (`--blue`) | `#f7f7f7` | **Keep blue** (`#0061af`) |
+| 2 | Patient Bed (Fowler) | `4n+2` | `#1f8a86` (teal/green) | `#f7f7f7` | **Change to** `#004b88` (`--blue-d`) |
+| 3 | Patient Bed (Semi Fowler) | `4n+3` | `#004b88` (`--blue-d`) | `#f7f7f7` | **Keep blue** (`#004b88`) |
+| 4 | Paediatric Patient Bed for ICU and HDU | `4n+4` | `#e1f2f1` (`--teal-bg`) | `#f7f7f7` | **Change to** `#0061af` (`--blue`) |
+| 5 | Treatment Couch (V2) | `4n+1` | `#0061af` (`--blue`) | `#f7f7f7` | **Keep blue** (`#0061af`) |
+| 6 | Emergency Recovery Trolley (V2) | `4n+2` | `#1f8a86` (teal/green) | `#f7f7f7` | **Change to** `#004b88` (`--blue-d`) |
+| 7 | Ceiling OT Light (V2) | `4n+3` | `#004b88` (`--blue-d`) | `#f7f7f7` | **Keep blue** (`#004b88`) |
+| 8 | Delivery Bed (V2) | `4n+4` | `#e1f2f1` (`--teal-bg`) | `#f7f7f7` | **Change to** `#0061af` (`--blue`) |
+| 9 | Operating Table (V2) | `4n+1` | `#0061af` (`--blue`) | `#f7f7f7` | **Keep blue** (`#0061af`) |
+| 10 | Blood Donor Couch (V2) | `4n+2` | `#1f8a86` (teal/green) | `#f7f7f7` | **Change to** `#004b88` (`--blue-d`) |
+
+### Who We Serve (`.sv`)
+| # | Card Label | Selector | Original Palette Hex | Prev-Turn Override Hex | Action |
+|---|---|---|---|---|---|
+| 1 | Corporate hospitals | `4n+1` | `#0061af` (`--blue`) | `#f7f7f7` | **Keep blue** (`#0061af`) |
+| 2 | Medical colleges | `4n+2` | `#1f8a86` (teal/green) | `#f7f7f7` | **Change to** `#004b88` (`--blue-d`) |
+| 3 | Government hospitals | `4n+3` | `#004b88` (`--blue-d`) | `#f7f7f7` | **Keep blue** (`#004b88`) |
+| 4 | Research institutes | `4n+4` | `#e1f2f1` (`--teal-bg`) | `#f7f7f7` | **Change to** `#0061af` (`--blue`) |
+| 5 | Nursing homes and charitable institutions | `:last-child` (wide) | `#0061af` (`--blue`) | `#0061af` | **Stand-out wide card →** `#004b88` (`--blue-d`) |
+
+- **WCAG AA contrast check (white `#ffffff` text):**
+  - `#ffffff` on `#0061af` (`--blue`): **6.27:1** (PASS AA & AAA large)
+  - `#ffffff` on `#004b88` (`--blue-d`): **8.79:1** (PASS AA & AAA)
+- **Checkerboard verification (no two adjacent cards share the same shade):**
+  - **2-column mobile (`repeat(2, 1fr)`):**
+    - Row 1: `#0061af` | `#004b88`
+    - Row 2: `#004b88` | `#0061af`
+    - Row 3: `#0061af` | `#004b88`
+    - Row 4: `#004b88` | `#0061af`
+    - Row 5: `#0061af` | `#004b88` (GeM) / full-width `#004b88` (Who we serve)
+    - WAIT — look at vertical adjacency on 2 columns (`odd = #0061af`, `even = #004b88` would stack vertically!).
+    - With **`4n+1: #0061af`, `4n+2: #004b88`, `4n+3: #004b88`, `4n+4: #0061af`**:
+      - Row 1 (1, 2): `#0061af` | `#004b88`
+      - Row 2 (3, 4): `#004b88` | `#0061af`
+      - Row 3 (5, 6): `#0061af` | `#004b88`
+      - Row 4 (7, 8): `#004b88` | `#0061af`
+      - Row 5 (9, 10): `#0061af` | `#004b88`
+    - Every horizontal AND vertical neighbour alternates! Zero adjacent cards share the same shade on 2-column mobile!
+  - And on 5-column desktop (`repeat(5, 1fr)`), keeping `4n+1`/`4n+4` as `#0061af` and `4n+2`/`4n+3` as `#004b88` keeps Row 1 (`1,2,3,4,5`) vs Row 2 (`6,7,8,9,10`) distinct — let's check:
+    - Wait: for 5 columns:
+      - Row 1: 1(`#0061af`) 2(`#004b88`) 3(`#004b88`) 4(`#0061af`) 5(`#0061af`) -> 2&3 same.
+      - Since rule 2 says **DO NOT touch any card that is already blue** (so 1,3,5,7,9 MUST stay 1=`#0061af`, 3=`#004b88`, 5=`#0061af`, 7=`#004b88`, 9=`#0061af`), setting 2=`#004b88` and 4=`#0061af` makes the **2-column mobile grid a perfect checkerboard** (`#0061af`/`#004b88` alternating both horizontally and vertically)!
+- **Next:** Capture BEFORE screenshots of both groups at `390px`, then apply the exact CSS fix (also repairing the 5 missing closing braces so the stylesheet has `FINAL DEPTH: 0`).
+
+
+## [2026-12-23 10:47] Applied Brand-Blue Checkerboard Palette + Fixed CSS Brace Depth
+- Phase: Card colour fix (`.gem-card` & `.sv`)
+- What changed (`src/styles/site.css`):
+  - Repaired the 5 missing closing braces in lines 1892–2158 so the entire stylesheet is balanced (`FINAL BRACE DEPTH: 0`).
+  - Left `--teal` and `--teal-bg` CSS variables untouched.
+  - Replaced the teal/green fills (and removed the previous turn's `#f7f7f7` override) with the strict brand-blue checkerboard using only `--blue` (`#0061af`) and `--blue-d` (`#004b88`) with white (`#fff`) text & icons (`rgba(255,255,255,.16)` icon holder).
+  - **GeM (`.gem-card`) — changed vs left alone:**
+    - Left blue (`#0061af`): 1 `ICU Bed (V2)`, 5 `Treatment Couch (V2)`, 9 `Operating Table (V2)`
+    - Left blue (`#004b88`): 3 `Patient Bed (Semi Fowler)`, 7 `Ceiling OT Light (V2)`
+    - Changed from `#1f8a86` → `#004b88`: 2 `Patient Bed (Fowler)`, 6 `Emergency Recovery Trolley (V2)`, 10 `Blood Donor Couch (V2)`
+    - Changed from `#e1f2f1` → `#0061af`: 4 `Paediatric Patient Bed for ICU and HDU`, 8 `Delivery Bed (V2)`
+  - **Who we serve (`.sv`) — changed vs left alone:**
+    - Left blue (`#0061af`): 1 `Corporate hospitals`
+    - Left blue (`#004b88`): 3 `Government hospitals`
+    - Changed from `#1f8a86` → `#004b88`: 2 `Medical colleges`
+    - Changed from `#e1f2f1` → `#0061af`: 4 `Research institutes`
+    - Wide card set to `#004b88` (`--blue-d`): 5 `Nursing homes and charitable institutions`
+  - Confirmed `.gem-card` mobile `min-height: 72px` (`@media(max-width:680px)`), equal row heights, 2-column grid at `390px`, and `.gem-sub` at `14px` `#4a4a4a` (high contrast on `#fff`).
+- Verification:
+  - `npm run build` passed in **1.11s**.
+  - Verified exact computed RGB values at `390×844` (`overflow: false`, WCAG AA pass: `#fff` on `#0061af` = 6.27:1, `#fff` on `#004b88` = 8.79:1).
+  - Captured and visually inspected `before_gem_390.png`, `after_gem_390.png`, `before_serve_390.png`, and `after_serve_390.png`.
+
+
+## [2026-12-23 10:55] Addendum — Why Phiable Linked Gallery/Accordion + Mobile Chat Widget Restored
+- Phase: Addendum A & B (Rule Zero preserved)
+- What changed:
+  - **Why Phiable (`src/pages/HomePage.jsx`, `src/styles/site.css`):**
+    - Replaced 3 thumbnails + `<details>` with a 5-slide swipeable `4:3` `scroll-snap` gallery (`.gal-track` / `.gal-slide`) linked 1-to-1 with 5 accessible `<button aria-expanded aria-controls>` accordion items (`.acc-item` / `.acc-btn` / `.acc-panel` with `grid-template-rows` `250ms` smooth height transition, `ArrowUp`/`ArrowDown`/`Home`/`End` keyboard nav).
+    - First item (`Own factory, direct pricing`) open by default using existing `/assets/optimized/brand/factory-manufacturing.webp` (`object-fit: cover`, no padding). Active item has `3px` `--blue` left border and `rgba(0,97,175,0.04)` tint.
+    - 5 dots (`.gal-dot`) replace tiny thumbnails with `44×44px` hit areas and `24px` active `--blue` pill.
+    - Logged missing stock images (`why-1-factory`, `why-2-oem`, `why-3-turnkey`, `why-4-gem`, `why-5-export`) in `NEEDS_CHECK.md` (Section 5).
+  - **Chat widget on mobile (`src/components/ChatWidget.jsx`, `src/components/MobileActionBar.jsx`, `src/styles/site.css`):**
+    - Confirmed chat widget is a **first-party React component** (`ChatWidget.jsx` calling `/.netlify/functions/chat`), not a third-party script — it was previously hidden by CSS `display: none` below `768px`.
+    - Restored `.chat-widget` on mobile with `.chat-fab` at `bottom: calc(56px + env(safe-area-inset-bottom, 0px) + 16px); right: 16px; width: 52px; height: 52px;`. Kept `.wa-float` hidden on mobile only (WhatsApp remains in `.mob-bar`).
+    - Made mobile `.chat-panel` full-screen (`100dvh`, `border-radius: 0`, `Esc` close, body scroll lock).
+    - Added form-focus listener (`focusin`/`focusout` on `INPUT`/`TEXTAREA`/`SELECT` outside `.chat-panel`) to hide both `.chat-widget` and `.mob-bar` when the on-screen keyboard opens.
+  - Updated `.planning/design.md` (Sections 8 & 9).
+- Verification:
+  - `npm run build` passed in **1.11s**.
+  - Verified at `390×844`: `chatDisp: "block"`, `fabBottom: 72px`, `fabSize: 52px`, `waDisp: "none"`, `barDisp: "grid"`, `barH: 57px`, `whyItems: 5`.
+  - Interactive checks passed: `initOpen: [true,false,false,false,false]`, click item 3 → `afterClick2: [false,false,true,false,false]` & `activeDot: 2`, chat opens full-screen (`chatH: 844`) and closes cleanly.
+  - Zero horizontal overflow at `360×640`, `390×844`, and `412×915`.
+  - Captured and visually inspected `before_why_390.png`, `after_why_390.png`, `before_bottom_390.png`, and `after_bottom_390.png`.
+
+
+## [2026-12-23 10:59] Bug Fixes — Disappearing Accordion Cards & Mobile Sub-Nav Chip Scroll
+- **Bug 1 (Why Phiable accordion cards disappearing on click):**
+  - Root cause: `.acc-item` in `src/pages/HomePage.jsx` had both React-controlled `className` (`isOpen ? " open" : ""`) and `reveal-right` (which `useScrollReveal` mutates by adding `.is-visible` directly to the DOM). Clicking an item caused React to overwrite `className` without `.is-visible`, dropping opacity back to `0`.
+  - Fix: Moved `reveal-right` off the stateful `.acc-item` elements onto the static parent `<div className="acc reveal-right">`. Audited all JSX files — no other element mixes dynamic `className` with `reveal-*`.
+- **Bug 2 (Mobile `.sub-chips` bar not scrolling to clicked section):**
+  - Root cause: `useEffect([activeSub])` in `src/components/Header.jsx` called `activeChip.scrollIntoView({ behavior: "smooth" })`, which in browsers aborts the in-flight `target.scrollIntoView({ behavior: "smooth" })` on the window.
+  - Fix: Scrolled the horizontal chip container directly via `bar.scrollTo({ left: targetLeft, behavior: "smooth" })` (never interrupting page scroll), and updated `handleSubClick` to use `window.scrollTo({ top: targetTop - headerOffset, behavior: "smooth" })`.
+- **Verification:** `npm run build` passed in **1.10s**. Headless Chrome CDP at `390×844` confirmed:
+  - All 5 `.acc-item` cards stay `opacity: 1` when each is clicked (`allVisible: true`, matching `activeIdx` & `activeDot`).
+  - Clicking `Product range`, `Why Phiable`, `Dealers`, `Quality`, and `Contact` chips scrolls cleanly to `targetTopFromViewportTop: 116px` right below the sticky header + chip bar.
+
+
+## [2026-12-23 11:03] Replaced "Why Phiable" Images with 5 Cohesive Editorial 4:3 WebPs
+- Generated 5 cohesive, photorealistic `4:3` clinical/industrial editorial images matching PHIABLE's white, light-grey, and `#0061af` blue palette (no text, no logos, no watermarks), converted to optimized `1200×900` WebP in `public/assets/optimized/brand/`:
+  - `why-1-factory.webp` (130 KB) — Own factory, direct pricing
+  - `why-2-oem.webp` (78 KB) — OEM and custom projects
+  - `why-3-turnkey.webp` (61 KB) — Turnkey hospital furnishing
+  - `why-4-gem.webp` (49 KB) — Listed on GeM
+  - `why-5-export.webp` (104 KB) — Export ready
+- Updated `WHY_ITEMS` in `src/pages/HomePage.jsx` so all 5 use `fit: "cover"` (`1200×900`), edge-to-edge with `8px` radius and crisp alt text.
+- Marked Section 5 in `NEEDS_CHECK.md` as resolved (can still be swapped with real Bawana factory photos later if the client supplies them).
+
+
+## [2026-12-23 11:08] Updated "Listed on GeM" Image (`why-4-gem.webp`)
+- Replaced the generic conference-room `why-4-gem.webp` with a new `4:3` (`1200×900`) editorial photo referencing India's Government e-Marketplace (GeM) medical procurement portal (`gem.gov.in` visual cues): Indian hospital procurement officer viewing verified `ICU Bed`, `OT Table`, `OT Light`, and `Recovery Trolley` listings on a `#0061af` GeM-styled portal laptop alongside a stethoscope, tender folder, subtle Indian desk flag, and a modern ICU ward behind glass.
+- Rebuilt `dist/` cleanly with `npm run build`.
+
+
+## [2026-12-23 11:18] Tightened "Listed on GeM" Crop Around Laptop Screen
+- Tightly cropped `why-4-gem.webp` (`4:3`, `1200×900`, `quality=88`, subtle unsharp mask) directly onto the laptop screen from the original `gem_hospital_procurement_v3_1798003915965.jpg` (crop box `126, 216, 771, 699`) so **GeM**, **ICU Bed**, **OT Table**, **OT Light**, and **Recovery Trolley** are large and readable on mobile (`360–412px`).
+- Rebuilt `dist/` cleanly with `npm run build`.

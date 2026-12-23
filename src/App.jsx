@@ -6,6 +6,7 @@ import CataloguePage from "./pages/CataloguePage.jsx";
 import AdminPage from "./pages/AdminPage.jsx";
 import WhatsAppFloat from "./components/WhatsAppFloat.jsx";
 import ChatWidget from "./components/ChatWidget.jsx";
+import MobileActionBar from "./components/MobileActionBar.jsx";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
       </Routes>
       <ChatWidget />
       <WhatsAppFloat />
+      <MobileActionBar />
     </CatalogueProvider>
   );
 }
