@@ -1868,13 +1868,15 @@ section {
 .dealer-perks {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 24px;
+  gap: 16px 28px;
+  margin: 22px 0 28px;
   width: 100%;
 }
 
 .dealer-perk {
   display: flex;
   align-items: center;
+  gap: 12px;
   background: transparent;
   border: 0;
   padding: 2px 0;

@@ -1039,3 +1039,8 @@
   - Added `76px` right clearance on desktop `.fmid`/`.fbot` so floating chat/WhatsApp buttons don't crowd footer links/icons.
   - Updated mobile collapsible footer accordions (`.f-group-btn`, `.f-group-chev`, dividers) to crisp white on `--blue-d`.
 - Verification: `npm run build` passed in **1.24s** with zero warnings.
+
+
+## [2026-12-23 13:37] Updated Social Media Links in Footer
+- Added the real external URLs (opening in new tabs with `target="_blank" rel="noopener noreferrer"`) for Facebook, X, YouTube, LinkedIn, and Instagram in `src/components/Footer.jsx` (the only place social icons appear on the site).
+- Rebuilt `dist/` cleanly with `npm run build`.

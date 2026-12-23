@@ -84,27 +84,57 @@ export default function Footer() {
             <a href="mailto:contact@premierhealthcare.co.in">contact@premierhealthcare.co.in</a>
           </div>
           <div className="soc">
-            <a className="circ" href="/#contact" aria-label="Facebook">
+            <a
+              className="circ"
+              href="https://www.facebook.com/premier.healthcare.2025?rdid=wvtjKhAWLu6SQgGL&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F15cUYXbmov%2F#"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M14 8V6c0-.9.6-1 1-1h2V1h-3c-3 0-4 2.2-4 4.4V8H8v4h2v11h4V12h3l.5-4z" />
               </svg>
             </a>
-            <a className="circ" href="/#contact" aria-label="X">
+            <a
+              className="circ"
+              href="https://x.com/premier_phiable"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M18 2h3.3l-7.2 8.2L22.5 22h-6.6l-5.2-6.8L4.8 22H1.5l7.7-8.8L1.2 2h6.8l4.7 6.2zm-1.2 18h1.8L7.3 3.9H5.4z" />
               </svg>
             </a>
-            <a className="circ" href="/#contact" aria-label="YouTube">
+            <a
+              className="circ"
+              href="https://www.youtube.com/@phiable1"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-4.8.5-4.8s0-3.2-.5-4.8zM9.8 15.1V8.9l5.8 3.1z" />
               </svg>
             </a>
-            <a className="circ" href="/#contact" aria-label="LinkedIn">
+            <a
+              className="circ"
+              href="https://www.linkedin.com/company/premier-healthcare-industries/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z" />
               </svg>
             </a>
-            <a className="circ" href="/#contact" aria-label="Instagram">
+            <a
+              className="circ"
+              href="https://www.instagram.com/phia.ble/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm5.5-9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM17 1H7a6 6 0 0 0-6 6v10a6 6 0 0 0 6 6h10a6 6 0 0 0 6-6V7a6 6 0 0 0-6-6zm4 16a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z" />
               </svg>
