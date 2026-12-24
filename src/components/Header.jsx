@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { id: "highlights", label: "Why Phiable", href: "#highlights" },
   { id: "dealer", label: "Dealers", href: "#dealer" },
   { id: "quality", label: "Quality", href: "#quality" },
+  { id: "events", label: "Events", href: "#events" },
   { id: "about", label: "About us", href: "#about" },
   { id: "contact", label: "Contact", href: "#contact" },
 ];
@@ -20,6 +21,7 @@ const SUBNAV_ITEMS = [
   { id: "highlights", label: "Why Phiable" },
   { id: "dealer", label: "Dealers" },
   { id: "quality", label: "Quality" },
+  { id: "events", label: "Events" },
   { id: "about", label: "Who we serve" },
   { id: "contact", label: "Contact" },
 ];
@@ -80,6 +82,7 @@ export default function Header() {
       { el: document.getElementById("highlights"), nav: "highlights", sub: "highlights" },
       { el: document.getElementById("dealer"), nav: "dealer", sub: "dealer" },
       { el: document.getElementById("quality"), nav: "quality", sub: "quality" },
+      { el: document.getElementById("events"), nav: "events", sub: "events" },
       { el: document.getElementById("about"), nav: "about", sub: "about" },
       { el: document.getElementById("contact"), nav: "contact", sub: "contact" },
     ].filter((item) => item.el);
@@ -167,25 +170,32 @@ export default function Header() {
     <>
       <header>
         <div className="hd">
-          <a
-            href="/#home"
-            className="logo"
-            onClick={(e) => {
-              e.preventDefault();
-              if (isHome) {
-                document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
-              } else {
-                navigate("/");
-              }
-            }}
-          >
-            <img
-              src="/assets/optimized/brand/phiable-logo.webp"
-              alt="PHIABLE – Premier Healthcare Industries logo"
-              width="654"
-              height="222"
-            />
-          </a>
+          <div className="brand-lockup">
+            <a
+              href="/#home"
+              className="logo"
+              onClick={(e) => {
+                e.preventDefault();
+                if (isHome) {
+                  document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
+                } else {
+                  navigate("/");
+                }
+              }}
+            >
+              <img
+                src="/assets/optimized/brand/phiable-logo.webp"
+                alt="PHIABLE – Premier Healthcare Industries logo"
+                width="654"
+                height="222"
+              />
+            </a>
+            <span className="brand-lockup-div" aria-hidden="true" />
+            <span className="brand-lockup-txt">
+              <span className="brand-lockup-kicker">A Brand Of</span>
+              <span className="brand-lockup-name">Premier Healthcare Industries</span>
+            </span>
+          </div>
           <ul className="nav" id="nav">
             {NAV_ITEMS.map((item) =>
               item.id === "flagship" ? (

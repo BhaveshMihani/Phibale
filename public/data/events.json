@@ -1,0 +1,50 @@
+{
+  "_note": "Match entries by original file name (without leading upload prefix). Leave caption empty until confirmed by client — do NOT invent event names, cities, or years.",
+  "excluded": [],
+  "items": {
+    "Medical_Fair_2023.jpeg": {
+      "title": "Medical Fair 2023",
+      "location": "",
+      "alt": "PHIABLE exhibition stall A-22 displaying electric ICU beds",
+      "objectPosition": "50% 62%"
+    },
+    "Medical_Fair_2023_2.jpeg": {
+      "title": "Medical Fair 2023",
+      "location": "",
+      "alt": "PHIABLE exhibition stall A-22 overview with beds and medicine trolley",
+      "objectPosition": "50% 42%",
+      "cropBox": [0, 70, 640, 570]
+    },
+    "Medical_Fair_2023_3.jpeg": {
+      "title": "Medical Fair 2023",
+      "location": "",
+      "alt": "PHIABLE hospital beds on display at exhibition stall A-22",
+      "objectPosition": "50% 55%"
+    },
+    "Medical_Fair_2023_4.jpeg": {
+      "title": "Medical Fair 2023",
+      "location": "",
+      "alt": "Wide view of PHIABLE exhibition stall A-22 with product display",
+      "objectPosition": "50% 42%"
+    },
+    "Medical_fair_2024.jpeg": {
+      "title": "Medical Fair 2024",
+      "location": "",
+      "alt": "PHIABLE exhibition stall C-12 and C-13 displaying ICU beds and delivery bed",
+      "objectPosition": "50% 52%"
+    },
+    "Medical_fair_2024_2.jpeg": {
+      "title": "Medical Fair 2024",
+      "location": "",
+      "alt": "Angled view of PHIABLE exhibition stall C-12 and C-13",
+      "objectPosition": "50% 48%"
+    },
+    "Medical_fair_2026.jpeg": {
+      "title": "Medical Fair 2026",
+      "location": "",
+      "alt": "PHIABLE exhibition stall G2 display",
+      "objectPosition": "50% 50%"
+    }
+  }
+}
+

@@ -10,8 +10,7 @@ const CONTACT_AND_COMPANY = `
 COMPANY & CONTACT INFORMATION:
 - Brand: PHIABLE (by Premier Healthcare Industries)
 - Role: Indian manufacturer and exporter of hospital furniture, OT tables, and OT lights. GeM (Government e-Marketplace) Registered OEM serving hospitals, clinics, healthcare institutions, and government organizations.
-- Factory: 154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039, India (20,000+ sq ft production unit)
-- Sales Office: C-10, Sector-15, Rohini, Delhi-110089, India
+- Address: Pooth Khurd Industrial Area, Bawana, Delhi-110039, India (20,000+ sq ft production unit)
 - Domestic Division Phone: +91 88517 42371
 - Export Division Phone: +91 89208 99328
 - Email: contact@premierhealthcare.co.in

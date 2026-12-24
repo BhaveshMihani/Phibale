@@ -50,9 +50,17 @@ export default function Footer() {
       <div className="wrap">
         <div className="ftop">
           <div className="f-brand">
-            <h5>Premier Healthcare Industries</h5>
+            <img
+              className="f-brand-logo"
+              src="/assets/optimized/brand/phiable-logo-white.webp"
+              alt="PHIABLE – Higher Standards of Care. Every Day!"
+              width="630"
+              height="198"
+              loading="lazy"
+            />
+            <h5 className="f-brand-name">Premier Healthcare Industries</h5>
             <p>Manufacturer and exporter of hospital furniture under the brand PHIABLE.</p>
-            <p>154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039, India</p>
+            <p>Pooth Khurd Industrial Area, Bawana, Delhi-110039, India</p>
           </div>
           <FooterGroup title="Products" isMobile={isMobile}>
             <div id="fprod">

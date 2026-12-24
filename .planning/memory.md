@@ -1079,3 +1079,78 @@
 - Every uploaded product and category image now unconditionally runs `processImageFile(file, true, ...)`, baking the diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark permanently into the saved WebP pixels (visible in normal view and included whenever the image is downloaded).
 - Added a subtle note under each uploader stating the watermark is applied permanently.
 - Rebuilt `dist/` cleanly with `npm run build`.
+
+
+## [2026-12-24 19:01] Standardized Address to Single Bawana Address
+- Removed the Rohini sales office address (`C-10, Sector-15, Rohini, Delhi-110089`) and plot prefix (`154/592, Firni Road, `) across:
+  - `src/components/Footer.jsx`
+  - `src/pages/HomePage.jsx` (updated Google Maps link too)
+  - `netlify/functions/chat.js`
+  - `public/data/products.json`
+- Single address across the entire site: `Pooth Khurd Industrial Area, Bawana, Delhi-110039, India`.
+
+
+## [2026-12-24 21:20] Added "Our Events" Image Carousel & Lightbox
+- Saved all 7 uploaded originals untouched in `assets/events/` using the `Medical_Fair_<year>[_<number>].jpeg` naming pattern.
+- Built `tools/build_events.py` (case-insensitive regex ignoring optional leading numeric upload prefixes; strict numeric sort by `(year, seq)`; never upscales smaller originals; no watermarks; generates `800w` / `1600w` WebP copies in `public/assets/optimized/events/` and emits `public/data/events-manifest.json`).
+- Cropped ONLY the blurry top/bottom bars from `Medical_Fair_2023_2.jpeg` (`cropBox: [0, 70, 640, 570]` → `640×500` WebP, verified visually).
+- Excluded `Medical_fair_2026.jpeg` (G2 stall) pending client confirmation; logged missing captions + confirmation note in `NEEDS_CHECK.md` (Section 6).
+- Built `src/components/EventsSection.jsx` (16:10 `object-fit: cover` with per-image `objectPosition`, `srcset`/`sizes`, auto-advance for images only, pause/play, arrows, dots, swipe, keyboard nav, full-screen lightbox, reduced-motion support, video-ready code path without rendering videos).
+- Placed `<EventsSection />` after `#quality` (Certificates) and before `#about` (Who we serve) in `src/pages/HomePage.jsx`. NOT added to the mobile sub-nav.
+
+
+## [2026-12-24 21:24] Restyled "Our Events" as Multi-Card Horizontal Showcase Strip
+- Updated `src/components/EventsSection.jsx` and `src/styles/site.css` to match the user's reference layout strictly within Rule Zero tokens:
+  - Centered eyebrow (`OUR EVENTS` in `--blue`) + site-style light-weight heading (`Our participation. <span>In international medical fairs.</span>`).
+  - Horizontal `scroll-snap` multi-card strip (`3.5` cards on desktop `>=1024px`, `2.2` on tablet `768px`, `1.15` peek on mobile `<768px`) with crisp white circular Prev/Next arrow buttons, dots, and compact Pause/Play toggle underneath.
+  - Kept all existing rules: strict filename-sorted order (`Medical_Fair_2023` → `2024_2`, `Medical_fair_2026` excluded), `Medical_Fair_2023_2` cropped WebP, `16:10` `object-fit: cover` with per-image `objectPosition`, no watermarks, no invented captions, lightbox viewer, and video-ready architecture.
+- Rebuilt `dist/` cleanly in **1.24s**.
+
+## 2026-12-24 — Event Names & Events Navbar Link
+- Updated `public/data/events.json` with event `title` values derived from filenames: `"Medical Fair 2023"` (4 slides), `"Medical Fair 2024"` (2 slides), and `"Medical Fair 2026"` (still in `excluded` pending confirmation).
+- Re-ran `tools/build_events.py` to regenerate `public/data/events-manifest.json` (6 active slides with titles).
+- Added `{ id: "events", label: "Events", href: "#events" }` to `NAV_ITEMS` and the `IntersectionObserver` scroll-spy in `src/components/Header.jsx` (`SUBNAV_ITEMS` mobile sub-nav intentionally left unchanged).
+- Rebuilt `dist/` cleanly with `npm run build` (`80.31 kB` CSS, `290.17 kB` JS).
+
+## 2026-12-24 — Events Carousel Infinite Loop & Centered Captions
+- Updated `src/components/EventsSection.jsx` to render a seamless 3-copy infinite scroll-snap track (`[copy 0, copy 1, copy 2]`) starting on the middle copy so `Medical Fair 2023` appears immediately after the last `Medical Fair 2024` card when scrolling, clicking arrows, or auto-advancing; scroll normalization jumps silently by `±setWidth` after scroll settles. Cloned copies use `aria-hidden="true"` and `tabIndex={-1}` so dots, keyboard nav, and lightbox always map to the 6 canonical slides.
+- Updated `.ev-card-cap` in `src/styles/site.css` to `text-align: center`, `font-size: 14px` (up 0.5px from `13.5px`), `font-weight: 500`, and `color: var(--blk)`.
+
+## 2026-12-24 — Events Carousel 3s Auto-Advance Fix
+- Updated `AUTO_INTERVAL_MS` from `4500` to `3000` (3 seconds) in `src/components/EventsSection.jsx`.
+- Removed the full-section `onMouseEnter`/`hovered` pause and the `reducedMotion` guard that blocked auto-advance on systems with reduced-motion enabled (`behavior: "auto"` is still respected for reduced motion, and the Pause/Play button is always visible alongside lightbox pause).
+
+## 2026-12-24 — Events Heading Fix, Padding-Accurate Dot Sync & Medical Fair 2026 Included
+- Removed `"Medical_fair_2026.jpeg"` from `excluded` in `public/data/events.json` (and removed `awaitingConfirmation`) per user confirmation, then re-ran `tools/build_events.py` so all 7 slides are active.
+- Removed `reveal-up` from `.events-head` in `src/components/EventsSection.jsx` because async manifest loading mounted the section after the page `IntersectionObserver` ran, leaving the heading stuck at `opacity: 0`.
+- Accounted for `paddingLeft` (`scroll-padding-left: 48px` in `src/styles/site.css` and `getPadLeft(track)` in `EventsSection.jsx`) during initial jump, `scrollToVirtual`, and `handleTrackScroll` so the active dot and leftmost card align exactly.
+
+## 2026-12-24 — Events Active Dot Tracks 3rd Card From Left
+- Added `getActiveOffset()` in `src/components/EventsSection.jsx` (`2` on desktop `>=1024px`, `1` on tablet `>=768px`, `0` on mobile) so the active dot tracks the 3rd image from the left on desktop.
+- Updated initial mount, `scrollToVirtual`, `scrollToIndex`, and `handleTrackScroll` to apply the offset consistently so dot clicks place the selected image in that active slot.
+
+## 2026-12-24 — Events Center Active Tracking & Mobile Sub-Nav Link
+- Updated `getActiveOffset()` in `src/components/EventsSection.jsx` to `1` on desktop/tablet (`>=768px`, tracking the 2nd / centered card) and `0` on mobile (`<768px`, tracking the single centered card).
+- Centered the mobile event card (`flex: 0 0 84%`, `padding: 4px 8% 8px`, `scroll-padding-left: 8%`, `scroll-snap-align: center`) and added `scroll-padding-left: 24px` for tablet in `src/styles/site.css`.
+- Added `{ id: "events", label: "Events" }` to `SUBNAV_ITEMS` and updated the `#events` scroll-spy target to `sub: "events"` in `src/components/Header.jsx`.
+
+## 2026-12-24 — Removed Events Carousel Dots & Play/Pause Controls
+- Removed `.ev-foot-ctrls` (pagination dots and play/pause button) and unused `paused` state from `src/components/EventsSection.jsx`, keeping only the forward/previous arrow buttons alongside swipe/scroll and seamless 3-second infinite auto-advance.
+
+## 2026-12-24 — Parent Company Top Brand Strip Above Navbar
+- Added `.brand-topbar` above sticky `<header>` in `src/components/Header.jsx` and styled it in `src/styles/site.css` using `var(--blue-d)` (`#004b88`) to match the site's theme (Rule Zero).
+- Desktop shows **PREMIER HEALTHCARE INDUSTRIES**, clickable phone (`+91 88517 42371`), subtle divider, and the 5 verified social icons (`Facebook`, `X`, `Instagram`, `LinkedIn`, `YouTube`). Mobile (`<=767px`) shows a compact centered **PREMIER HEALTHCARE INDUSTRIES** strip without hiding/crowding the header.
+- Kept `<header>` sticky offsets unchanged so `scroll-padding-top`, `scroll-margin-top`, and the mobile sticky sub-nav continue working identically.
+
+## 2026-12-24 — Switched Parent Company Branding to Option B (Integrated Header Lockup)
+- Replaced `.brand-topbar` strip with Option B integrated lockup inside sticky `<header>` in `src/components/Header.jsx` and `src/styles/site.css`: `PHIABLE` logo + hairline vertical divider (`#d2dce6`) + stacked `A BRAND OF` / `Premier Healthcare Industries` (`var(--blue-d)`).
+- Kept responsive rules clean for compact desktop (`<=1320px`), narrow tablet (`<=1120px`), and mobile (`<=768px` stacked compact lockup; hidden below `360px`).
+
+## 2026-12-24 — Option B Header Lockup Font Size Increase (~15%)
+- Increased `.brand-lockup-kicker` (`9.5px` → `11px` desktop, `10px` compact desktop, `9px` mobile) and `.brand-lockup-name` (`13px` → `15px` desktop, `13.5px` compact desktop, `12px` mobile with `max-width: 138px`), plus divider height (`32px` → `36px` desktop, `24px` → `28px` mobile) in `src/styles/site.css`.
+- Added properly ordered `@media (max-width: 1360px) and (min-width: 769px)` rules after `.nav` / `.nav a` (`gap: 18px`, `font-size: 15px`) so nav items stay on a single line without crowding.
+
+## 2026-12-24 — Footer White PHIABLE Logo & Larger Parent Brand Heading
+- Generated crisp transparent all-white `public/assets/optimized/brand/phiable-logo-white.webp` (`630×198`, `RGBA`) from `phiable-logo.webp` (original had a solid white RGB background).
+- Added `.f-brand-logo` above `<h5 className="f-brand-name">Premier Healthcare Industries</h5>` in `src/components/Footer.jsx` while keeping the text in place.
+- Styled `.f-brand-logo` (`height: 52px`), bumped `.f-brand-name` (`15.5px` → `20px`, white, `font-weight: 500`), and refined `.f-brand p` readability (`14.5px`) in `src/styles/site.css`.

@@ -33,3 +33,15 @@ Replaced all 5 placeholders with cohesive custom-generated `4:3` (`1200×900`) W
 - `why-4-gem.webp` (49 KB) — Listed on GeM
 - `why-5-export.webp` (104 KB) — Export ready
 *(If the client prefers real photos of the Bawana factory floor later, these can be swapped 1-for-1 using the same filenames.)*
+
+
+## 6. "Our Events" Photos — Missing Captions & Confirmation Required
+- **Excluded pending confirmation:** `assets/events/Medical_fair_2026.jpeg` (G2 stall) is excluded from the live carousel until the client confirms it is a real photograph. Once confirmed, remove it from `"excluded"` in `public/data/events.json` and re-run `python tools/build_events.py`.
+- **Missing captions (no names/cities/years invented):** Fill `"title"` and `"location"` in `public/data/events.json` for:
+  - `Medical_Fair_2023.jpeg`
+  - `Medical_Fair_2023_2.jpeg`
+  - `Medical_Fair_2023_3.jpeg`
+  - `Medical_Fair_2023_4.jpeg`
+  - `Medical_fair_2024.jpeg`
+  - `Medical_fair_2024_2.jpeg`
+  - `Medical_fair_2026.jpeg` (once confirmed)

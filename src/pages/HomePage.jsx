@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import Header from "../components/Header.jsx";
 import Footer from "../components/Footer.jsx";
 import Modal from "../components/Modal.jsx";
+import EventsSection from "../components/EventsSection.jsx";
 import CustomSelect from "../components/CustomSelect.jsx";
 import { useCatalogue, buildWhatsAppUrl, resolveImg } from "../context/CatalogueContext.jsx";
 import { useScrollReveal } from "../hooks/useScrollReveal.js";
@@ -795,6 +796,9 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* OUR EVENTS (after Certificates, before Who we serve — not in mobile sub-nav) */}
+        <EventsSection />
+
         {/* WHO WE SERVE */}
         <section id="about" style={{ background: "#fff" }}>
           <div className="wrap">
@@ -872,25 +876,14 @@ export default function HomePage() {
             <div className="ct-grid">
               <div className="addr reveal-left">
                 <div className="blk">
-                  <small>Sales office</small>
+                  <small>Address</small>
                   <a
                     className="v"
-                    href="https://maps.google.com/?q=C-10+Sector-15+Rohini+Delhi+110089"
+                    href="https://maps.google.com/?q=Pooth+Khurd+Industrial+Area+Bawana+Delhi+110039+India"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    C-10, Sector-15, Rohini, Delhi-110089
-                  </a>
-                </div>
-                <div className="blk">
-                  <small>Factory</small>
-                  <a
-                    className="v"
-                    href="https://maps.google.com/?q=154/592+Firni+Road+Pooth+Khurd+Industrial+Area+Bawana+Delhi+110039"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    154/592, Firni Road, Pooth Khurd Industrial Area, Bawana, Delhi-110039
+                    Pooth Khurd Industrial Area, Bawana, Delhi-110039, India
                   </a>
                 </div>
                 <div className="blk">
