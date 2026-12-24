@@ -1044,3 +1044,38 @@
 ## [2026-12-23 13:37] Updated Social Media Links in Footer
 - Added the real external URLs (opening in new tabs with `target="_blank" rel="noopener noreferrer"`) for Facebook, X, YouTube, LinkedIn, and Instagram in `src/components/Footer.jsx` (the only place social icons appear on the site).
 - Rebuilt `dist/` cleanly with `npm run build`.
+
+
+## [2026-12-23 17:40] Added Products Dropdown Menu in Navbar (Desktop Hover + Mobile Drawer Accordion)
+- Updated `src/components/Header.jsx` to consume `useCatalogue()` dynamically so the **Products** menu stays in sync with live categories (including categories added via Admin).
+- **Desktop (`> 1180px`):** Hovering or focusing **Products** opens a 2-column white dropdown panel (`#eef4fa` hover tint, `--blue` text, `8px` radius, `160ms` fade/slide, `Esc` close, rotating chevron) listing all product series + counts, plus **Flagship equipment** and **View full catalogue →** links.
+- **Mobile (`<= 1180px`):** Inside the slide-in drawer, **Products** expands as a tap-friendly accordion (`44px`+ rows, `--blue` left accent border) with **Flagship equipment**, all series, and **View full catalogue →**, closing the drawer on selection.
+- Added scoped CSS in `src/styles/site.css` with `prefers-reduced-motion` support.
+- Verification: `npm run build` passed in **1.06s** with zero warnings.
+
+
+## [2026-12-24 14:19] Applied Premier Healthcare Watermark to All Missing Product Images
+- Visually audited all **133** product images in `public/assets/optimized/products/` using 4 contact sheets:
+  - **54** images already carried the diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark — left untouched (no double-watermarking).
+  - **78** unwatermarked product images (including `phi-101-flagship-cutout.webp`, `phi-101d-flagship-cutout.webp`, OT lights, beds, trolleys, chairs, bins, etc.) received the matching diagonal bold grey `PREMIER HEALTHCARE INDUSTRIES` watermark (`rgba(60,60,60,64/255)`, angle capped `18°–42°`, WebP `quality=92`, transparency preserved).
+  - **1** flagged test/portrait photo skipped (`abcd-phi-1121.webp`) — noted for user review.
+- Visually verified samples (`3-seater-waiting-chairs-phi-306.webp`, `cygnus-series-ot-lights.webp`, `electric-icu-bed-5-function-prime-fc-11001.webp`, `waste-bin-paddle-type-bm-201.webp`).
+- Deleted temporary audit contact sheets and rebuilt `dist/` cleanly with `npm run build`.
+
+
+## [2026-12-24 14:25] Fixed Admin Watermark Preview & Toggle Reliability
+- **Root cause found in `src/pages/AdminPage.jsx`:**
+  - `previewImgSrc` (and the Category image thumbnail preview) preferred `draftImageUpload.objectUrl` / `cImageUpload.objectUrl` (the raw *unwatermarked* file) over `previewUrl` (the processed canvas WebP with the watermark baked in). As a result, users could never see the watermark in the upload thumbnail or Live Preview, even though the uploaded `base64` contained it.
+  - Toggle handler relied only on `fileInputRef.current.files[0]` instead of caching `origFile` on state.
+- **Fixes:**
+  - Switched both Product and Category previews to prefer `previewUrl` (the real processed WebP output).
+  - Stored `origFile` on upload payloads and revoked the temporary `objectUrl` immediately after canvas conversion (prevents memory leaks and guarantees toggling ON/OFF always re-processes cleanly).
+  - Aligned the diagonal watermark formula with our batch script (`angle` clamped `18°–42°`, `measureText` auto-fit to `78%` of diagonal so text never clips, `rgba(60, 60, 60, 0.25)`).
+- **Verified in headless Chrome (`dist/`):** Uploading a pure white `900×675` PNG yielded **`15,558` watermark pixels** (ON) → **`0` pixels** (OFF) → **`15,558` pixels** (ON again), with `isDataUrl: true`. Temp test script deleted.
+
+
+## [2026-12-24 14:28] Made Admin Image Watermark Mandatory (Removed Toggle Switches)
+- Removed both `pWatermark` (Product) and `cWatermark` (Category) toggle switches and state from `src/pages/AdminPage.jsx`.
+- Every uploaded product and category image now unconditionally runs `processImageFile(file, true, ...)`, baking the diagonal `PREMIER HEALTHCARE INDUSTRIES` watermark permanently into the saved WebP pixels (visible in normal view and included whenever the image is downloaded).
+- Added a subtle note under each uploader stating the watermark is applied permanently.
+- Rebuilt `dist/` cleanly with `npm run build`.

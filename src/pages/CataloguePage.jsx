@@ -23,6 +23,10 @@ export default function CataloguePage() {
   const [modalProd, setModalProd] = useState(null);
 
   useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, []);
+
+  useEffect(() => {
     setActiveSeries(searchParams.get("series") || "all");
     setActiveSub(searchParams.get("sub") || "all");
     setSearchQuery(searchParams.get("q") || "");

@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useCatalogue } from "../context/CatalogueContext.jsx";
 
 const NAV_ITEMS = [
   { id: "home", label: "Home", href: "#home" },
@@ -26,10 +27,15 @@ const SUBNAV_ITEMS = [
 export default function Header() {
   const location = useLocation();
   const navigate = useNavigate();
+  const { data } = useCatalogue();
+  const seriesList = data?.series || [];
+  const totalCount = seriesList.reduce((sum, s) => sum + (s.products ? s.products.length : 0), 0);
   const isHome = location.pathname === "/";
   const isCatalogue = location.pathname.startsWith("/catalogue");
 
   const [menuOpen, setMenuOpen] = useState(false);
+  const [prodMenuOpen, setProdMenuOpen] = useState(false);
+  const [mobProdOpen, setMobProdOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchVal, setSearchVal] = useState("");
   const [activeNav, setActiveNav] = useState(isCatalogue ? "flagship" : "home");
@@ -181,17 +187,81 @@ export default function Header() {
             />
           </a>
           <ul className="nav" id="nav">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={`/${item.href}`}
-                  className={activeNav === item.id ? "on" : ""}
-                  onClick={(e) => handleNavClick(e, item)}
+            {NAV_ITEMS.map((item) =>
+              item.id === "flagship" ? (
+                <li
+                  key={item.id}
+                  className={`nav-dd${prodMenuOpen ? " open" : ""}`}
+                  onMouseEnter={() => setProdMenuOpen(true)}
+                  onMouseLeave={() => setProdMenuOpen(false)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Escape") setProdMenuOpen(false);
+                  }}
                 >
-                  {item.label}
-                </a>
-              </li>
-            ))}
+                  <a
+                    href={`/${item.href}`}
+                    className={`nav-dd-trigger${activeNav === item.id ? " on" : ""}`}
+                    aria-haspopup="menu"
+                    aria-expanded={prodMenuOpen}
+                    onFocus={() => setProdMenuOpen(true)}
+                    onClick={(e) => {
+                      setProdMenuOpen(false);
+                      handleNavClick(e, item);
+                    }}
+                  >
+                    <span>{item.label}</span>
+                    <svg className="nav-dd-chev" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </a>
+                  <div className="nav-dd-menu" role="menu" aria-label="Product categories">
+                    <div className="nav-dd-grid">
+                      {seriesList.map((s) => (
+                        <Link
+                          key={s.id}
+                          to={`/catalogue?series=${encodeURIComponent(s.id)}`}
+                          role="menuitem"
+                          className="nav-dd-item"
+                          onClick={() => setProdMenuOpen(false)}
+                        >
+                          {s.name}
+                        </Link>
+                      ))}
+                    </div>
+                    <div className="nav-dd-foot">
+                      <a
+                        href="/#flagship"
+                        role="menuitem"
+                        onClick={(e) => {
+                          setProdMenuOpen(false);
+                          handleNavClick(e, item);
+                        }}
+                      >
+                        Flagship equipment
+                      </a>
+                      <Link
+                        to="/catalogue"
+                        role="menuitem"
+                        className="nav-dd-all"
+                        onClick={() => setProdMenuOpen(false)}
+                      >
+                        View full catalogue ({totalCount || 130}) →
+                      </Link>
+                    </div>
+                  </div>
+                </li>
+              ) : (
+                <li key={item.id}>
+                  <a
+                    href={`/${item.href}`}
+                    className={activeNav === item.id ? "on" : ""}
+                    onClick={(e) => handleNavClick(e, item)}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              )
+            )}
           </ul>
           <div className="hr">
             <a href="tel:+918851742371" className="hide">
@@ -284,16 +354,67 @@ export default function Header() {
               </button>
             </div>
             <nav className="mob-drawer-links" aria-label="Mobile menu">
-              {NAV_ITEMS.map((item) => (
-                <a
-                  key={item.id}
-                  href={`/${item.href}`}
-                  className={activeNav === item.id ? "on" : ""}
-                  onClick={(e) => handleNavClick(e, item)}
-                >
-                  {item.label}
-                </a>
-              ))}
+              {NAV_ITEMS.map((item) =>
+                item.id === "flagship" ? (
+                  <div key={item.id} className={`mob-dd${mobProdOpen ? " open" : ""}`}>
+                    <button
+                      type="button"
+                      className={`mob-dd-btn${activeNav === item.id ? " on" : ""}`}
+                      aria-expanded={mobProdOpen}
+                      onClick={() => setMobProdOpen((v) => !v)}
+                    >
+                      <span>{item.label}</span>
+                      <svg className="mob-dd-chev" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    {mobProdOpen && (
+                      <div className="mob-dd-list">
+                        <a
+                          href="/#flagship"
+                          onClick={(e) => {
+                            setMobProdOpen(false);
+                            handleNavClick(e, item);
+                          }}
+                        >
+                          Flagship equipment
+                        </a>
+                        {seriesList.map((s) => (
+                          <Link
+                            key={s.id}
+                            to={`/catalogue?series=${encodeURIComponent(s.id)}`}
+                            onClick={() => {
+                              setMobProdOpen(false);
+                              setMenuOpen(false);
+                            }}
+                          >
+                            {s.name}
+                          </Link>
+                        ))}
+                        <Link
+                          to="/catalogue"
+                          className="mob-dd-all"
+                          onClick={() => {
+                            setMobProdOpen(false);
+                            setMenuOpen(false);
+                          }}
+                        >
+                          View full catalogue ({totalCount || 130}) →
+                        </Link>
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  <a
+                    key={item.id}
+                    href={`/${item.href}`}
+                    className={activeNav === item.id ? "on" : ""}
+                    onClick={(e) => handleNavClick(e, item)}
+                  >
+                    {item.label}
+                  </a>
+                )
+              )}
             </nav>
             <div className="mob-drawer-foot">
               <Link to="/catalogue" className="pill solid" onClick={() => setMenuOpen(false)}>

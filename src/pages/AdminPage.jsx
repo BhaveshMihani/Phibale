@@ -161,7 +161,7 @@ function PreviewContent({
             </div>
           </div>
         </article>
-        {wmApplied && <p className="adm-wm-note">PHIABLE watermark will be applied to the uploaded image.</p>}
+        {wmApplied && <p className="adm-wm-note">Watermark permanently applied to the uploaded image.</p>}
       </div>
     );
   }
@@ -228,7 +228,7 @@ function PreviewContent({
           </p>
         </div>
       </article>
-      {wmApplied && <p className="adm-wm-note">PHIABLE watermark will be applied to the uploaded image.</p>}
+      {wmApplied && <p className="adm-wm-note">Watermark permanently applied to the uploaded image.</p>}
     </div>
   );
 }
@@ -297,7 +297,6 @@ export default function AdminPage() {
   const [dimW, setDimW] = useState("");
   const [dimH, setDimH] = useState("");
   const [pImagePath, setPImagePath] = useState("");
-  const [pWatermark, setPWatermark] = useState(true);
   const [draftImageUpload, setDraftImageUpload] = useState(null);
   const [pTechRows, setPTechRows] = useState([]);
   const [formErrors, setFormErrors] = useState({});
@@ -323,7 +322,6 @@ export default function AdminPage() {
   const [cSubDraft, setCSubDraft] = useState("");
   const [cImagePath, setCImagePath] = useState("");
   const [cImageUpload, setCImageUpload] = useState(null);
-  const [cWatermark, setCWatermark] = useState(true);
   const [catErrors, setCatErrors] = useState({});
   const [expandedCatId, setExpandedCatId] = useState("");
   const [openCatMenu, setOpenCatMenu] = useState("");
@@ -599,8 +597,8 @@ export default function AdminPage() {
   );
 
   const previewImgSrc =
-    draftImageUpload?.objectUrl ||
     draftImageUpload?.previewUrl ||
+    draftImageUpload?.objectUrl ||
     (pImagePath.trim() ? resolveImg(pImagePath.trim()) : "");
 
   const previewBadges = useMemo(() => {
@@ -625,7 +623,7 @@ export default function AdminPage() {
         highlights: cleanHighlights,
         dimensions: pDimensions.trim(),
         techRows: cleanTechRows,
-        wmApplied: Boolean(draftImageUpload && pWatermark),
+        wmApplied: Boolean(draftImageUpload),
       });
     }, 150);
     return () => window.clearTimeout(t);
@@ -641,7 +639,6 @@ export default function AdminPage() {
     pDimensions,
     cleanTechRows,
     draftImageUpload,
-    pWatermark,
   ]);
 
   // Browse filtering & pagination
@@ -767,24 +764,37 @@ export default function AdminPage() {
     if (applyWatermark) {
       ctx.save();
       ctx.translate(canvas.width / 2, canvas.height / 2);
-      ctx.rotate(-Math.atan2(canvas.height, canvas.width));
-      const fontSize = Math.max(18, Math.round(Math.hypot(canvas.width, canvas.height) * 0.042));
+      const diag = Math.hypot(canvas.width, canvas.height);
+      const angleDeg = Math.max(18, Math.min(42, (Math.atan2(canvas.height, canvas.width) * 180) / Math.PI));
+      ctx.rotate((-angleDeg * Math.PI) / 180);
+      let fontSize = Math.max(14, Math.round(diag * 0.044));
       ctx.font = `700 ${fontSize}px Arial, sans-serif`;
-      ctx.fillStyle = "rgba(55, 55, 55, 0.26)";
+      const targetW = diag * 0.78;
+      const measured = ctx.measureText("PREMIER HEALTHCARE INDUSTRIES").width;
+      if (measured > targetW && measured > 0) {
+        fontSize = Math.max(12, Math.round(fontSize * (targetW / measured)));
+        ctx.font = `700 ${fontSize}px Arial, sans-serif`;
+      }
+      ctx.fillStyle = "rgba(60, 60, 60, 0.30)";
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.36)";
+      ctx.lineWidth = Math.max(1.5, Math.round(fontSize * 0.08));
+      ctx.lineJoin = "round";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
+      ctx.strokeText("PREMIER HEALTHCARE INDUSTRIES", 0, 0);
       ctx.fillText("PREMIER HEALTHCARE INDUSTRIES", 0, 0);
       ctx.restore();
     }
 
     const dataUrl = canvas.toDataURL("image/webp", 0.9);
     const base64 = dataUrl.split(",")[1];
+    URL.revokeObjectURL(objectUrl);
     const payload = {
       filename,
       path: filename,
       base64,
       previewUrl: dataUrl,
-      objectUrl,
+      origFile: file,
       origName: file.name,
       origSize: file.size,
       origW: img.width,
@@ -2085,7 +2095,7 @@ export default function AdminPage() {
                                 onChange={(e) => {
                                   const f = e.target.files?.[0];
                                   if (f) {
-                                    processImageFile(f, pWatermark, false);
+                                    processImageFile(f, true, false);
                                     setFormErrors((prev) => ({ ...prev, pImage: "" }));
                                   }
                                 }}
@@ -2134,25 +2144,9 @@ export default function AdminPage() {
                               </span>
                             )}
 
-                            <label className="adm-switch-row">
-                              <span className="adm-switch-txt">
-                                <strong>Apply PHIABLE watermark</strong>
-                                <small>Add PHIABLE watermark; images that already have a watermark are left unchanged.</small>
-                              </span>
-                              <span className="adm-switch">
-                                <input
-                                  type="checkbox"
-                                  checked={pWatermark}
-                                  onChange={(e) => {
-                                    const next = e.target.checked;
-                                    setPWatermark(next);
-                                    const f = fileInputRef.current?.files?.[0];
-                                    if (f) processImageFile(f, next, false);
-                                  }}
-                                />
-                                <span className="adm-switch-track" aria-hidden="true" />
-                              </span>
-                            </label>
+                            <p className="adm-wm-note" style={{ marginTop: 10 }}>
+                              PREMIER HEALTHCARE INDUSTRIES watermark is applied permanently to every uploaded image.
+                            </p>
 
                             <details className="adm-advanced">
                               <summary>Advanced</summary>
@@ -2430,14 +2424,14 @@ export default function AdminPage() {
                           accept="image/png,image/jpeg,image/webp"
                           onChange={(e) => {
                             const f = e.target.files?.[0];
-                            if (f) processImageFile(f, cWatermark, true);
+                            if (f) processImageFile(f, true, true);
                           }}
                         />
                         {(cImageUpload || cImagePath) && (
                           <div className="adm-upload-preview">
                             <img
                               className="adm-upload-thumb tile-crop"
-                              src={cImageUpload?.objectUrl || resolveImg(cImagePath)}
+                              src={cImageUpload?.previewUrl || cImageUpload?.objectUrl || resolveImg(cImagePath)}
                               alt="Category tile 4:3 preview"
                             />
                             <div className="adm-upload-meta">
@@ -2473,25 +2467,9 @@ export default function AdminPage() {
                       {catErrors.image && <span className="adm-err-txt">{catErrors.image}</span>}
                     </div>
 
-                    <label className="adm-switch-row">
-                      <span className="adm-switch-txt">
-                        <strong>Apply PHIABLE watermark</strong>
-                        <small>Add PHIABLE watermark to the uploaded category image.</small>
-                      </span>
-                      <span className="adm-switch">
-                        <input
-                          type="checkbox"
-                          checked={cWatermark}
-                          onChange={(e) => {
-                            const next = e.target.checked;
-                            setCWatermark(next);
-                            const f = catFileInputRef.current?.files?.[0];
-                            if (f) processImageFile(f, next, true);
-                          }}
-                        />
-                        <span className="adm-switch-track" aria-hidden="true" />
-                      </span>
-                    </label>
+                    <p className="adm-wm-note" style={{ marginTop: 10 }}>
+                      PREMIER HEALTHCARE INDUSTRIES watermark is applied permanently to every uploaded image.
+                    </p>
 
                     <button type="submit" className="adm-btn solid" style={{ width: "100%", marginTop: 16 }}>
                       {editCatId ? "Update category" : "Add category"}
