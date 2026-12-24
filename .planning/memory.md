@@ -1154,3 +1154,15 @@
 - Generated crisp transparent all-white `public/assets/optimized/brand/phiable-logo-white.webp` (`630×198`, `RGBA`) from `phiable-logo.webp` (original had a solid white RGB background).
 - Added `.f-brand-logo` above `<h5 className="f-brand-name">Premier Healthcare Industries</h5>` in `src/components/Footer.jsx` while keeping the text in place.
 - Styled `.f-brand-logo` (`height: 52px`), bumped `.f-brand-name` (`15.5px` → `20px`, white, `font-weight: 500`), and refined `.f-brand p` readability (`14.5px`) in `src/styles/site.css`.
+
+## 2026-12-24 — Full Mobile Deep-Dive Audit & Fixes (320–768px)
+- Ran automated headless Chrome CDP audit against `dist/` across `320×640`, `360×640`, `390×844`, `412×915`, and `768×1024`, plus interactive flows (`Events` carousel/arrows, `Why Phiable` accordion, `ChatWidget`, hamburger drawer, `/catalogue`, `Footer`).
+- **Fixed:**
+  1. `360px` header clipping (`burgerRight: 361px`) caused by the enlarged mobile `.brand-lockup` — added `@media (max-width: 380px)` rules after `.logo img` in `src/styles/site.css` (`logo: 28px`, `gap: 7px`, `name: 10.5px`, `max-width: 112px`, `hd padding: 0 8px`). Re-verified `burgerRight: 352px` (`headerClipped: false`, `43px` gap to search icon).
+  2. Tightened mobile `.sub-chips-wrap::before/::after` fade mask from `24px` → `14px` so `"Overview"` stays crisply readable.
+  3. Added `footer .fbot { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)) }` on mobile so disclaimer/copyright never hide behind the sticky bottom action bar.
+- **Verified passing:** 0 horizontal overflow across all 5 viewports + `/catalogue`, 0 console/page errors, 0 failed requests, 0 broken eager images, 0 inputs below `16px`, removed factory phone absent, Bawana address present, white footer logo loaded (`630×198`), `Events` heading visible with 7 canonical slides (21 looped), `dotsCount: 0`, `hasPauseBtn: false`, centered `14px/500` captions, `Events` in mobile sub-nav, full-screen mobile chat (`390×844`), and floating WhatsApp hidden on mobile.
+
+## 2026-12-24 — Home Page Product Range Limited to Top 10 Categories
+- Updated `src/pages/HomePage.jsx` (`#products .tiles`) to render `seriesList.slice(0, 10)` so only the top 10 categories show on the Home page, while the heading continues to show the dynamic total count (`{seriesList.length || 10} series, one standard of quality.`).
+- Left `/catalogue` (`CataloguePage.jsx`) unchanged so all categories remain browsable there.

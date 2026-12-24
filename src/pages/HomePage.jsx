@@ -522,7 +522,7 @@ export default function HomePage() {
               </h2>
             </div>
             <div className="tiles" id="tiles">
-              {seriesList.map((s, idx) => {
+              {seriesList.slice(0, 10).map((s, idx) => {
                 const rep = s.products && s.products[0];
                 const imgSrc = s.image
                   ? resolveImg(s.image)

@@ -3696,6 +3696,10 @@ section {
               gap: 12px;
               flex-wrap: wrap
             }
+
+            footer .fbot {
+              padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px))
+            }
           }
 
           @media(max-width:360px) {
@@ -3830,6 +3834,34 @@ section {
               height: 32px
             }
 
+            @media (max-width: 380px) {
+              .brand-lockup {
+                gap: 7px
+              }
+
+              .brand-lockup-div {
+                height: 24px
+              }
+
+              .brand-lockup-kicker {
+                font-size: 8px;
+                letter-spacing: .08em
+              }
+
+              .brand-lockup-name {
+                font-size: 10.5px;
+                max-width: 112px
+              }
+
+              .hd {
+                padding: 0 8px
+              }
+
+              .logo img {
+                height: 28px
+              }
+            }
+
             /* Mobile sticky in-page section nav — plain text tabs with blue underline */
             .sub-chips-wrap {
               display: block;
@@ -3845,7 +3877,7 @@ section {
               position: absolute;
               top: 0;
               bottom: 0;
-              width: 24px;
+              width: 14px;
               pointer-events: none;
               z-index: 2
             }
